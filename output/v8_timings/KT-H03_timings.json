@@ -1,0 +1,777 @@
+{
+  "episode_id": "KT-H03",
+  "duration_s": 44.878,
+  "fps": 30,
+  "total_frames": 1346,
+  "shot_count": 23,
+  "shots": [
+    {
+      "index": 0,
+      "id": "t01",
+      "recipe": "hook_danger",
+      "badge": "BAU GAS!",
+      "text": "Gas elpiji bocor tidak naik. Ia mengendap.",
+      "ptr": [
+        [
+          1.9,
+          1.25,
+          -0.6
+        ],
+        "TANGAN KE SAKLAR"
+      ],
+      "objects": [
+        "pak_joko",
+        "light_switch_panel",
+        "lpg_gas_layer",
+        "lpg_tank_melon"
+      ],
+      "scene": "switch_reach",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 0.0,
+      "speech_end_s": 2.501,
+      "start_s": 0.0,
+      "end_s": 2.57,
+      "frame_a": 0,
+      "frame_b": 77
+    },
+    {
+      "index": 1,
+      "id": "t02",
+      "recipe": "story_wide",
+      "badge": "PAK JOKO PULANG",
+      "text": "Pak Joko mencium bau gas.",
+      "ptr": [
+        [
+          -1.0,
+          1.55,
+          -0.7
+        ],
+        "BAU GAS MENYENGAT"
+      ],
+      "objects": [
+        "front_door",
+        "pak_joko",
+        "smell_wave_lines"
+      ],
+      "scene": "door_enter",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 2.639,
+      "speech_end_s": 4.069,
+      "start_s": 2.57,
+      "end_s": 4.133,
+      "frame_a": 77,
+      "frame_b": 124
+    },
+    {
+      "index": 2,
+      "id": "t03",
+      "recipe": "hook_danger",
+      "badge": "MAU NYALAKAN LAMPU",
+      "text": "Tangannya meraih saklar lampu.",
+      "ptr": [
+        [
+          1.9,
+          1.25,
+          -0.6
+        ],
+        "SAKLAR LAMPU"
+      ],
+      "objects": [
+        "pak_joko",
+        "light_switch_panel",
+        "lpg_gas_layer",
+        "lpg_tank_melon"
+      ],
+      "scene": "switch_reach",
+      "p_range": [
+        0.3,
+        0.9
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 4.196,
+      "speech_end_s": 5.621,
+      "start_s": 4.133,
+      "end_s": 5.687,
+      "frame_a": 124,
+      "frame_b": 171
+    },
+    {
+      "index": 3,
+      "id": "t04",
+      "recipe": "fail_stop",
+      "badge": "BERHENTI!",
+      "text": "Berhenti!",
+      "ptr": [
+        [
+          1.9,
+          1.25,
+          -0.6
+        ],
+        "JANGAN DITEKAN!"
+      ],
+      "objects": [
+        "light_switch_panel",
+        "joko_hand_frozen",
+        "stop_sign_ring"
+      ],
+      "scene": "switch_freeze",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 5.753,
+      "speech_end_s": 6.301,
+      "start_s": 5.687,
+      "end_s": 6.537,
+      "frame_a": 171,
+      "frame_b": 196
+    },
+    {
+      "index": 4,
+      "id": "t05",
+      "recipe": "reveal_detail",
+      "badge": "PROPANA + BUTANA",
+      "text": "Elpiji itu propana dan butana,",
+      "ptr": [
+        [
+          -0.75,
+          1.0,
+          0.0
+        ],
+        "MOLEKUL ELPIJI"
+      ],
+      "objects": [
+        "propane_molecule_c3h8",
+        "butane_molecule_c4h10",
+        "lpg_tank_melon"
+      ],
+      "scene": "molecules",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 6.44,
+      "speech_end_s": 8.266,
+      "start_s": 6.537,
+      "end_s": 8.329,
+      "frame_a": 196,
+      "frame_b": 250
+    },
+    {
+      "index": 5,
+      "id": "t06",
+      "recipe": "reveal_detail",
+      "badge": "LEBIH BERAT DARI UDARA",
+      "text": "sampai dua kali lebih berat dari udara.",
+      "ptr": [
+        [
+          -0.7,
+          0.8,
+          0.0
+        ],
+        "SAMPAI 2x LEBIH BERAT"
+      ],
+      "objects": [
+        "balance_scale",
+        "jar_lpg_heavy",
+        "jar_air_light"
+      ],
+      "scene": "balance",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 8.393,
+      "speech_end_s": 10.322,
+      "start_s": 8.329,
+      "end_s": 10.384,
+      "frame_a": 250,
+      "frame_b": 312
+    },
+    {
+      "index": 6,
+      "id": "t07",
+      "recipe": "rising_threat",
+      "badge": "TIDAK KABUR KE ATAS",
+      "text": "Ia tidak kabur lewat atap.",
+      "ptr": [
+        [
+          0.4,
+          0.1,
+          -0.4
+        ],
+        "GAS TURUN"
+      ],
+      "objects": [
+        "lpg_tank_melon",
+        "lpg_gas_layer",
+        "gas_sinking_arrows",
+        "bed_with_kolong"
+      ],
+      "scene": "room_gas",
+      "p_range": [
+        0.0,
+        0.4
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 10.447,
+      "speech_end_s": 11.968,
+      "start_s": 10.384,
+      "end_s": 12.096,
+      "frame_a": 312,
+      "frame_b": 363
+    },
+    {
+      "index": 7,
+      "id": "t08",
+      "recipe": "rising_threat",
+      "badge": "MERAYAP DI LANTAI",
+      "text": "Ia merayap di lantai, tak terlihat.",
+      "ptr": [
+        [
+          0.4,
+          0.1,
+          -0.4
+        ],
+        "LAPISAN GAS TAK TERLIHAT"
+      ],
+      "objects": [
+        "lpg_tank_melon",
+        "lpg_gas_layer",
+        "gas_sinking_arrows",
+        "bed_with_kolong"
+      ],
+      "scene": "room_gas",
+      "p_range": [
+        0.4,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 12.223,
+      "speech_end_s": 14.289,
+      "start_s": 12.096,
+      "end_s": 14.417,
+      "frame_a": 363,
+      "frame_b": 433
+    },
+    {
+      "index": 8,
+      "id": "t09",
+      "recipe": "rising_threat",
+      "badge": "SETINGGI MATA KAKI",
+      "text": "Mengisi kolong, setinggi mata kaki.",
+      "ptr": [
+        [
+          -0.9,
+          0.12,
+          -0.2
+        ],
+        "KOLONG KASUR & MEJA"
+      ],
+      "objects": [
+        "bed_with_kolong",
+        "lpg_gas_layer",
+        "ankle_height_marker"
+      ],
+      "scene": "under_bed",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 14.545,
+      "speech_end_s": 16.664,
+      "start_s": 14.417,
+      "end_s": 16.729,
+      "frame_a": 433,
+      "frame_b": 502
+    },
+    {
+      "index": 9,
+      "id": "t10",
+      "recipe": "reveal_cutaway",
+      "badge": "DI DALAM SAKLAR",
+      "text": "Di dalam saklar, kontak logamnya memercik api kecil.",
+      "ptr": [
+        [
+          0.0,
+          1.0,
+          0.05
+        ],
+        "PERCIKAN KONTAK LOGAM"
+      ],
+      "objects": [
+        "switch_housing_cutaway",
+        "copper_contacts",
+        "spark_flash"
+      ],
+      "scene": "switch_cutaway",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 16.793,
+      "speech_end_s": 19.887,
+      "start_s": 16.729,
+      "end_s": 19.953,
+      "frame_a": 502,
+      "frame_b": 599
+    },
+    {
+      "index": 10,
+      "id": "t11",
+      "recipe": "reveal_detail",
+      "badge": "SUMBER PERCIKAN",
+      "text": "Colokan dan kipas angin juga.",
+      "ptr": [
+        [
+          -0.8,
+          1.0,
+          -0.2
+        ],
+        "COLOKAN & KIPAS ANGIN"
+      ],
+      "objects": [
+        "wall_socket_plug_big",
+        "standing_fan_big",
+        "spark_icons"
+      ],
+      "scene": "spark_sources",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 20.018,
+      "speech_end_s": 21.886,
+      "start_s": 19.953,
+      "end_s": 21.948,
+      "frame_a": 599,
+      "frame_b": 658
+    },
+    {
+      "index": 11,
+      "id": "t12",
+      "recipe": "fail_flash",
+      "badge": "SATU PERCIKAN...",
+      "text": "Satu percikan di campuran yang pas,",
+      "ptr": [
+        [
+          0.3,
+          0.5,
+          -0.4
+        ],
+        "CAMPURAN PAS"
+      ],
+      "objects": [
+        "light_switch_panel",
+        "lpg_gas_layer",
+        "bed_with_kolong",
+        "dining_table_chairs"
+      ],
+      "scene": "room_flash",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 22.011,
+      "speech_end_s": 23.943,
+      "start_s": 21.948,
+      "end_s": 24.004,
+      "frame_a": 658,
+      "frame_b": 720
+    },
+    {
+      "index": 12,
+      "id": "t13",
+      "recipe": "fail_flash",
+      "badge": "MENYALA SERENTAK",
+      "text": "seluruh ruangan bisa menyala sekaligus.",
+      "ptr": [
+        [
+          0.3,
+          0.5,
+          -0.4
+        ],
+        "SELURUH RUANGAN"
+      ],
+      "objects": [
+        "light_switch_panel",
+        "lpg_gas_layer",
+        "bed_with_kolong",
+        "dining_table_chairs"
+      ],
+      "scene": "room_flash",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 24.065,
+      "speech_end_s": 26.356,
+      "start_s": 24.004,
+      "end_s": 26.418,
+      "frame_a": 720,
+      "frame_b": 793
+    },
+    {
+      "index": 13,
+      "id": "t14",
+      "recipe": "fail_stop",
+      "badge": "1. JANGAN SENTUH SAKLAR",
+      "text": "Jadi jangan sentuh saklar apa pun.",
+      "ptr": [
+        [
+          1.9,
+          1.25,
+          -0.6
+        ],
+        "NYALAKAN / MATIKAN: JANGAN"
+      ],
+      "objects": [
+        "light_switch_panel",
+        "joko_hand_frozen",
+        "stop_sign_ring"
+      ],
+      "scene": "switch_freeze",
+      "p_range": [
+        0.0,
+        0.6
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 26.48,
+      "speech_end_s": 27.974,
+      "start_s": 26.418,
+      "end_s": 28.041,
+      "frame_a": 793,
+      "frame_b": 841
+    },
+    {
+      "index": 14,
+      "id": "t15",
+      "recipe": "fix_step",
+      "badge": "2. BUKA PINTU & JENDELA",
+      "text": "Buka pintu dan jendela,",
+      "ptr": [
+        [
+          -1.0,
+          0.15,
+          -1.6
+        ],
+        "BUKA LEBAR"
+      ],
+      "objects": [
+        "front_door",
+        "window_open",
+        "gas_flow_out_arrows",
+        "pak_joko"
+      ],
+      "scene": "door_open",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 28.108,
+      "speech_end_s": 29.325,
+      "start_s": 28.041,
+      "end_s": 29.395,
+      "frame_a": 841,
+      "frame_b": 882
+    },
+    {
+      "index": 15,
+      "id": "t16",
+      "recipe": "fix_step",
+      "badge": "MENGALIR LEWAT BAWAH",
+      "text": "gasnya mengalir keluar lewat bawah.",
+      "ptr": [
+        [
+          -1.0,
+          0.15,
+          -1.6
+        ],
+        "GAS KELUAR"
+      ],
+      "objects": [
+        "front_door",
+        "window_open",
+        "gas_flow_out_arrows",
+        "pak_joko"
+      ],
+      "scene": "door_open",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 29.464,
+      "speech_end_s": 31.133,
+      "start_s": 29.395,
+      "end_s": 31.194,
+      "frame_a": 882,
+      "frame_b": 936
+    },
+    {
+      "index": 16,
+      "id": "t17",
+      "recipe": "fix_step",
+      "badge": "3. LEPAS REGULATOR",
+      "text": "Lepas regulator, pasang tutup pengaman.",
+      "ptr": [
+        [
+          0.0,
+          1.5,
+          0.0
+        ],
+        "PASANG TUTUP PENGAMAN"
+      ],
+      "objects": [
+        "lpg_tank_melon_big",
+        "gas_regulator",
+        "safety_cap_seal"
+      ],
+      "scene": "regulator",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 31.254,
+      "speech_end_s": 33.303,
+      "start_s": 31.194,
+      "end_s": 33.373,
+      "frame_a": 936,
+      "frame_b": 1001
+    },
+    {
+      "index": 17,
+      "id": "t18",
+      "recipe": "fix_step",
+      "badge": "4. BAWA KE LUAR",
+      "text": "Bawa tabung ke tempat terbuka.",
+      "ptr": [
+        [
+          1.1,
+          0.8,
+          1.05
+        ],
+        "TEMPAT TERBUKA"
+      ],
+      "objects": [
+        "pak_joko",
+        "lpg_tank_melon",
+        "open_air_arrows"
+      ],
+      "scene": "tank_outside",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 33.442,
+      "speech_end_s": 34.915,
+      "start_s": 33.373,
+      "end_s": 34.98,
+      "frame_a": 1001,
+      "frame_b": 1049
+    },
+    {
+      "index": 18,
+      "id": "t19",
+      "recipe": "boundary_warn",
+      "badge": "BAU SANGAT MENYENGAT?",
+      "text": "Tapi kalau baunya sangat menyengat,",
+      "ptr": [
+        [
+          -0.2,
+          2.1,
+          0.2
+        ],
+        "JANGAN BERTAHAN"
+      ],
+      "objects": [
+        "pak_joko",
+        "warning_triangle",
+        "lpg_gas_layer",
+        "exit_arrow"
+      ],
+      "scene": "strong_smell",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 35.045,
+      "speech_end_s": 36.468,
+      "start_s": 34.98,
+      "end_s": 36.537,
+      "frame_a": 1049,
+      "frame_b": 1096
+    },
+    {
+      "index": 19,
+      "id": "t20",
+      "recipe": "boundary_exit",
+      "badge": "KELUAR DULU",
+      "text": "keluar dulu, telepon petugas dari luar.",
+      "ptr": [
+        [
+          0.33,
+          1.65,
+          1.36
+        ],
+        "TELEPON DARI LUAR"
+      ],
+      "objects": [
+        "pak_joko",
+        "emergency_phone",
+        "house_facade",
+        "neighbor_helper"
+      ],
+      "scene": "call_outside",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 36.606,
+      "speech_end_s": 38.483,
+      "start_s": 36.537,
+      "end_s": 38.546,
+      "frame_a": 1096,
+      "frame_b": 1156
+    },
+    {
+      "index": 20,
+      "id": "t21",
+      "recipe": "fail_stop",
+      "badge": "TANGAN MENJAUH",
+      "text": "Bau gas? Tangan menjauh dari saklar.",
+      "ptr": [
+        [
+          1.9,
+          1.25,
+          -0.6
+        ],
+        "INGAT INI"
+      ],
+      "objects": [
+        "light_switch_panel",
+        "joko_hand_frozen",
+        "stop_sign_ring"
+      ],
+      "scene": "switch_freeze",
+      "p_range": [
+        0.6,
+        1.0
+      ],
+      "boundary": false,
+      "closing": true,
+      "speech_start_s": 38.61,
+      "speech_end_s": 40.418,
+      "start_s": 38.546,
+      "end_s": 40.481,
+      "frame_a": 1156,
+      "frame_b": 1214
+    },
+    {
+      "index": 21,
+      "id": "t22",
+      "recipe": "ab_poll_stage",
+      "badge": "KAMU PILIH MANA?",
+      "text": "Tabung gasmu: di lemari, atau di luar?",
+      "ptr": [
+        [
+          0.0,
+          0.8,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "poll_plinth_tank_cabinet",
+        "poll_plinth_tank_open_air"
+      ],
+      "scene": "poll",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 40.544,
+      "speech_end_s": 42.843,
+      "start_s": 40.481,
+      "end_s": 42.91,
+      "frame_a": 1214,
+      "frame_b": 1287
+    },
+    {
+      "index": 22,
+      "id": "t23",
+      "recipe": "cta_white_stage",
+      "badge": "TOMBOL PUTIH!",
+      "text": "Tekan tombol putih. Dan ingat,",
+      "ptr": [
+        [
+          0.0,
+          0.6,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "cta_pedestal_h03",
+        "white_subscribe_3d_h03",
+        "cursor_click_hand_h03"
+      ],
+      "scene": "cta",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 42.977,
+      "speech_end_s": 44.628,
+      "start_s": 42.91,
+      "end_s": 44.878,
+      "frame_a": 1287,
+      "frame_b": 1346
+    }
+  ]
+}

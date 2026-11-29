@@ -1,0 +1,37 @@
+{
+  "episode": "KT-H03",
+  "slot_label": "MALAM_SHORT",
+  "video": "KT-H03_1080x1920_v8_master.mp4",
+  "thumbnail": "KT-H03_thumbnail.jpg",
+  "drive_file_id": "1mXlzCJ2psLbdUfxL_FD7jt-NF_WRmCEd",
+  "size_bytes": 9770888,
+  "sha256": "bf3528ecc0fc4483a030957f75158f485360f8ef114fa3ec44ba7fab1e33b822",
+  "title": "Gas Elpiji Bocor Tidak Naik ke Atas — Ia Mengendap di Lantai, Menunggu Satu Percikan #Shorts",
+  "hook": "Gas elpiji bocor tidak naik. Ia mengendap.",
+  "description": "Gas elpiji bocor tidak naik. Ia mengendap. Pak Joko mencium bau gas. Tangannya meraih saklar lampu. Berhenti! Elpiji itu propana dan butana, sampai dua kali lebih berat dari udara. Ia tidak kabur lewat atap. Ia merayap di lantai, tak terlihat. Mengisi kolong, setinggi mata kaki. Di dalam saklar, kontak logamnya memercik api kecil. Colokan dan kipas angin juga. Satu percikan di campuran yang pas, seluruh ruangan bisa menyala sekaligus. Jadi jangan sentuh saklar apa pun. Buka pintu dan jendela, gasnya mengalir keluar lewat bawah. Lepas regulator, pasang tutup pengaman. Bawa tabung ke tempat terbuka.\n\nBatas akurasi: Kalau baunya sangat menyengat, keluar dulu, telepon petugas dari luar.\n\nBau gas? Tangan menjauh dari saklar.\n\nReferensi: Pertamina — Panduan aman LPG (lepas regulator, pasang tutup pengaman, buka ventilasi); sifat propana/butana lebih berat dari udara.\n\nPertanyaan diskusi: Tabung gas di rumahmu ada di mana? (DI DALAM LEMARI vs DI TEMPAT TERBUKA)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "tags": [
+    "Knot Theory",
+    "gas elpiji bocor",
+    "tabung melon",
+    "LPG",
+    "keselamatan rumah",
+    "kebakaran",
+    "edukasi sains",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Tabung gas di rumahmu ada di mana? (DI DALAM LEMARI vs DI TEMPAT TERBUKA) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
+  "scheduledFor": "2026-11-30T20:30:00",
+  "timezone": "Asia/Makassar",
+  "replaces": "KT-R01",
+  "render_provenance": {
+    "engine": "ai-kids-studio-3d-cpp",
+    "entrypoint": "src/knot_v8_director.py",
+    "manifest": "upload/provenance/KT-H03.json"
+  }
+}

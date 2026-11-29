@@ -1,0 +1,158 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "t01_hook_danger",
+      "a": 0,
+      "b": 64,
+      "note": "WAJAN TERBAKAR!"
+    },
+    {
+      "id": 2,
+      "name": "t02_fail_fireball",
+      "a": 64,
+      "b": 94,
+      "note": "BUM!"
+    },
+    {
+      "id": 3,
+      "name": "t03_fail_fireball",
+      "a": 94,
+      "b": 154,
+      "note": "SAMPAI LANGIT-LANGIT"
+    },
+    {
+      "id": 4,
+      "name": "t04_story_wide",
+      "a": 154,
+      "b": 195,
+      "note": "KOK BISA?"
+    },
+    {
+      "id": 5,
+      "name": "t05_story_rewind",
+      "a": 195,
+      "b": 227,
+      "note": "MUNDUR 2 DETIK"
+    },
+    {
+      "id": 6,
+      "name": "t06_story_detail",
+      "a": 227,
+      "b": 307,
+      "note": "LEBIH DARI 300°C"
+    },
+    {
+      "id": 7,
+      "name": "t07_reveal_cutaway",
+      "a": 307,
+      "b": 392,
+      "note": "AIR LEBIH BERAT"
+    },
+    {
+      "id": 8,
+      "name": "t08_reveal_cutaway",
+      "a": 392,
+      "b": 454,
+      "note": "MENDIDIH SEKETIKA"
+    },
+    {
+      "id": 9,
+      "name": "t09_reveal_scale",
+      "a": 454,
+      "b": 555,
+      "note": "±1.700x LIPAT"
+    },
+    {
+      "id": 10,
+      "name": "t10_fail_steam",
+      "a": 555,
+      "b": 609,
+      "note": "UAP MELESAT KE ATAS"
+    },
+    {
+      "id": 11,
+      "name": "t11_fail_steam",
+      "a": 609,
+      "b": 680,
+      "note": "MINYAK JADI KABUT"
+    },
+    {
+      "id": 12,
+      "name": "t12_fail_fireball",
+      "a": 680,
+      "b": 751,
+      "note": "TERBAKAR SERENTAK"
+    },
+    {
+      "id": 13,
+      "name": "t13_story_wide",
+      "a": 751,
+      "b": 783,
+      "note": "YANG BENAR?"
+    },
+    {
+      "id": 14,
+      "name": "t14_fix_step",
+      "a": 783,
+      "b": 813,
+      "note": "1. MATIKAN KOMPOR"
+    },
+    {
+      "id": 15,
+      "name": "t15_fix_step",
+      "a": 813,
+      "b": 863,
+      "note": "2. TUTUP WAJAN"
+    },
+    {
+      "id": 16,
+      "name": "t16_fix_step",
+      "a": 863,
+      "b": 934,
+      "note": "OKSIGEN HABIS"
+    },
+    {
+      "id": 17,
+      "name": "t17_fix_step",
+      "a": 934,
+      "b": 979,
+      "note": "3. JANGAN DIINTIP"
+    },
+    {
+      "id": 18,
+      "name": "t18_fail_spread",
+      "a": 979,
+      "b": 1034,
+      "note": "API MENJALAR?"
+    },
+    {
+      "id": 19,
+      "name": "t19_boundary_exit",
+      "a": 1034,
+      "b": 1091,
+      "note": "KELUAR & TELEPON"
+    },
+    {
+      "id": 20,
+      "name": "t20_fix_step",
+      "a": 1091,
+      "b": 1175,
+      "note": "DITUTUP, BUKAN DISIRAM"
+    },
+    {
+      "id": 21,
+      "name": "t21_ab_poll_stage",
+      "a": 1175,
+      "b": 1259,
+      "note": "KAMU PILIH MANA?"
+    },
+    {
+      "id": 22,
+      "name": "t22_cta_white_stage",
+      "a": 1259,
+      "b": 1339,
+      "note": "TOMBOL PUTIH!"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "t01_hook_danger",
+      "a": 0,
+      "b": 77,
+      "note": "BAU GAS!"
+    },
+    {
+      "id": 2,
+      "name": "t02_story_wide",
+      "a": 77,
+      "b": 124,
+      "note": "PAK JOKO PULANG"
+    },
+    {
+      "id": 3,
+      "name": "t03_hook_danger",
+      "a": 124,
+      "b": 171,
+      "note": "MAU NYALAKAN LAMPU"
+    },
+    {
+      "id": 4,
+      "name": "t04_fail_stop",
+      "a": 171,
+      "b": 196,
+      "note": "BERHENTI!"
+    },
+    {
+      "id": 5,
+      "name": "t05_reveal_detail",
+      "a": 196,
+      "b": 250,
+      "note": "PROPANA + BUTANA"
+    },
+    {
+      "id": 6,
+      "name": "t06_reveal_detail",
+      "a": 250,
+      "b": 312,
+      "note": "LEBIH BERAT DARI UDARA"
+    },
+    {
+      "id": 7,
+      "name": "t07_rising_threat",
+      "a": 312,
+      "b": 363,
+      "note": "TIDAK KABUR KE ATAS"
+    },
+    {
+      "id": 8,
+      "name": "t08_rising_threat",
+      "a": 363,
+      "b": 433,
+      "note": "MERAYAP DI LANTAI"
+    },
+    {
+      "id": 9,
+      "name": "t09_rising_threat",
+      "a": 433,
+      "b": 502,
+      "note": "SETINGGI MATA KAKI"
+    },
+    {
+      "id": 10,
+      "name": "t10_reveal_cutaway",
+      "a": 502,
+      "b": 599,
+      "note": "DI DALAM SAKLAR"
+    },
+    {
+      "id": 11,
+      "name": "t11_reveal_detail",
+      "a": 599,
+      "b": 658,
+      "note": "SUMBER PERCIKAN"
+    },
+    {
+      "id": 12,
+      "name": "t12_fail_flash",
+      "a": 658,
+      "b": 720,
+      "note": "SATU PERCIKAN..."
+    },
+    {
+      "id": 13,
+      "name": "t13_fail_flash",
+      "a": 720,
+      "b": 793,
+      "note": "MENYALA SERENTAK"
+    },
+    {
+      "id": 14,
+      "name": "t14_fail_stop",
+      "a": 793,
+      "b": 841,
+      "note": "1. JANGAN SENTUH SAKLAR"
+    },
+    {
+      "id": 15,
+      "name": "t15_fix_step",
+      "a": 841,
+      "b": 882,
+      "note": "2. BUKA PINTU & JENDELA"
+    },
+    {
+      "id": 16,
+      "name": "t16_fix_step",
+      "a": 882,
+      "b": 936,
+      "note": "MENGALIR LEWAT BAWAH"
+    },
+    {
+      "id": 17,
+      "name": "t17_fix_step",
+      "a": 936,
+      "b": 1001,
+      "note": "3. LEPAS REGULATOR"
+    },
+    {
+      "id": 18,
+      "name": "t18_fix_step",
+      "a": 1001,
+      "b": 1049,
+      "note": "4. BAWA KE LUAR"
+    },
+    {
+      "id": 19,
+      "name": "t19_boundary_warn",
+      "a": 1049,
+      "b": 1096,
+      "note": "BAU SANGAT MENYENGAT?"
+    },
+    {
+      "id": 20,
+      "name": "t20_boundary_exit",
+      "a": 1096,
+      "b": 1156,
+      "note": "KELUAR DULU"
+    },
+    {
+      "id": 21,
+      "name": "t21_fail_stop",
+      "a": 1156,
+      "b": 1214,
+      "note": "TANGAN MENJAUH"
+    },
+    {
+      "id": 22,
+      "name": "t22_ab_poll_stage",
+      "a": 1214,
+      "b": 1287,
+      "note": "KAMU PILIH MANA?"
+    },
+    {
+      "id": 23,
+      "name": "t23_cta_white_stage",
+      "a": 1287,
+      "b": 1346,
+      "note": "TOMBOL PUTIH!"
+    }
+  ]
+}

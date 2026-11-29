@@ -1,11 +1,12 @@
 {
   "episode": "KT-S14",
-  "status": "requested",
+  "status": "replaced",
   "approved": true,
   "slot": "SIANG_SHORT",
   "scheduledFor": "2026-11-30T12:30:00",
   "timezone": "Asia/Makassar",
   "visibility": "public",
   "revision": "v5_cartoon_3d_short_phrase_locked_14lufs",
-  "master_sha256": "4156296f1dc5070dce685cac83b0f8971e6c00724d7974310016d267ec1dfedf"
+  "master_sha256": "4156296f1dc5070dce685cac83b0f8971e6c00724d7974310016d267ec1dfedf",
+  "replaced_by": "KT-H02"
 }

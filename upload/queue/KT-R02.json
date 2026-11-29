@@ -1,11 +1,12 @@
 {
   "episode": "KT-R02",
-  "status": "requested",
+  "status": "replaced",
   "approved": true,
   "slot": "PAGI_SHORT",
   "scheduledFor": "2026-12-01T08:00:00",
   "timezone": "Asia/Makassar",
   "visibility": "public",
   "revision": "v5_cartoon_3d_short_phrase_locked_14lufs",
-  "master_sha256": "bf3d4ae7d062a5ab08006739f7d694f1b8f7dedef311d6ff570be5dfd5343975"
+  "master_sha256": "bf3d4ae7d062a5ab08006739f7d694f1b8f7dedef311d6ff570be5dfd5343975",
+  "replaced_by": "KT-H04"
 }

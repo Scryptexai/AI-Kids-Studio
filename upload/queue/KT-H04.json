@@ -1,0 +1,11 @@
+{
+  "episode": "KT-H04",
+  "status": "requested",
+  "approved": true,
+  "slot": "PAGI_SHORT",
+  "scheduledFor": "2026-12-01T08:00:00",
+  "timezone": "Asia/Makassar",
+  "visibility": "public",
+  "revision": "v8_hot_hooks_45s_20plus_shots_50plus_objects_14lufs",
+  "master_sha256": "b04dbfd4b84324fb79eda0db10bb91bbc42309bdebc4fe01d77c8f65aa74bf91"
+}

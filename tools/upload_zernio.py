@@ -31,6 +31,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 META_DIR = ROOT / "upload"
 QUEUE_DIR = META_DIR / "queue"
+CANCEL_DIR = META_DIR / "cancel"
 LOG_DIR = META_DIR / "upload-log"
 LEDGER = META_DIR / "published.json"
 
@@ -226,6 +227,54 @@ def cancel_post(post_id: str) -> int:
     res = api_delete(f"/posts/{post_id}", key)
     print(f"  HTTP {res['_http_status']} · {res['body'][:300]}")
     return 0
+
+
+def process_cancel_queue(send: bool = True) -> int:
+    """
+    Cancel scheduled Zernio posts that were REPLACED by a different episode ID (auto-supersede only works
+    for the same ID). Each `upload/cancel/<EP>.json` with status "requested" + approved=true and a `post_id`
+    is DELETEd; HTTP 2xx/404 (already gone) mark the request "cancelled" and the ledger entry of the old
+    episode as status "cancelled" (+ replaced_by), so it is never re-sent.
+    """
+    reqs = []
+    for p in sorted(CANCEL_DIR.glob("*.json")):
+        c = json.loads(p.read_text(encoding="utf-8"))
+        if c.get("status") == "requested" and c.get("approved") is True and c.get("post_id"):
+            reqs.append((p, c))
+    if not reqs:
+        print("Tidak ada permintaan pembatalan baru di upload/cancel/.")
+        return 0
+    key = get_api_key()
+    if send and not key:
+        fail("ZERNIO_API_KEY kosong.")
+    ledger = load_ledger()
+    done = 0
+    for p, c in reqs:
+        ep, pid = c.get("episode"), c["post_id"]
+        print(f"  batalkan {ep} post_id={pid} (diganti {c.get('replaced_by')})")
+        if not send:
+            print("    dry-run: DELETE tidak dikirim")
+            continue
+        req = urllib.request.Request(f"{API}/posts/{pid}", method="DELETE",
+                                     headers={"Authorization": f"Bearer {key}", "Accept": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                code, body = r.status, r.read().decode("utf-8", "replace")[:300]
+        except urllib.error.HTTPError as e:
+            code, body = e.code, e.read().decode("utf-8", "replace")[:300]
+        except Exception as exc:  # network error: leave request pending for the next run
+            print(f"::warning title=ZERNIO-CANCEL-{ep}::gagal menghubungi Zernio: {exc}")
+            continue
+        ok = 200 <= code < 300 or code == 404
+        stamp = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+        c.update({"status": "cancelled" if ok else "error", "http_status": code, "response": body, "processed_at": stamp})
+        p.write_text(json.dumps(c, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        if ok and ep in ledger and ledger[ep].get("post_id") == pid:
+            ledger[ep].update({"status": "cancelled", "cancelled_at": stamp, "replaced_by": c.get("replaced_by")})
+            done += 1
+        print(f"::notice title=ZERNIO-CANCEL-{ep}::post_id={pid} HTTP {code} -> {c['status']}")
+    save_ledger(ledger)
+    return done
 
 
 def lookup(limit: int = 50):
@@ -568,6 +617,7 @@ def main():
     ap.add_argument("--lookup", action="store_true")
     ap.add_argument("--sync-ledger", action="store_true", help="sinkronkan published.json dengan daftar post aktif di Zernio")
     ap.add_argument("--cancel", metavar="POST_ID")
+    ap.add_argument("--cancel-queue", action="store_true", help="proses upload/cancel/*.json (post lama yang diganti episode lain)")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--text-only", action="store_true")
     args = ap.parse_args()
@@ -580,6 +630,9 @@ def main():
         return 0
     if args.cancel:
         return cancel_post(args.cancel)
+    if args.cancel_queue:
+        process_cancel_queue(send=not args.dry_run)
+        return 0
     if args.check:
         check_account()
         return 0

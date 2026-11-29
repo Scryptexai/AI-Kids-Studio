@@ -1,0 +1,172 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "t01_hook_danger",
+      "a": 0,
+      "b": 70,
+      "note": "MOGOK DI BANJIR"
+    },
+    {
+      "id": 2,
+      "name": "t02_hook_danger",
+      "a": 70,
+      "b": 104,
+      "note": "ANDI TIDAK TAHU"
+    },
+    {
+      "id": 3,
+      "name": "t03_story_detail",
+      "a": 104,
+      "b": 141,
+      "note": "PUTAR KUNCI LAGI"
+    },
+    {
+      "id": 4,
+      "name": "t04_fail_crack",
+      "a": 141,
+      "b": 199,
+      "note": "KREK!"
+    },
+    {
+      "id": 5,
+      "name": "t05_story_wide",
+      "a": 199,
+      "b": 228,
+      "note": "APA YANG TERJADI?"
+    },
+    {
+      "id": 6,
+      "name": "t06_reveal_cutaway",
+      "a": 228,
+      "b": 314,
+      "note": "LUBANG NAPAS MESIN"
+    },
+    {
+      "id": 7,
+      "name": "t07_reveal_cutaway",
+      "a": 314,
+      "b": 383,
+      "note": "AIR TERISAP!"
+    },
+    {
+      "id": 8,
+      "name": "t08_reveal_cutaway",
+      "a": 383,
+      "b": 449,
+      "note": "MASUK RUANG BAKAR"
+    },
+    {
+      "id": 9,
+      "name": "t09_reveal_cutaway",
+      "a": 449,
+      "b": 515,
+      "note": "NORMALNYA..."
+    },
+    {
+      "id": 10,
+      "name": "t10_reveal_cutaway",
+      "a": 515,
+      "b": 552,
+      "note": "UDARA BISA MENGECIL"
+    },
+    {
+      "id": 11,
+      "name": "t11_reveal_cutaway",
+      "a": 552,
+      "b": 583,
+      "note": "AIR TIDAK BISA"
+    },
+    {
+      "id": 12,
+      "name": "t12_reveal_cutaway",
+      "a": 583,
+      "b": 653,
+      "note": "SEPERTI MENABRAK BATU"
+    },
+    {
+      "id": 13,
+      "name": "t13_fail_bend",
+      "a": 653,
+      "b": 715,
+      "note": "TENAGA HARUS LARI"
+    },
+    {
+      "id": 14,
+      "name": "t14_fail_bend",
+      "a": 715,
+      "b": 758,
+      "note": "BATANG PISTON BENGKOK"
+    },
+    {
+      "id": 15,
+      "name": "t15_story_wide",
+      "a": 758,
+      "b": 815,
+      "note": "WATER HAMMER"
+    },
+    {
+      "id": 16,
+      "name": "t16_story_wide",
+      "a": 815,
+      "b": 855,
+      "note": "TURUN MESIN"
+    },
+    {
+      "id": 17,
+      "name": "t17_hook_danger",
+      "a": 855,
+      "b": 926,
+      "note": "CUKUP SATU HAL"
+    },
+    {
+      "id": 18,
+      "name": "t18_fix_step",
+      "a": 926,
+      "b": 972,
+      "note": "DORONG KE TEMPAT KERING"
+    },
+    {
+      "id": 19,
+      "name": "t19_fix_step",
+      "a": 972,
+      "b": 1005,
+      "note": "PANGGIL MONTIR"
+    },
+    {
+      "id": 20,
+      "name": "t20_boundary_compare",
+      "a": 1005,
+      "b": 1076,
+      "note": "TIAP MOBIL BEDA"
+    },
+    {
+      "id": 21,
+      "name": "t21_boundary_compare",
+      "a": 1076,
+      "b": 1122,
+      "note": "CEK BUKU MANUAL"
+    },
+    {
+      "id": 22,
+      "name": "t22_closing_real",
+      "a": 1122,
+      "b": 1201,
+      "note": "PUTAR BALIK"
+    },
+    {
+      "id": 23,
+      "name": "t23_ab_poll_stage",
+      "a": 1201,
+      "b": 1264,
+      "note": "KAMU PILIH MANA?"
+    },
+    {
+      "id": 24,
+      "name": "t24_cta_white_stage",
+      "a": 1264,
+      "b": 1340,
+      "note": "TOMBOL PUTIH!"
+    }
+  ]
+}

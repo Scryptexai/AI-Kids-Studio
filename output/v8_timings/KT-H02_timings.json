@@ -1,0 +1,744 @@
+{
+  "episode_id": "KT-H02",
+  "duration_s": 44.65,
+  "fps": 30,
+  "total_frames": 1340,
+  "shot_count": 22,
+  "shots": [
+    {
+      "index": 0,
+      "id": "t01",
+      "recipe": "hook_danger",
+      "badge": "KOSONG?!",
+      "text": "Bendungan ini sengaja dibiarkan kosong.",
+      "ptr": [
+        [
+          0.0,
+          0.2,
+          -2.2
+        ],
+        "BENDUNGAN TANPA AIR"
+      ],
+      "objects": [
+        "dam_embankment_wall",
+        "reservoir_basin_grass",
+        "small_river_stream",
+        "grazing_cows"
+      ],
+      "scene": "dry_basin",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 0.0,
+      "speech_end_s": 1.956,
+      "start_s": 0.0,
+      "end_s": 2.011,
+      "frame_a": 0,
+      "frame_b": 60
+    },
+    {
+      "index": 1,
+      "id": "t02",
+      "recipe": "story_detail",
+      "badge": "TANPA DANAU",
+      "text": "Tak ada danau, cuma rumput.",
+      "ptr": [
+        [
+          -0.7,
+          0.2,
+          -2.4
+        ],
+        "CUMA RUMPUT"
+      ],
+      "objects": [
+        "reservoir_basin_grass",
+        "small_river_stream",
+        "grazing_cows",
+        "dragonflies"
+      ],
+      "scene": "dry_basin_close",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 2.066,
+      "speech_end_s": 3.441,
+      "start_s": 2.011,
+      "end_s": 3.489,
+      "frame_a": 60,
+      "frame_b": 105
+    },
+    {
+      "index": 2,
+      "id": "t03",
+      "recipe": "hook_danger",
+      "badge": "RATUSAN MILIAR",
+      "text": "Padahal biayanya ratusan miliar.",
+      "ptr": [
+        [
+          0.0,
+          0.2,
+          -2.2
+        ],
+        "TEMBOK BETON RAKSASA"
+      ],
+      "objects": [
+        "dam_embankment_wall",
+        "reservoir_basin_grass",
+        "small_river_stream",
+        "grazing_cows"
+      ],
+      "scene": "dry_basin",
+      "p_range": [
+        0.3,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 3.538,
+      "speech_end_s": 5.217,
+      "start_s": 3.489,
+      "end_s": 5.263,
+      "frame_a": 105,
+      "frame_b": 158
+    },
+    {
+      "index": 3,
+      "id": "t04",
+      "recipe": "story_wide",
+      "badge": "BENDUNGAN CIAWI",
+      "text": "Ini Bendungan Ciawi, di Bogor.",
+      "ptr": [
+        [
+          0.0,
+          0.9,
+          1.45
+        ],
+        "BOGOR, JAWA BARAT"
+      ],
+      "objects": [
+        "ciawi_name_sign",
+        "visitor_couple",
+        "dam_crest_road_railing"
+      ],
+      "scene": "ciawi_sign",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 5.309,
+      "speech_end_s": 7.044,
+      "start_s": 5.263,
+      "end_s": 7.095,
+      "frame_a": 158,
+      "frame_b": 213
+    },
+    {
+      "index": 4,
+      "id": "t05",
+      "recipe": "rising_threat",
+      "badge": "HUJAN DERAS!",
+      "text": "Hujan deras di Puncak.",
+      "ptr": [
+        [
+          -1.4,
+          2.8,
+          -2.0
+        ],
+        "PUNCAK, GEDE-PANGRANGO"
+      ],
+      "objects": [
+        "gede_pangrango_mountains",
+        "rain_clouds_puncak",
+        "rain_streaks"
+      ],
+      "scene": "mountain_clouds",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 7.146,
+      "speech_end_s": 8.22,
+      "start_s": 7.095,
+      "end_s": 8.274,
+      "frame_a": 213,
+      "frame_b": 248
+    },
+    {
+      "index": 5,
+      "id": "t06",
+      "recipe": "rising_threat",
+      "badge": "CILIWUNG BENGKAK",
+      "text": "Ciliwung bengkak, melaju ke Jakarta.",
+      "ptr": [
+        [
+          3.0,
+          0.4,
+          0.0
+        ],
+        "MENUJU JAKARTA"
+      ],
+      "objects": [
+        "ciliwung_river_water",
+        "flow_arrows_to_jakarta",
+        "jakarta_skyline_far",
+        "riverside_houses"
+      ],
+      "scene": "river_flood",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 8.328,
+      "speech_end_s": 10.216,
+      "start_s": 8.274,
+      "end_s": 10.265,
+      "frame_a": 248,
+      "frame_b": 308
+    },
+    {
+      "index": 6,
+      "id": "t07",
+      "recipe": "fail_overflow",
+      "badge": "BENDUNGAN BIASA",
+      "text": "Bendungan biasa sudah penuh,",
+      "ptr": [
+        [
+          0.0,
+          1.5,
+          0.6
+        ],
+        "SUDAH PENUH AIR"
+      ],
+      "objects": [
+        "conventional_dam_wall",
+        "full_reservoir_water",
+        "overflow_cascade"
+      ],
+      "scene": "full_dam",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 10.315,
+      "speech_end_s": 11.7,
+      "start_s": 10.265,
+      "end_s": 11.748,
+      "frame_a": 308,
+      "frame_b": 352
+    },
+    {
+      "index": 7,
+      "id": "t08",
+      "recipe": "fail_overflow",
+      "badge": "LEWAT BEGITU SAJA",
+      "text": "banjirnya lewat begitu saja.",
+      "ptr": [
+        [
+          0.0,
+          1.5,
+          0.6
+        ],
+        "AIR MELIMPAS"
+      ],
+      "objects": [
+        "conventional_dam_wall",
+        "full_reservoir_water",
+        "overflow_cascade"
+      ],
+      "scene": "full_dam",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 11.796,
+      "speech_end_s": 13.387,
+      "start_s": 11.748,
+      "end_s": 13.434,
+      "frame_a": 352,
+      "frame_b": 403
+    },
+    {
+      "index": 8,
+      "id": "t09",
+      "recipe": "reveal_cutaway",
+      "badge": "CIAWI KOSONG",
+      "text": "Ciawi kosong, jadi ia bisa menelan banjir.",
+      "ptr": [
+        [
+          0.0,
+          1.0,
+          -3.2
+        ],
+        "RUANG TAMPUNG KOSONG"
+      ],
+      "objects": [
+        "embankment_section",
+        "conduit_tunnel",
+        "empty_storage_volume"
+      ],
+      "scene": "dam_cutaway",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 13.48,
+      "speech_end_s": 16.13,
+      "start_s": 13.434,
+      "end_s": 16.178,
+      "frame_a": 403,
+      "frame_b": 485
+    },
+    {
+      "index": 9,
+      "id": "t10",
+      "recipe": "reveal_cutaway",
+      "badge": "TEROWONGAN KECIL",
+      "text": "Di dasarnya ada terowongan kecil.",
+      "ptr": [
+        [
+          0.0,
+          0.24,
+          1.6
+        ],
+        "LUBANG PENGATUR"
+      ],
+      "objects": [
+        "conduit_tunnel",
+        "flood_water_particles",
+        "inflow_arrows_big",
+        "outflow_arrow_small"
+      ],
+      "scene": "conduit",
+      "p_range": [
+        0.0,
+        0.45
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 16.227,
+      "speech_end_s": 18.03,
+      "start_s": 16.178,
+      "end_s": 18.079,
+      "frame_a": 485,
+      "frame_b": 542
+    },
+    {
+      "index": 10,
+      "id": "t11",
+      "recipe": "reveal_cutaway",
+      "badge": "MASUK DERAS",
+      "text": "Air masuk deras,",
+      "ptr": [
+        [
+          0.0,
+          0.24,
+          1.6
+        ],
+        "BANJIR MASUK"
+      ],
+      "objects": [
+        "conduit_tunnel",
+        "flood_water_particles",
+        "inflow_arrows_big",
+        "outflow_arrow_small"
+      ],
+      "scene": "conduit",
+      "p_range": [
+        0.4,
+        0.75
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 18.128,
+      "speech_end_s": 18.755,
+      "start_s": 18.079,
+      "end_s": 18.929,
+      "frame_a": 542,
+      "frame_b": 568
+    },
+    {
+      "index": 11,
+      "id": "t12",
+      "recipe": "reveal_cutaway",
+      "badge": "KELUAR PELAN",
+      "text": "keluar pelan-pelan.",
+      "ptr": [
+        [
+          0.0,
+          0.24,
+          1.6
+        ],
+        "ALIRAN DIBATASI"
+      ],
+      "objects": [
+        "conduit_tunnel",
+        "flood_water_particles",
+        "inflow_arrows_big",
+        "outflow_arrow_small"
+      ],
+      "scene": "conduit",
+      "p_range": [
+        0.7,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 18.755,
+      "speech_end_s": 19.507,
+      "start_s": 18.929,
+      "end_s": 19.779,
+      "frame_a": 568,
+      "frame_b": 593
+    },
+    {
+      "index": 12,
+      "id": "t13",
+      "recipe": "climax_fill",
+      "badge": "6 JUTA m³",
+      "text": "Sisanya tertahan: enam juta meter kubik.",
+      "ptr": [
+        [
+          0.0,
+          1.0,
+          -2.4
+        ],
+        "6,05 JUTA METER KUBIK"
+      ],
+      "objects": [
+        "reservoir_flood_water",
+        "dam_embankment_wall",
+        "flood_gauge_post"
+      ],
+      "scene": "basin_filling",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 19.507,
+      "speech_end_s": 21.841,
+      "start_s": 19.779,
+      "end_s": 21.889,
+      "frame_a": 593,
+      "frame_b": 657
+    },
+    {
+      "index": 13,
+      "id": "t14",
+      "recipe": "relief",
+      "badge": "ARUS KE JAKARTA",
+      "text": "Arus ke Jakarta turun",
+      "ptr": [
+        [
+          0.6,
+          0.3,
+          0.0
+        ],
+        "CILIWUNG HILIR"
+      ],
+      "objects": [
+        "ciliwung_river_water",
+        "flow_arrows_to_jakarta",
+        "riverside_houses",
+        "residents_on_bridge"
+      ],
+      "scene": "downstream_calm",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 21.938,
+      "speech_end_s": 23.307,
+      "start_s": 21.889,
+      "end_s": 23.408,
+      "frame_a": 657,
+      "frame_b": 702
+    },
+    {
+      "index": 14,
+      "id": "t15",
+      "recipe": "relief",
+      "badge": "−111 m³/DETIK",
+      "text": "seratus sebelas meter kubik per detik.",
+      "ptr": [
+        [
+          0.6,
+          0.3,
+          0.0
+        ],
+        "DEBIT BANJIR DIPANGKAS"
+      ],
+      "objects": [
+        "ciliwung_river_water",
+        "flow_arrows_to_jakarta",
+        "riverside_houses",
+        "residents_on_bridge"
+      ],
+      "scene": "downstream_calm",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 23.509,
+      "speech_end_s": 26.263,
+      "start_s": 23.408,
+      "end_s": 26.373,
+      "frame_a": 702,
+      "frame_b": 791
+    },
+    {
+      "index": 15,
+      "id": "t16",
+      "recipe": "relief",
+      "badge": "DILEPAS PERLAHAN",
+      "text": "Hujan reda, air dilepas perlahan,",
+      "ptr": [
+        [
+          0.0,
+          0.3,
+          1.0
+        ],
+        "SETELAH HUJAN REDA"
+      ],
+      "objects": [
+        "dam_embankment_wall",
+        "flood_gauge_post",
+        "controlled_release_jet"
+      ],
+      "scene": "basin_drain",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 26.484,
+      "speech_end_s": 28.415,
+      "start_s": 26.373,
+      "end_s": 28.468,
+      "frame_a": 791,
+      "frame_b": 854
+    },
+    {
+      "index": 16,
+      "id": "t17",
+      "recipe": "relief",
+      "badge": "KOSONG LAGI",
+      "text": "lalu kosong lagi, menunggu badai berikutnya.",
+      "ptr": [
+        [
+          0.0,
+          0.3,
+          1.0
+        ],
+        "SIAP BADAI BERIKUTNYA"
+      ],
+      "objects": [
+        "dam_embankment_wall",
+        "flood_gauge_post",
+        "controlled_release_jet"
+      ],
+      "scene": "basin_drain",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 28.521,
+      "speech_end_s": 30.742,
+      "start_s": 28.468,
+      "end_s": 30.791,
+      "frame_a": 854,
+      "frame_b": 924
+    },
+    {
+      "index": 17,
+      "id": "t18",
+      "recipe": "boundary_city",
+      "badge": "TAK CUKUP SENDIRI",
+      "text": "Tapi satu bendungan tak cukup untuk Jakarta.",
+      "ptr": [
+        [
+          -1.3,
+          2.7,
+          0.4
+        ],
+        "BANJIR JAKARTA"
+      ],
+      "objects": [
+        "jakarta_towers_cluster",
+        "flood_plan_puzzle_tiles",
+        "kanal_banjir_canal"
+      ],
+      "scene": "jakarta_city",
+      "p_range": [
+        0.0,
+        0.6
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 30.84,
+      "speech_end_s": 32.973,
+      "start_s": 30.791,
+      "end_s": 33.02,
+      "frame_a": 924,
+      "frame_b": 991
+    },
+    {
+      "index": 18,
+      "id": "t19",
+      "recipe": "boundary_city",
+      "badge": "SATU KEPINGAN (±12%)",
+      "text": "Ia cuma satu kepingan, bersama kanal dan sungai.",
+      "ptr": [
+        [
+          -1.3,
+          2.7,
+          0.4
+        ],
+        "+ KANAL & SUNGAI"
+      ],
+      "objects": [
+        "jakarta_towers_cluster",
+        "flood_plan_puzzle_tiles",
+        "kanal_banjir_canal"
+      ],
+      "scene": "jakarta_city",
+      "p_range": [
+        0.4,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 33.066,
+      "speech_end_s": 35.297,
+      "start_s": 33.02,
+      "end_s": 35.346,
+      "frame_a": 991,
+      "frame_b": 1060
+    },
+    {
+      "index": 19,
+      "id": "t20",
+      "recipe": "hook_danger",
+      "badge": "KOSONGNYA BEKERJA",
+      "text": "Lain kali lewat Ciawi saat hujan: kosongnya sedang bekerja.",
+      "ptr": [
+        [
+          0.0,
+          0.2,
+          -2.2
+        ],
+        "SENJATA ANTI BANJIR"
+      ],
+      "objects": [
+        "dam_embankment_wall",
+        "reservoir_basin_grass",
+        "small_river_stream",
+        "grazing_cows"
+      ],
+      "scene": "dry_basin",
+      "p_range": [
+        0.0,
+        0.6
+      ],
+      "boundary": false,
+      "closing": true,
+      "speech_start_s": 35.396,
+      "speech_end_s": 39.524,
+      "start_s": 35.346,
+      "end_s": 39.524,
+      "frame_a": 1060,
+      "frame_b": 1186
+    },
+    {
+      "index": 20,
+      "id": "t21",
+      "recipe": "ab_poll_stage",
+      "badge": "KAMU PILIH MANA?",
+      "text": "Lebih jenius: bendungan kosong, atau terowongan banjir?",
+      "ptr": [
+        [
+          0.0,
+          0.8,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "poll_plinth_dry_dam",
+        "poll_plinth_flood_tunnel"
+      ],
+      "scene": "poll",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 39.524,
+      "speech_end_s": 42.422,
+      "start_s": 39.524,
+      "end_s": 42.471,
+      "frame_a": 1186,
+      "frame_b": 1274
+    },
+    {
+      "index": 21,
+      "id": "t22",
+      "recipe": "cta_white_stage",
+      "badge": "TOMBOL PUTIH!",
+      "text": "Tekan tombol putih. Karena di Bogor,",
+      "ptr": [
+        [
+          0.0,
+          0.6,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "cta_pedestal_h02",
+        "white_subscribe_3d_h02",
+        "cursor_click_hand_h02"
+      ],
+      "scene": "cta",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 42.519,
+      "speech_end_s": 44.4,
+      "start_s": 42.471,
+      "end_s": 44.65,
+      "frame_a": 1274,
+      "frame_b": 1340
+    }
+  ]
+}

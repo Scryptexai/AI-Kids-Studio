@@ -359,6 +359,71 @@
       "scheduledFor": "2026-12-03T20:30:00",
       "timezone": "Asia/Makassar",
       "quality_revision": "v7_storytelling_20plus_shots_50plus_objects_14lufs"
+    },
+    "KT-H01": {
+      "video": "KT-H01_1080x1920_v8_master.mp4",
+      "thumbnail": "KT-H01_thumbnail.jpg",
+      "drive_file_id": "14v9coa_Wq5VRtB3KqLhBSzcWUMxZWIDM",
+      "size_bytes": 11409696,
+      "sha256": "f23dc34a7f92255856225e3af2db2e6d9805f6c4cd99c7c4a568ed4e80750e80",
+      "duration_seconds": 44.64,
+      "resolution": "1080x1920",
+      "slot": "PAGI_SHORT",
+      "scheduledFor": "2026-11-30T08:00:00",
+      "timezone": "Asia/Makassar",
+      "quality_revision": "v8_hot_hooks_45s_20plus_shots_50plus_objects_14lufs"
+    },
+    "KT-H02": {
+      "video": "KT-H02_1080x1920_v8_master.mp4",
+      "thumbnail": "KT-H02_thumbnail.jpg",
+      "drive_file_id": "1HlDt2trWiXQEqDswShJHV3Xl_d0Z5Ucw",
+      "size_bytes": 12642862,
+      "sha256": "c55fb7cb980076522b9eff6afd2e42feccb1da6d94efde5333dab0e601fb0c1f",
+      "duration_seconds": 44.65,
+      "resolution": "1080x1920",
+      "slot": "SIANG_SHORT",
+      "scheduledFor": "2026-11-30T12:30:00",
+      "timezone": "Asia/Makassar",
+      "quality_revision": "v8_hot_hooks_45s_20plus_shots_50plus_objects_14lufs"
+    },
+    "KT-H03": {
+      "video": "KT-H03_1080x1920_v8_master.mp4",
+      "thumbnail": "KT-H03_thumbnail.jpg",
+      "drive_file_id": "1mXlzCJ2psLbdUfxL_FD7jt-NF_WRmCEd",
+      "size_bytes": 9770888,
+      "sha256": "bf3528ecc0fc4483a030957f75158f485360f8ef114fa3ec44ba7fab1e33b822",
+      "duration_seconds": 44.88,
+      "resolution": "1080x1920",
+      "slot": "MALAM_SHORT",
+      "scheduledFor": "2026-11-30T20:30:00",
+      "timezone": "Asia/Makassar",
+      "quality_revision": "v8_hot_hooks_45s_20plus_shots_50plus_objects_14lufs"
+    },
+    "KT-H04": {
+      "video": "KT-H04_1080x1920_v8_master.mp4",
+      "thumbnail": "KT-H04_thumbnail.jpg",
+      "drive_file_id": "152MTaq_Q76kgl36ug6eCiYNbm1Ir5aXY",
+      "size_bytes": 10232502,
+      "sha256": "b04dbfd4b84324fb79eda0db10bb91bbc42309bdebc4fe01d77c8f65aa74bf91",
+      "duration_seconds": 44.7,
+      "resolution": "1080x1920",
+      "slot": "PAGI_SHORT",
+      "scheduledFor": "2026-12-01T08:00:00",
+      "timezone": "Asia/Makassar",
+      "quality_revision": "v8_hot_hooks_45s_20plus_shots_50plus_objects_14lufs"
+    },
+    "KT-H05": {
+      "video": "KT-H05_1080x1920_v8_master.mp4",
+      "thumbnail": "KT-H05_thumbnail.jpg",
+      "drive_file_id": "1pZYur_v5LmKdyLZN4qr-h5B8mRHS9obe",
+      "size_bytes": 10998078,
+      "sha256": "235906079786efdffc480201f94c23384cd7ca7b1e7907210eeeff0d61bedd34",
+      "duration_seconds": 44.65,
+      "resolution": "1080x1920",
+      "slot": "SIANG_SHORT",
+      "scheduledFor": "2026-12-01T12:30:00",
+      "timezone": "Asia/Makassar",
+      "quality_revision": "v8_hot_hooks_45s_20plus_shots_50plus_objects_14lufs"
     }
   }
 }

@@ -1,0 +1,37 @@
+{
+  "episode": "KT-H02",
+  "slot_label": "SIANG_SHORT",
+  "video": "KT-H02_1080x1920_v8_master.mp4",
+  "thumbnail": "KT-H02_thumbnail.jpg",
+  "drive_file_id": "1HlDt2trWiXQEqDswShJHV3Xl_d0Z5Ucw",
+  "size_bytes": 12642862,
+  "sha256": "c55fb7cb980076522b9eff6afd2e42feccb1da6d94efde5333dab0e601fb0c1f",
+  "title": "Bendungan Ini Sengaja Dibiarkan Kosong — dan Itu yang Melindungi Jakarta #Shorts",
+  "hook": "Bendungan ini sengaja dibiarkan kosong.",
+  "description": "Bendungan ini sengaja dibiarkan kosong. Tak ada danau, cuma rumput. Padahal biayanya ratusan miliar. Ini Bendungan Ciawi, di Bogor. Hujan deras di Puncak. Ciliwung bengkak, melaju ke Jakarta. Bendungan biasa sudah penuh, banjirnya lewat begitu saja. Ciawi kosong, jadi ia bisa menelan banjir. Di dasarnya ada terowongan kecil. Air masuk deras, keluar pelan-pelan. Sisanya tertahan: enam juta meter kubik. Arus ke Jakarta turun seratus sebelas meter kubik per detik. Hujan reda, air dilepas perlahan, lalu kosong lagi, menunggu badai berikutnya.\n\nBatas akurasi: Satu bendungan tak cukup untuk Jakarta. Ia cuma satu kepingan, bersama kanal dan sungai.\n\nLain kali lewat Ciawi saat hujan: kosongnya sedang bekerja.\n\nReferensi: Kementerian PUPR / Ditjen SDA — Bendungan Ciawi & Sukamahi (dry dam), kapasitas 6,05 juta m³, reduksi debit 111,75 m³/detik.\n\nPertanyaan diskusi: Penahan banjir mana yang lebih jenius? (BENDUNGAN KOSONG vs TEROWONGAN BANJIR)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "tags": [
+    "Knot Theory",
+    "bendungan ciawi",
+    "bendungan kering",
+    "dry dam",
+    "banjir jakarta",
+    "teknik sipil",
+    "edukasi sains",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Penahan banjir mana yang lebih jenius? (BENDUNGAN KOSONG vs TEROWONGAN BANJIR) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
+  "scheduledFor": "2026-11-30T12:30:00",
+  "timezone": "Asia/Makassar",
+  "replaces": "KT-S14",
+  "render_provenance": {
+    "engine": "ai-kids-studio-3d-cpp",
+    "entrypoint": "src/knot_v8_director.py",
+    "manifest": "upload/provenance/KT-H02.json"
+  }
+}

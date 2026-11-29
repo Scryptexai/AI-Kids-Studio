@@ -1,0 +1,37 @@
+{
+  "episode": "KT-H05",
+  "slot_label": "SIANG_SHORT",
+  "video": "KT-H05_1080x1920_v8_master.mp4",
+  "thumbnail": "KT-H05_thumbnail.jpg",
+  "drive_file_id": "1pZYur_v5LmKdyLZN4qr-h5B8mRHS9obe",
+  "size_bytes": 10998078,
+  "sha256": "235906079786efdffc480201f94c23384cd7ca7b1e7907210eeeff0d61bedd34",
+  "title": "Mobilmu Mogok di Banjir? Jangan Distarter — Ini yang Terjadi di Dalam Mesin #Shorts",
+  "hook": "Mobilmu mogok di banjir. Jangan distarter!",
+  "description": "Mobilmu mogok di banjir. Jangan distarter! Andi tidak tahu itu. Ia putar kunci lagi. Krek! Logam patah di dalam mesin. Apa yang terjadi? Lubang napas mesin sering ada di depan, rendah. Saat menerobos, air ikut terisap. Masuk ke ruang bakar, di atas piston. Normalnya, piston memampatkan udara. Udara bisa mengecil. Air tidak bisa. Piston menabrak air seperti menabrak batu. Tenaganya harus lari ke suatu tempat: batang pistonnya bengkok. Bengkel menyebutnya water hammer. Mesinnya harus dibongkar. Padahal cukup satu hal: jangan starter ulang. Dorong mobil ke tempat kering, lalu panggil montir.\n\nBatas akurasi: Tiap mobil beda tinggi lubang napasnya. Cek batasnya di buku manual.\n\nLain kali air sampai separuh ban, putar balik.\n\nReferensi: Prinsip mesin pembakaran dalam (air tidak dapat dimampatkan → hydrolock / water hammer); panduan kedalaman genangan aman di buku manual kendaraan.\n\nPertanyaan diskusi: Kamu pernah nekat terobos banjir? (PERNAH, AMAN vs PERNAH, MOGOK)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "tags": [
+    "Knot Theory",
+    "mobil mogok banjir",
+    "water hammer",
+    "hydrolock",
+    "mesin mobil",
+    "tips musim hujan",
+    "edukasi otomotif",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Kamu pernah nekat terobos banjir? (PERNAH, AMAN vs PERNAH, MOGOK) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
+  "scheduledFor": "2026-12-01T12:30:00",
+  "timezone": "Asia/Makassar",
+  "replaces": "KT-R03",
+  "render_provenance": {
+    "engine": "ai-kids-studio-3d-cpp",
+    "entrypoint": "src/knot_v8_director.py",
+    "manifest": "upload/provenance/KT-H05.json"
+  }
+}

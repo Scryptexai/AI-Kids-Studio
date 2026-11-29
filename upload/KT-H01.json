@@ -1,0 +1,37 @@
+{
+  "episode": "KT-H01",
+  "slot_label": "PAGI_SHORT",
+  "video": "KT-H01_1080x1920_v8_master.mp4",
+  "thumbnail": "KT-H01_thumbnail.jpg",
+  "drive_file_id": "14v9coa_Wq5VRtB3KqLhBSzcWUMxZWIDM",
+  "size_bytes": 11409696,
+  "sha256": "f23dc34a7f92255856225e3af2db2e6d9805f6c4cd99c7c4a568ed4e80750e80",
+  "title": "Wajan Minyakmu Terbakar, Kamu Siram Air — Ini yang Terjadi Sedetik Kemudian #Shorts",
+  "hook": "Wajan minyakmu terbakar. Kamu siram air.",
+  "description": "Wajan minyakmu terbakar. Kamu siram air. Sedetik kemudian, bum! Bola api menyembur ke langit-langit. Kok air malah memperparah api? Kita mundur dua detik. Minyak yang menyala ini lebih dari tiga ratus derajat. Air lebih berat, ia tenggelam ke dasar wajan. Di sana, air langsung mendidih. Segelas air jadi uap, hampir dua ribu kali lipat. Uap itu melesat ke atas, membawa jutaan tetes minyak menyala. Kabut minyak bertemu udara, terbakar serentak. Lalu apa yang benar? Matikan kompor. Tutup wajan dengan tutup panci. Api kehabisan oksigen, padam dalam detik. Jangan diintip sampai dingin.\n\nBatas akurasi: Kalau api sudah menjalar ke lemari, keluar, telepon pemadam kebakaran.\n\nIngat: minyak terbakar ditutup, bukan disiram.\n\nReferensi: NFPA — Cooking Fire Safety; US Fire Administration — Grease fire guidance; sifat fisika uap air (ekspansi ±1.700x).\n\nPertanyaan diskusi: Jujur, refleks pertamamu dulu apa? (CARI TUTUP PANCI vs CARI GELAS AIR)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "tags": [
+    "Knot Theory",
+    "minyak terbakar",
+    "kebakaran dapur",
+    "jangan siram air",
+    "keselamatan rumah",
+    "fisika sehari-hari",
+    "edukasi sains",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Jujur, refleks pertamamu dulu apa? (CARI TUTUP PANCI vs CARI GELAS AIR) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
+  "scheduledFor": "2026-11-30T08:00:00",
+  "timezone": "Asia/Makassar",
+  "replaces": "KT-S13",
+  "render_provenance": {
+    "engine": "ai-kids-studio-3d-cpp",
+    "entrypoint": "src/knot_v8_director.py",
+    "manifest": "upload/provenance/KT-H01.json"
+  }
+}

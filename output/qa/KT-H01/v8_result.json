@@ -1,0 +1,11 @@
+{
+  "episode_id": "KT-H01",
+  "master_mp4": "/home/user/AI-Kids-Studio/output/KT-H01_master.mp4",
+  "thumbnail_jpg": "/home/user/AI-Kids-Studio/upload/thumbs/KT-H01_thumbnail.jpg",
+  "duration_s": 44.644,
+  "total_frames": 1339,
+  "fps": 30,
+  "bytes": 11409696,
+  "sha256": "f23dc34a7f92255856225e3af2db2e6d9805f6c4cd99c7c4a568ed4e80750e80",
+  "qa_headline": "SPECS 1080x1920 30/1 fps, 1339 frames, 44.633 s; audio: aac 48000 Hz 2ch | LOUDNESS I:         -14.0 LUFS | LRA:         1.8 LU | Peak:       -1.9 dBFS | SILENCES none | FRAMES 1339; black []; unplanned white []; frozen spans >=12f []"
+}

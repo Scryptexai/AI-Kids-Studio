@@ -1,0 +1,11 @@
+{
+  "episode": "KT-H05",
+  "status": "requested",
+  "approved": true,
+  "slot": "SIANG_SHORT",
+  "scheduledFor": "2026-12-01T12:30:00",
+  "timezone": "Asia/Makassar",
+  "visibility": "public",
+  "revision": "v8_hot_hooks_45s_20plus_shots_50plus_objects_14lufs",
+  "master_sha256": "235906079786efdffc480201f94c23384cd7ca7b1e7907210eeeff0d61bedd34"
+}

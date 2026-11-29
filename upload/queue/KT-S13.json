@@ -1,11 +1,12 @@
 {
   "episode": "KT-S13",
-  "status": "requested",
+  "status": "replaced",
   "approved": true,
   "slot": "PAGI_SHORT",
   "scheduledFor": "2026-11-30T08:00:00",
   "timezone": "Asia/Makassar",
   "visibility": "public",
   "revision": "v5_cartoon_3d_short_phrase_locked_14lufs",
-  "master_sha256": "306528a6dc13e6ae4fdc827685a3d7da554ea575c6eabab93e5ba1ec5cc47bad"
+  "master_sha256": "306528a6dc13e6ae4fdc827685a3d7da554ea575c6eabab93e5ba1ec5cc47bad",
+  "replaced_by": "KT-H01"
 }

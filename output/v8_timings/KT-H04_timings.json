@@ -1,0 +1,744 @@
+{
+  "episode_id": "KT-H04",
+  "duration_s": 44.698,
+  "fps": 30,
+  "total_frames": 1341,
+  "shot_count": 22,
+  "shots": [
+    {
+      "index": 0,
+      "id": "t01",
+      "recipe": "hook_danger",
+      "badge": "SEKOLAH TENGGELAM",
+      "text": "Di Demak, ada sekolah yang tinggal atapnya.",
+      "ptr": [
+        [
+          0.0,
+          1.55,
+          -0.6
+        ],
+        "TINGGAL ATAPNYA"
+      ],
+      "objects": [
+        "sunken_school",
+        "flag_pole_merah_putih",
+        "fishing_boat",
+        "fisherman_in_boat"
+      ],
+      "scene": "school_roof",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 0.0,
+      "speech_end_s": 2.057,
+      "start_s": 0.0,
+      "end_s": 2.12,
+      "frame_a": 0,
+      "frame_b": 64
+    },
+    {
+      "index": 1,
+      "id": "t02",
+      "recipe": "story_detail",
+      "badge": "AIR SAMPAI JENDELA",
+      "text": "Air laut sampai jendela kelas.",
+      "ptr": [
+        [
+          -0.6,
+          0.75,
+          -0.05
+        ],
+        "JENDELA KELAS"
+      ],
+      "objects": [
+        "sunken_school",
+        "flooded_classroom_desks"
+      ],
+      "scene": "school_window",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 2.184,
+      "speech_end_s": 3.79,
+      "start_s": 2.12,
+      "end_s": 3.854,
+      "frame_a": 64,
+      "frame_b": 116
+    },
+    {
+      "index": 2,
+      "id": "t03",
+      "recipe": "story_wide",
+      "badge": "JEMBATAN KAYU",
+      "text": "Warga berjalan di jembatan kayu.",
+      "ptr": [
+        [
+          -1.9,
+          1.1,
+          0.6
+        ],
+        "BEKAS JALAN DESA"
+      ],
+      "objects": [
+        "wooden_boardwalk",
+        "residents_walking",
+        "submerged_old_road"
+      ],
+      "scene": "boardwalk",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 3.919,
+      "speech_end_s": 5.531,
+      "start_s": 3.854,
+      "end_s": 5.598,
+      "frame_a": 116,
+      "frame_b": 168
+    },
+    {
+      "index": 3,
+      "id": "t04",
+      "recipe": "story_myth",
+      "badge": "LAUT NAIK?",
+      "text": "Semua mengira laut naik.",
+      "ptr": [
+        [
+          0.0,
+          1.9,
+          0.0
+        ],
+        "SEMUA MENGIRA BEGITU"
+      ],
+      "objects": [
+        "big_up_arrow_sea",
+        "residents_thinking",
+        "thought_question_marks"
+      ],
+      "scene": "sea_rise",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 5.665,
+      "speech_end_s": 6.918,
+      "start_s": 5.598,
+      "end_s": 7.041,
+      "frame_a": 168,
+      "frame_b": 211
+    },
+    {
+      "index": 4,
+      "id": "t05",
+      "recipe": "reveal_detail",
+      "badge": "CUMA MILIMETER",
+      "text": "Laut naik, cuma milimeter per tahun.",
+      "ptr": [
+        [
+          0.0,
+          0.62,
+          0.05
+        ],
+        "±3–4 mm / TAHUN"
+      ],
+      "objects": [
+        "tide_gauge_staff",
+        "mm_rise_marker",
+        "magnifier_lens"
+      ],
+      "scene": "ruler_mm",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 7.164,
+      "speech_end_s": 9.124,
+      "start_s": 7.041,
+      "end_s": 9.189,
+      "frame_a": 211,
+      "frame_b": 276
+    },
+    {
+      "index": 5,
+      "id": "t06",
+      "recipe": "reveal_twist",
+      "badge": "YANG TURUN: TANAHNYA",
+      "text": "Yang turun jauh lebih cepat: tanahnya.",
+      "ptr": [
+        [
+          -0.6,
+          1.6,
+          0.5
+        ],
+        "TANAH AMBLES"
+      ],
+      "objects": [
+        "land_block_sinking",
+        "reference_post_fixed",
+        "down_arrow_red",
+        "sea_level_line"
+      ],
+      "scene": "ground_drop",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 9.254,
+      "speech_end_s": 11.45,
+      "start_s": 9.189,
+      "end_s": 11.514,
+      "frame_a": 276,
+      "frame_b": 345
+    },
+    {
+      "index": 6,
+      "id": "t07",
+      "recipe": "reveal_twist",
+      "badge": "HINGGA ±10 CM / TAHUN",
+      "text": "Bisa sampai sepuluh senti setahun.",
+      "ptr": [
+        [
+          -0.6,
+          1.6,
+          0.5
+        ],
+        "SEPULUH SENTI"
+      ],
+      "objects": [
+        "land_block_sinking",
+        "reference_post_fixed",
+        "down_arrow_red",
+        "sea_level_line"
+      ],
+      "scene": "ground_drop",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 11.579,
+      "speech_end_s": 13.531,
+      "start_s": 11.514,
+      "end_s": 13.598,
+      "frame_a": 345,
+      "frame_b": 408
+    },
+    {
+      "index": 7,
+      "id": "t08",
+      "recipe": "reveal_cutaway",
+      "badge": "KITA BELAH",
+      "text": "Kok bisa? Kita belah tanahnya.",
+      "ptr": [
+        [
+          0.0,
+          1.6,
+          0.5
+        ],
+        "LAPISAN TANAH"
+      ],
+      "objects": [
+        "soil_layers_section",
+        "clay_pores_water",
+        "aquifer_water_band",
+        "village_house_on_top"
+      ],
+      "scene": "soil_section",
+      "p_range": [
+        0.0,
+        0.4
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 13.664,
+      "speech_end_s": 15.003,
+      "start_s": 13.598,
+      "end_s": 15.07,
+      "frame_a": 408,
+      "frame_b": 452
+    },
+    {
+      "index": 8,
+      "id": "t09",
+      "recipe": "reveal_cutaway",
+      "badge": "LUMPUR SEPERTI SPONS",
+      "text": "Pesisirnya berdiri di atas lumpur penuh air.",
+      "ptr": [
+        [
+          0.0,
+          1.6,
+          0.5
+        ],
+        "LUMPUR MUDA PENUH AIR"
+      ],
+      "objects": [
+        "soil_layers_section",
+        "clay_pores_water",
+        "aquifer_water_band",
+        "village_house_on_top"
+      ],
+      "scene": "soil_section",
+      "p_range": [
+        0.4,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 15.138,
+      "speech_end_s": 17.346,
+      "start_s": 15.07,
+      "end_s": 17.407,
+      "frame_a": 452,
+      "frame_b": 522
+    },
+    {
+      "index": 9,
+      "id": "t10",
+      "recipe": "reveal_cutaway",
+      "badge": "SUMUR DALAM",
+      "text": "Sumur dalam menyedot air tanahnya.",
+      "ptr": [
+        [
+          1.0,
+          2.5,
+          0.4
+        ],
+        "AIR TANAH DISEDOT"
+      ],
+      "objects": [
+        "factory_building",
+        "deep_well_pipes",
+        "well_pump_units",
+        "water_up_arrows",
+        "soil_layers_section"
+      ],
+      "scene": "deep_wells",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 17.468,
+      "speech_end_s": 19.135,
+      "start_s": 17.407,
+      "end_s": 19.197,
+      "frame_a": 522,
+      "frame_b": 576
+    },
+    {
+      "index": 10,
+      "id": "t11",
+      "recipe": "reveal_detail",
+      "badge": "BUTIRAN MERAPAT",
+      "text": "Airnya keluar, butiran lumpur merapat.",
+      "ptr": [
+        [
+          0.0,
+          0.5,
+          0.2
+        ],
+        "AIR KELUAR"
+      ],
+      "objects": [
+        "clay_plate_grains",
+        "water_escaping",
+        "compression_arrows"
+      ],
+      "scene": "compaction",
+      "p_range": [
+        0.0,
+        0.6
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 19.258,
+      "speech_end_s": 21.294,
+      "start_s": 19.197,
+      "end_s": 21.355,
+      "frame_a": 576,
+      "frame_b": 641
+    },
+    {
+      "index": 11,
+      "id": "t12",
+      "recipe": "reveal_detail",
+      "badge": "PERMANEN",
+      "text": "Permanen.",
+      "ptr": [
+        [
+          0.0,
+          0.5,
+          0.2
+        ],
+        "TAK BISA MENGEMBANG LAGI"
+      ],
+      "objects": [
+        "clay_plate_grains",
+        "water_escaping",
+        "compression_arrows"
+      ],
+      "scene": "compaction",
+      "p_range": [
+        0.6,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 21.416,
+      "speech_end_s": 21.84,
+      "start_s": 21.355,
+      "end_s": 22.205,
+      "frame_a": 641,
+      "frame_b": 666
+    },
+    {
+      "index": 12,
+      "id": "t13",
+      "recipe": "rising_threat",
+      "badge": "ROB TIAP PASANG",
+      "text": "Tanah turun, rob datang tiap pasang.",
+      "ptr": [
+        [
+          0.0,
+          0.8,
+          0.0
+        ],
+        "AIR LAUT MASUK"
+      ],
+      "objects": [
+        "sunken_school",
+        "sea_water_rob",
+        "stilt_houses",
+        "tide_up_arrow"
+      ],
+      "scene": "tide_flood",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 21.971,
+      "speech_end_s": 24.289,
+      "start_s": 22.205,
+      "end_s": 24.357,
+      "frame_a": 666,
+      "frame_b": 731
+    },
+    {
+      "index": 13,
+      "id": "t14",
+      "recipe": "fail_cycle",
+      "badge": "DITINGGIKAN, TENGGELAM LAGI",
+      "text": "Rumah ditinggikan, tenggelam lagi.",
+      "ptr": [
+        [
+          0.4,
+          0.6,
+          -0.78
+        ],
+        "LANTAI BARU"
+      ],
+      "objects": [
+        "raised_floor_layers",
+        "raised_house_shrinking_door",
+        "resident_family"
+      ],
+      "scene": "house_raise",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 24.424,
+      "speech_end_s": 26.468,
+      "start_s": 24.357,
+      "end_s": 26.535,
+      "frame_a": 731,
+      "frame_b": 796
+    },
+    {
+      "index": 14,
+      "id": "t15",
+      "recipe": "solution_big",
+      "badge": "TEMBOK LAUT RAKSASA",
+      "text": "Kini direncanakan tembok laut,",
+      "ptr": [
+        [
+          0.0,
+          1.4,
+          0.0
+        ],
+        "TANGGUL LAUT"
+      ],
+      "objects": [
+        "giant_sea_wall_segment",
+        "incoming_waves",
+        "construction_crane"
+      ],
+      "scene": "sea_wall",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 26.602,
+      "speech_end_s": 28.082,
+      "start_s": 26.535,
+      "end_s": 28.195,
+      "frame_a": 796,
+      "frame_b": 846
+    },
+    {
+      "index": 15,
+      "id": "t16",
+      "recipe": "solution_big",
+      "badge": "±575 KM",
+      "text": "sepanjang lima ratus tujuh puluh lima kilometer.",
+      "ptr": [
+        [
+          0.0,
+          0.2,
+          -0.15
+        ],
+        "BANTEN → JAWA TIMUR"
+      ],
+      "objects": [
+        "java_island_tile",
+        "north_coast_wall_line",
+        "city_dots_pantura"
+      ],
+      "scene": "java_map",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 28.308,
+      "speech_end_s": 30.801,
+      "start_s": 28.195,
+      "end_s": 30.866,
+      "frame_a": 846,
+      "frame_b": 926
+    },
+    {
+      "index": 16,
+      "id": "t17",
+      "recipe": "solution_big",
+      "badge": "+ SABUK MANGROVE",
+      "text": "Plus sabuk mangrove.",
+      "ptr": [
+        [
+          0.0,
+          1.2,
+          -1.0
+        ],
+        "PEREDAM OMBAK"
+      ],
+      "objects": [
+        "mangrove_belt",
+        "giant_sea_wall_segment",
+        "incoming_waves"
+      ],
+      "scene": "mangrove",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 30.932,
+      "speech_end_s": 32.001,
+      "start_s": 30.866,
+      "end_s": 32.132,
+      "frame_a": 926,
+      "frame_b": 964
+    },
+    {
+      "index": 17,
+      "id": "t18",
+      "recipe": "boundary_twist",
+      "badge": "TEMBOK MENAHAN LAUT",
+      "text": "Tapi tembok hanya menahan laut.",
+      "ptr": [
+        [
+          -1.4,
+          1.6,
+          0.25
+        ],
+        "HANYA LAUT"
+      ],
+      "objects": [
+        "sea_wall_section",
+        "land_block_sinking",
+        "well_pumps_still_running",
+        "down_arrow_red"
+      ],
+      "scene": "wall_pump",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 32.262,
+      "speech_end_s": 33.647,
+      "start_s": 32.132,
+      "end_s": 33.761,
+      "frame_a": 964,
+      "frame_b": 1013
+    },
+    {
+      "index": 18,
+      "id": "t19",
+      "recipe": "boundary_twist",
+      "badge": "SUMUR TETAP MENYEDOT",
+      "text": "Selama air tanah disedot, tanah tetap turun.",
+      "ptr": [
+        [
+          -1.4,
+          1.6,
+          0.25
+        ],
+        "TANAH TETAP TURUN"
+      ],
+      "objects": [
+        "sea_wall_section",
+        "land_block_sinking",
+        "well_pumps_still_running",
+        "down_arrow_red"
+      ],
+      "scene": "wall_pump",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 33.876,
+      "speech_end_s": 36.311,
+      "start_s": 33.761,
+      "end_s": 36.376,
+      "frame_a": 1013,
+      "frame_b": 1091
+    },
+    {
+      "index": 19,
+      "id": "t20",
+      "recipe": "hook_danger",
+      "badge": "TANAHNYA YANG TURUN",
+      "text": "Lain kali dengar laut naik, ingat: tanahnya yang turun.",
+      "ptr": [
+        [
+          0.0,
+          1.55,
+          -0.6
+        ],
+        "INGAT INI"
+      ],
+      "objects": [
+        "sunken_school",
+        "flag_pole_merah_putih",
+        "fishing_boat",
+        "fisherman_in_boat"
+      ],
+      "scene": "school_roof",
+      "p_range": [
+        0.3,
+        1.0
+      ],
+      "boundary": false,
+      "closing": true,
+      "speech_start_s": 36.441,
+      "speech_end_s": 39.132,
+      "start_s": 36.376,
+      "end_s": 39.199,
+      "frame_a": 1091,
+      "frame_b": 1176
+    },
+    {
+      "index": 20,
+      "id": "t21",
+      "recipe": "ab_poll_stage",
+      "badge": "KAMU PILIH MANA?",
+      "text": "Lebih ampuh: tembok laut, atau stop sedot air tanah?",
+      "ptr": [
+        [
+          0.0,
+          0.8,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "poll_plinth_sea_wall",
+        "poll_plinth_stop_pumping"
+      ],
+      "scene": "poll",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 39.266,
+      "speech_end_s": 42.276,
+      "start_s": 39.199,
+      "end_s": 42.341,
+      "frame_a": 1176,
+      "frame_b": 1270
+    },
+    {
+      "index": 21,
+      "id": "t22",
+      "recipe": "cta_white_stage",
+      "badge": "TOMBOL PUTIH!",
+      "text": "Tekan tombol putih. Karena hari ini,",
+      "ptr": [
+        [
+          0.0,
+          0.6,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "cta_pedestal_h04",
+        "white_subscribe_3d_h04",
+        "cursor_click_hand_h04"
+      ],
+      "scene": "cta",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 42.405,
+      "speech_end_s": 44.448,
+      "start_s": 42.341,
+      "end_s": 44.698,
+      "frame_a": 1270,
+      "frame_b": 1341
+    }
+  ]
+}

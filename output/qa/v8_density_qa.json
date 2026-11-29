@@ -1,0 +1,848 @@
+[
+  {
+    "episode_id": "KT-H01",
+    "shots": 22,
+    "unique_objects": 57,
+    "mean_coverage": 0.846,
+    "min_onscreen_ratio": 1.0,
+    "pass": true,
+    "fails": [],
+    "per_shot": [
+      {
+        "shot": "t01",
+        "objects_in_shot": 14,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.975
+      },
+      {
+        "shot": "t02",
+        "objects_in_shot": 16,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.848
+      },
+      {
+        "shot": "t03",
+        "objects_in_shot": 16,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.723
+      },
+      {
+        "shot": "t04",
+        "objects_in_shot": 14,
+        "narrated": 5,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.73
+      },
+      {
+        "shot": "t05",
+        "objects_in_shot": 12,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.988
+      },
+      {
+        "shot": "t06",
+        "objects_in_shot": 13,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.935
+      },
+      {
+        "shot": "t07",
+        "objects_in_shot": 8,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.935
+      },
+      {
+        "shot": "t08",
+        "objects_in_shot": 8,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.934
+      },
+      {
+        "shot": "t09",
+        "objects_in_shot": 6,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 1.0
+      },
+      {
+        "shot": "t10",
+        "objects_in_shot": 8,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.893
+      },
+      {
+        "shot": "t11",
+        "objects_in_shot": 8,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.786
+      },
+      {
+        "shot": "t12",
+        "objects_in_shot": 16,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.747
+      },
+      {
+        "shot": "t13",
+        "objects_in_shot": 14,
+        "narrated": 5,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.73
+      },
+      {
+        "shot": "t14",
+        "objects_in_shot": 13,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 1.0
+      },
+      {
+        "shot": "t15",
+        "objects_in_shot": 13,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.897
+      },
+      {
+        "shot": "t16",
+        "objects_in_shot": 14,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.914
+      },
+      {
+        "shot": "t17",
+        "objects_in_shot": 14,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 1.0
+      },
+      {
+        "shot": "t18",
+        "objects_in_shot": 14,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.663
+      },
+      {
+        "shot": "t19",
+        "objects_in_shot": 7,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.62
+      },
+      {
+        "shot": "t20",
+        "objects_in_shot": 14,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.912
+      },
+      {
+        "shot": "t21",
+        "objects_in_shot": 2,
+        "narrated": 2,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.681
+      },
+      {
+        "shot": "t22",
+        "objects_in_shot": 3,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.711
+      }
+    ]
+  },
+  {
+    "episode_id": "KT-H02",
+    "shots": 22,
+    "unique_objects": 58,
+    "mean_coverage": 0.742,
+    "min_onscreen_ratio": 1.0,
+    "pass": true,
+    "fails": [],
+    "per_shot": [
+      {
+        "shot": "t01",
+        "objects_in_shot": 13,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.819
+      },
+      {
+        "shot": "t02",
+        "objects_in_shot": 13,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.691
+      },
+      {
+        "shot": "t03",
+        "objects_in_shot": 13,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.823
+      },
+      {
+        "shot": "t04",
+        "objects_in_shot": 13,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.632
+      },
+      {
+        "shot": "t05",
+        "objects_in_shot": 6,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.598
+      },
+      {
+        "shot": "t06",
+        "objects_in_shot": 7,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.708
+      },
+      {
+        "shot": "t07",
+        "objects_in_shot": 6,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.67
+      },
+      {
+        "shot": "t08",
+        "objects_in_shot": 6,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.666
+      },
+      {
+        "shot": "t09",
+        "objects_in_shot": 6,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.694
+      },
+      {
+        "shot": "t10",
+        "objects_in_shot": 8,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.747
+      },
+      {
+        "shot": "t11",
+        "objects_in_shot": 8,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.756
+      },
+      {
+        "shot": "t12",
+        "objects_in_shot": 8,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.748
+      },
+      {
+        "shot": "t13",
+        "objects_in_shot": 14,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.817
+      },
+      {
+        "shot": "t14",
+        "objects_in_shot": 7,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.739
+      },
+      {
+        "shot": "t15",
+        "objects_in_shot": 7,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.753
+      },
+      {
+        "shot": "t16",
+        "objects_in_shot": 14,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.813
+      },
+      {
+        "shot": "t17",
+        "objects_in_shot": 14,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.829
+      },
+      {
+        "shot": "t18",
+        "objects_in_shot": 5,
+        "narrated": 2,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.807
+      },
+      {
+        "shot": "t19",
+        "objects_in_shot": 5,
+        "narrated": 2,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.813
+      },
+      {
+        "shot": "t20",
+        "objects_in_shot": 13,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.811
+      },
+      {
+        "shot": "t21",
+        "objects_in_shot": 2,
+        "narrated": 2,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.688
+      },
+      {
+        "shot": "t22",
+        "objects_in_shot": 3,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.712
+      }
+    ]
+  },
+  {
+    "episode_id": "KT-H03",
+    "shots": 23,
+    "unique_objects": 59,
+    "mean_coverage": 0.787,
+    "min_onscreen_ratio": 1.0,
+    "pass": true,
+    "fails": [],
+    "per_shot": [
+      {
+        "shot": "t01",
+        "objects_in_shot": 15,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.943
+      },
+      {
+        "shot": "t02",
+        "objects_in_shot": 15,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.825
+      },
+      {
+        "shot": "t03",
+        "objects_in_shot": 15,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.945
+      },
+      {
+        "shot": "t04",
+        "objects_in_shot": 15,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.655
+      },
+      {
+        "shot": "t05",
+        "objects_in_shot": 4,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.89
+      },
+      {
+        "shot": "t06",
+        "objects_in_shot": 5,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 1.0
+      },
+      {
+        "shot": "t07",
+        "objects_in_shot": 14,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.802
+      },
+      {
+        "shot": "t08",
+        "objects_in_shot": 14,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.787
+      },
+      {
+        "shot": "t09",
+        "objects_in_shot": 14,
+        "narrated": 2,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.873
+      },
+      {
+        "shot": "t10",
+        "objects_in_shot": 5,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.943
+      },
+      {
+        "shot": "t11",
+        "objects_in_shot": 4,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.888
+      },
+      {
+        "shot": "t12",
+        "objects_in_shot": 13,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.733
+      },
+      {
+        "shot": "t13",
+        "objects_in_shot": 14,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.735
+      },
+      {
+        "shot": "t14",
+        "objects_in_shot": 15,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.639
+      },
+      {
+        "shot": "t15",
+        "objects_in_shot": 15,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.703
+      },
+      {
+        "shot": "t16",
+        "objects_in_shot": 15,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.704
+      },
+      {
+        "shot": "t17",
+        "objects_in_shot": 5,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.858
+      },
+      {
+        "shot": "t18",
+        "objects_in_shot": 6,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.809
+      },
+      {
+        "shot": "t19",
+        "objects_in_shot": 15,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.677
+      },
+      {
+        "shot": "t20",
+        "objects_in_shot": 7,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.636
+      },
+      {
+        "shot": "t21",
+        "objects_in_shot": 15,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.654
+      },
+      {
+        "shot": "t22",
+        "objects_in_shot": 2,
+        "narrated": 2,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.678
+      },
+      {
+        "shot": "t23",
+        "objects_in_shot": 3,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.713
+      }
+    ]
+  },
+  {
+    "episode_id": "KT-H04",
+    "shots": 22,
+    "unique_objects": 59,
+    "mean_coverage": 0.714,
+    "min_onscreen_ratio": 1.0,
+    "pass": true,
+    "fails": [],
+    "per_shot": [
+      {
+        "shot": "t01",
+        "objects_in_shot": 9,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.654
+      },
+      {
+        "shot": "t02",
+        "objects_in_shot": 9,
+        "narrated": 2,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.714
+      },
+      {
+        "shot": "t03",
+        "objects_in_shot": 10,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.664
+      },
+      {
+        "shot": "t04",
+        "objects_in_shot": 5,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.619
+      },
+      {
+        "shot": "t05",
+        "objects_in_shot": 5,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.62
+      },
+      {
+        "shot": "t06",
+        "objects_in_shot": 5,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.655
+      },
+      {
+        "shot": "t07",
+        "objects_in_shot": 5,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.665
+      },
+      {
+        "shot": "t08",
+        "objects_in_shot": 6,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.653
+      },
+      {
+        "shot": "t09",
+        "objects_in_shot": 6,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.654
+      },
+      {
+        "shot": "t10",
+        "objects_in_shot": 9,
+        "narrated": 5,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.786
+      },
+      {
+        "shot": "t11",
+        "objects_in_shot": 4,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.916
+      },
+      {
+        "shot": "t12",
+        "objects_in_shot": 5,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.915
+      },
+      {
+        "shot": "t13",
+        "objects_in_shot": 10,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.673
+      },
+      {
+        "shot": "t14",
+        "objects_in_shot": 5,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.702
+      },
+      {
+        "shot": "t15",
+        "objects_in_shot": 6,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.695
+      },
+      {
+        "shot": "t16",
+        "objects_in_shot": 4,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.974
+      },
+      {
+        "shot": "t17",
+        "objects_in_shot": 6,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.728
+      },
+      {
+        "shot": "t18",
+        "objects_in_shot": 7,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.689
+      },
+      {
+        "shot": "t19",
+        "objects_in_shot": 7,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.695
+      },
+      {
+        "shot": "t20",
+        "objects_in_shot": 9,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.653
+      },
+      {
+        "shot": "t21",
+        "objects_in_shot": 2,
+        "narrated": 2,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.682
+      },
+      {
+        "shot": "t22",
+        "objects_in_shot": 3,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.712
+      }
+    ]
+  },
+  {
+    "episode_id": "KT-H05",
+    "shots": 24,
+    "unique_objects": 74,
+    "mean_coverage": 0.783,
+    "min_onscreen_ratio": 1.0,
+    "pass": true,
+    "fails": [],
+    "per_shot": [
+      {
+        "shot": "t01",
+        "objects_in_shot": 10,
+        "narrated": 2,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.761
+      },
+      {
+        "shot": "t02",
+        "objects_in_shot": 10,
+        "narrated": 2,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.765
+      },
+      {
+        "shot": "t03",
+        "objects_in_shot": 7,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.705
+      },
+      {
+        "shot": "t04",
+        "objects_in_shot": 5,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.984
+      },
+      {
+        "shot": "t05",
+        "objects_in_shot": 10,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.741
+      },
+      {
+        "shot": "t06",
+        "objects_in_shot": 9,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.98
+      },
+      {
+        "shot": "t07",
+        "objects_in_shot": 10,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.988
+      },
+      {
+        "shot": "t08",
+        "objects_in_shot": 7,
+        "narrated": 5,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.812
+      },
+      {
+        "shot": "t09",
+        "objects_in_shot": 8,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.79
+      },
+      {
+        "shot": "t10",
+        "objects_in_shot": 8,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.793
+      },
+      {
+        "shot": "t11",
+        "objects_in_shot": 7,
+        "narrated": 5,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.816
+      },
+      {
+        "shot": "t12",
+        "objects_in_shot": 8,
+        "narrated": 5,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.815
+      },
+      {
+        "shot": "t13",
+        "objects_in_shot": 6,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.895
+      },
+      {
+        "shot": "t14",
+        "objects_in_shot": 6,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.898
+      },
+      {
+        "shot": "t15",
+        "objects_in_shot": 7,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.75
+      },
+      {
+        "shot": "t16",
+        "objects_in_shot": 7,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.746
+      },
+      {
+        "shot": "t17",
+        "objects_in_shot": 10,
+        "narrated": 2,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.755
+      },
+      {
+        "shot": "t18",
+        "objects_in_shot": 7,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.765
+      },
+      {
+        "shot": "t19",
+        "objects_in_shot": 7,
+        "narrated": 5,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.692
+      },
+      {
+        "shot": "t20",
+        "objects_in_shot": 5,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.618
+      },
+      {
+        "shot": "t21",
+        "objects_in_shot": 5,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.618
+      },
+      {
+        "shot": "t22",
+        "objects_in_shot": 7,
+        "narrated": 4,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.718
+      },
+      {
+        "shot": "t23",
+        "objects_in_shot": 2,
+        "narrated": 2,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.681
+      },
+      {
+        "shot": "t24",
+        "objects_in_shot": 3,
+        "narrated": 3,
+        "onscreen_ratio": 1.0,
+        "coverage": 0.712
+      }
+    ]
+  }
+]

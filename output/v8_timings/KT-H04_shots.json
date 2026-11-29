@@ -1,0 +1,158 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "t01_hook_danger",
+      "a": 0,
+      "b": 64,
+      "note": "SEKOLAH TENGGELAM"
+    },
+    {
+      "id": 2,
+      "name": "t02_story_detail",
+      "a": 64,
+      "b": 116,
+      "note": "AIR SAMPAI JENDELA"
+    },
+    {
+      "id": 3,
+      "name": "t03_story_wide",
+      "a": 116,
+      "b": 168,
+      "note": "JEMBATAN KAYU"
+    },
+    {
+      "id": 4,
+      "name": "t04_story_myth",
+      "a": 168,
+      "b": 211,
+      "note": "LAUT NAIK?"
+    },
+    {
+      "id": 5,
+      "name": "t05_reveal_detail",
+      "a": 211,
+      "b": 276,
+      "note": "CUMA MILIMETER"
+    },
+    {
+      "id": 6,
+      "name": "t06_reveal_twist",
+      "a": 276,
+      "b": 345,
+      "note": "YANG TURUN: TANAHNYA"
+    },
+    {
+      "id": 7,
+      "name": "t07_reveal_twist",
+      "a": 345,
+      "b": 408,
+      "note": "HINGGA ±10 CM / TAHUN"
+    },
+    {
+      "id": 8,
+      "name": "t08_reveal_cutaway",
+      "a": 408,
+      "b": 452,
+      "note": "KITA BELAH"
+    },
+    {
+      "id": 9,
+      "name": "t09_reveal_cutaway",
+      "a": 452,
+      "b": 522,
+      "note": "LUMPUR SEPERTI SPONS"
+    },
+    {
+      "id": 10,
+      "name": "t10_reveal_cutaway",
+      "a": 522,
+      "b": 576,
+      "note": "SUMUR DALAM"
+    },
+    {
+      "id": 11,
+      "name": "t11_reveal_detail",
+      "a": 576,
+      "b": 641,
+      "note": "BUTIRAN MERAPAT"
+    },
+    {
+      "id": 12,
+      "name": "t12_reveal_detail",
+      "a": 641,
+      "b": 666,
+      "note": "PERMANEN"
+    },
+    {
+      "id": 13,
+      "name": "t13_rising_threat",
+      "a": 666,
+      "b": 731,
+      "note": "ROB TIAP PASANG"
+    },
+    {
+      "id": 14,
+      "name": "t14_fail_cycle",
+      "a": 731,
+      "b": 796,
+      "note": "DITINGGIKAN, TENGGELAM LAGI"
+    },
+    {
+      "id": 15,
+      "name": "t15_solution_big",
+      "a": 796,
+      "b": 846,
+      "note": "TEMBOK LAUT RAKSASA"
+    },
+    {
+      "id": 16,
+      "name": "t16_solution_big",
+      "a": 846,
+      "b": 926,
+      "note": "±575 KM"
+    },
+    {
+      "id": 17,
+      "name": "t17_solution_big",
+      "a": 926,
+      "b": 964,
+      "note": "+ SABUK MANGROVE"
+    },
+    {
+      "id": 18,
+      "name": "t18_boundary_twist",
+      "a": 964,
+      "b": 1013,
+      "note": "TEMBOK MENAHAN LAUT"
+    },
+    {
+      "id": 19,
+      "name": "t19_boundary_twist",
+      "a": 1013,
+      "b": 1091,
+      "note": "SUMUR TETAP MENYEDOT"
+    },
+    {
+      "id": 20,
+      "name": "t20_hook_danger",
+      "a": 1091,
+      "b": 1176,
+      "note": "TANAHNYA YANG TURUN"
+    },
+    {
+      "id": 21,
+      "name": "t21_ab_poll_stage",
+      "a": 1176,
+      "b": 1270,
+      "note": "KAMU PILIH MANA?"
+    },
+    {
+      "id": 22,
+      "name": "t22_cta_white_stage",
+      "a": 1270,
+      "b": 1341,
+      "note": "TOMBOL PUTIH!"
+    }
+  ]
+}

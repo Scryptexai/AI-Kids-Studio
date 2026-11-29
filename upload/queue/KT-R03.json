@@ -1,11 +1,12 @@
 {
   "episode": "KT-R03",
-  "status": "requested",
+  "status": "replaced",
   "approved": true,
   "slot": "SIANG_SHORT",
   "scheduledFor": "2026-12-01T12:30:00",
   "timezone": "Asia/Makassar",
   "visibility": "public",
   "revision": "v5_cartoon_3d_short_phrase_locked_14lufs",
-  "master_sha256": "54c3d54db952213637ad2d191488376e7bcc0bd01be8583df4d161dd41d97810"
+  "master_sha256": "54c3d54db952213637ad2d191488376e7bcc0bd01be8583df4d161dd41d97810",
+  "replaced_by": "KT-H05"
 }

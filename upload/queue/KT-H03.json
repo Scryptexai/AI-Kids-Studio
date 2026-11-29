@@ -1,0 +1,11 @@
+{
+  "episode": "KT-H03",
+  "status": "requested",
+  "approved": true,
+  "slot": "MALAM_SHORT",
+  "scheduledFor": "2026-11-30T20:30:00",
+  "timezone": "Asia/Makassar",
+  "visibility": "public",
+  "revision": "v8_hot_hooks_45s_20plus_shots_50plus_objects_14lufs",
+  "master_sha256": "bf3528ecc0fc4483a030957f75158f485360f8ef114fa3ec44ba7fab1e33b822"
+}

@@ -1,0 +1,73 @@
+=== PHASE 1: RENDERING 5/5 EPISODES (2 workers) ===
+  Already fresh: []
+  -> spawned KT-H01 (pid=2460)
+  -> spawned KT-H02 (pid=2461)
+[KT-H01] frame 0/1339 shot 1/22
+  [KT-H01] frame 150/1339 shot 3/22
+  [KT-H01] frame 300/1339 shot 6/22
+  [KT-H01] frame 450/1339 shot 8/22
+  [KT-H01] frame 600/1339 shot 10/22
+  [KT-H01] frame 750/1339 shot 12/22
+  [KT-H01] frame 900/1339 shot 16/22
+  [KT-H01] frame 1050/1339 shot 19/22
+  [KT-H01] frame 1200/1339 shot 21/22
+[RENDERED KT-H01] 400.5s | 11.41 MB
+  -> spawned KT-H03 (pid=5455)
+[KT-H02] frame 0/1340 shot 1/22
+  [KT-H02] frame 150/1340 shot 3/22
+  [KT-H02] frame 300/1340 shot 6/22
+  [KT-H02] frame 450/1340 shot 9/22
+  [KT-H02] frame 600/1340 shot 13/22
+  [KT-H02] frame 750/1340 shot 15/22
+  [KT-H02] frame 900/1340 shot 17/22
+  [KT-H02] frame 1050/1340 shot 19/22
+  [KT-H02] frame 1200/1340 shot 21/22
+[RENDERED KT-H02] 421.4s | 12.64 MB
+  -> spawned KT-H04 (pid=5486)
+[KT-H04] frame 0/1341 shot 1/22
+  [KT-H04] frame 150/1341 shot 3/22
+  [KT-H04] frame 300/1341 shot 6/22
+  [KT-H04] frame 450/1341 shot 8/22
+  [KT-H04] frame 600/1341 shot 11/22
+  [KT-H04] frame 750/1341 shot 14/22
+  [KT-H04] frame 900/1341 shot 16/22
+  [KT-H04] frame 1050/1341 shot 19/22
+  [KT-H04] frame 1200/1341 shot 21/22
+[RENDERED KT-H04] 374.0s | 10.23 MB
+  -> spawned KT-H05 (pid=7443)
+[KT-H03] frame 0/1346 shot 1/23
+  [KT-H03] frame 150/1346 shot 3/23
+  [KT-H03] frame 300/1346 shot 6/23
+  [KT-H03] frame 450/1346 shot 9/23
+  [KT-H03] frame 600/1346 shot 11/23
+  [KT-H03] frame 750/1346 shot 13/23
+  [KT-H03] frame 900/1346 shot 16/23
+  [KT-H03] frame 1050/1346 shot 19/23
+  [KT-H03] frame 1200/1346 shot 21/23
+[RENDERED KT-H03] 400.6s | 9.77 MB
+[KT-H05] frame 0/1340 shot 1/24
+  [KT-H05] frame 150/1340 shot 4/24
+  [KT-H05] frame 300/1340 shot 6/24
+  [KT-H05] frame 450/1340 shot 9/24
+  [KT-H05] frame 600/1340 shot 12/24
+  [KT-H05] frame 750/1340 shot 14/24
+  [KT-H05] frame 900/1340 shot 17/24
+  [KT-H05] frame 1050/1340 shot 20/24
+  [KT-H05] frame 1200/1340 shot 22/24
+[RENDERED KT-H05] 329.9s | 11.00 MB
+
+=== PHASE 2: SEQUENTIAL `short_qa.py` GATE ACROSS ALL 5 EPISODES ===
+[QA PASS KT-H01] 11.41 MB | SPECS 1080x1920 30/1 fps, 1339 frames, 44.633 s; audio: aac 48000 Hz 2ch | LOUDNESS I:         -14.0 LUFS | LRA:         1.8 LU | Peak:       -1.9 dBFS | SILENCES none | FRAMES 1339; black []; unplanned white []; frozen spans >=12f []
+[QA PASS KT-H02] 12.64 MB | SPECS 1080x1920 30/1 fps, 1339 frames, 44.650 s; audio: aac 48000 Hz 2ch | LOUDNESS I:         -14.0 LUFS | LRA:         3.3 LU | Peak:       -1.4 dBFS | SILENCES none | FRAMES 1339; black []; unplanned white []; frozen spans >=12f []
+[QA PASS KT-H03] 9.77 MB | SPECS 1080x1920 30/1 fps, 1346 frames, 44.867 s; audio: aac 48000 Hz 2ch | LOUDNESS I:         -14.0 LUFS | LRA:         3.4 LU | Peak:       -1.1 dBFS | SILENCES none | FRAMES 1346; black []; unplanned white []; frozen spans >=12f []
+[QA PASS KT-H04] 10.23 MB | SPECS 1080x1920 30/1 fps, 1340 frames, 44.698 s; audio: aac 48000 Hz 2ch | LOUDNESS I:         -14.0 LUFS | LRA:         2.1 LU | Peak:       -1.2 dBFS | SILENCES none | FRAMES 1340; black []; unplanned white []; frozen spans >=12f []
+[QA PASS KT-H05] 11.00 MB | SPECS 1080x1920 30/1 fps, 1339 frames, 44.652 s; audio: aac 48000 Hz 2ch | LOUDNESS I:         -14.0 LUFS | LRA:         1.7 LU | Peak:       -1.1 dBFS | SILENCES none | FRAMES 1339; black []; unplanned white []; frozen spans >=12f []
+
+=== PHASE 3: V8 ILLUSTRATION-DENSITY GATE ===
+[PASS KT-H01] shots=22 unique_objects=57 min_onscreen=1.00 mean_coverage=0.85 []
+[PASS KT-H02] shots=22 unique_objects=58 min_onscreen=1.00 mean_coverage=0.74 []
+[PASS KT-H03] shots=23 unique_objects=59 min_onscreen=1.00 mean_coverage=0.79 []
+[PASS KT-H04] shots=22 unique_objects=59 min_onscreen=1.00 mean_coverage=0.71 []
+[PASS KT-H05] shots=24 unique_objects=74 min_onscreen=1.00 mean_coverage=0.78 []
+
+ALL 5 V8 EPISODES RENDERED & QA-PASSED in 1326.1s!

@@ -1,0 +1,72 @@
+[
+  {
+    "episode_id": "KT-H01",
+    "master_mp4": "/home/user/AI-Kids-Studio/output/KT-H01_master.mp4",
+    "thumbnail_jpg": "/home/user/AI-Kids-Studio/upload/thumbs/KT-H01_thumbnail.jpg",
+    "duration_s": 44.644,
+    "total_frames": 1339,
+    "fps": 30,
+    "bytes": 11409696,
+    "sha256": "f23dc34a7f92255856225e3af2db2e6d9805f6c4cd99c7c4a568ed4e80750e80",
+    "qa_headline": "SPECS 1080x1920 30/1 fps, 1339 frames, 44.633 s; audio: aac 48000 Hz 2ch | LOUDNESS I:         -14.0 LUFS | LRA:         1.8 LU | Peak:       -1.9 dBFS | SILENCES none | FRAMES 1339; black []; unplanned white []; frozen spans >=12f []",
+    "shots": 22,
+    "unique_objects": 57,
+    "density_pass": true
+  },
+  {
+    "episode_id": "KT-H02",
+    "master_mp4": "/home/user/AI-Kids-Studio/output/KT-H02_master.mp4",
+    "thumbnail_jpg": "/home/user/AI-Kids-Studio/upload/thumbs/KT-H02_thumbnail.jpg",
+    "duration_s": 44.65,
+    "total_frames": 1340,
+    "fps": 30,
+    "bytes": 12642862,
+    "sha256": "c55fb7cb980076522b9eff6afd2e42feccb1da6d94efde5333dab0e601fb0c1f",
+    "qa_headline": "SPECS 1080x1920 30/1 fps, 1339 frames, 44.650 s; audio: aac 48000 Hz 2ch | LOUDNESS I:         -14.0 LUFS | LRA:         3.3 LU | Peak:       -1.4 dBFS | SILENCES none | FRAMES 1339; black []; unplanned white []; frozen spans >=12f []",
+    "shots": 22,
+    "unique_objects": 58,
+    "density_pass": true
+  },
+  {
+    "episode_id": "KT-H03",
+    "master_mp4": "/home/user/AI-Kids-Studio/output/KT-H03_master.mp4",
+    "thumbnail_jpg": "/home/user/AI-Kids-Studio/upload/thumbs/KT-H03_thumbnail.jpg",
+    "duration_s": 44.878,
+    "total_frames": 1346,
+    "fps": 30,
+    "bytes": 9770888,
+    "sha256": "bf3528ecc0fc4483a030957f75158f485360f8ef114fa3ec44ba7fab1e33b822",
+    "qa_headline": "SPECS 1080x1920 30/1 fps, 1346 frames, 44.867 s; audio: aac 48000 Hz 2ch | LOUDNESS I:         -14.0 LUFS | LRA:         3.4 LU | Peak:       -1.1 dBFS | SILENCES none | FRAMES 1346; black []; unplanned white []; frozen spans >=12f []",
+    "shots": 23,
+    "unique_objects": 59,
+    "density_pass": true
+  },
+  {
+    "episode_id": "KT-H04",
+    "master_mp4": "/home/user/AI-Kids-Studio/output/KT-H04_master.mp4",
+    "thumbnail_jpg": "/home/user/AI-Kids-Studio/upload/thumbs/KT-H04_thumbnail.jpg",
+    "duration_s": 44.698,
+    "total_frames": 1341,
+    "fps": 30,
+    "bytes": 10232502,
+    "sha256": "b04dbfd4b84324fb79eda0db10bb91bbc42309bdebc4fe01d77c8f65aa74bf91",
+    "qa_headline": "SPECS 1080x1920 30/1 fps, 1340 frames, 44.698 s; audio: aac 48000 Hz 2ch | LOUDNESS I:         -14.0 LUFS | LRA:         2.1 LU | Peak:       -1.2 dBFS | SILENCES none | FRAMES 1340; black []; unplanned white []; frozen spans >=12f []",
+    "shots": 22,
+    "unique_objects": 59,
+    "density_pass": true
+  },
+  {
+    "episode_id": "KT-H05",
+    "master_mp4": "/home/user/AI-Kids-Studio/output/KT-H05_master.mp4",
+    "thumbnail_jpg": "/home/user/AI-Kids-Studio/upload/thumbs/KT-H05_thumbnail.jpg",
+    "duration_s": 44.652,
+    "total_frames": 1340,
+    "fps": 30,
+    "bytes": 10998078,
+    "sha256": "235906079786efdffc480201f94c23384cd7ca7b1e7907210eeeff0d61bedd34",
+    "qa_headline": "SPECS 1080x1920 30/1 fps, 1339 frames, 44.652 s; audio: aac 48000 Hz 2ch | LOUDNESS I:         -14.0 LUFS | LRA:         1.7 LU | Peak:       -1.1 dBFS | SILENCES none | FRAMES 1339; black []; unplanned white []; frozen spans >=12f []",
+    "shots": 24,
+    "unique_objects": 74,
+    "density_pass": true
+  }
+]

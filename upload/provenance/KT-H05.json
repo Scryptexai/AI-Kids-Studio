@@ -1,0 +1,25 @@
+{
+  "episode": "KT-H05",
+  "engine": "ai-kids-studio-3d-cpp",
+  "entrypoint": "src/knot_v8_director.py",
+  "scene_builders": "src/knot_v8_scenes.py",
+  "script": "src/knot_v8_scripts.py",
+  "skill_pipeline": [
+    "cartoon-3d-short",
+    "captions"
+  ],
+  "video_filename": "KT-H05_1080x1920_v8_master.mp4",
+  "master_sha256": "235906079786efdffc480201f94c23384cd7ca7b1e7907210eeeff0d61bedd34",
+  "size_bytes": 10998078,
+  "duration_seconds": 44.65,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14.0,
+  "voice_id": "voice-00",
+  "shots": 24,
+  "unique_3d_objects": 74,
+  "density_qa": "tools/v8_density_qa.py",
+  "drive_file_id": "1pZYur_v5LmKdyLZN4qr-h5B8mRHS9obe",
+  "replaces_episode": "KT-R03",
+  "director_version": "v8_hot_hooks_45s_20plus_shots_50plus_objects_14lufs"
+}

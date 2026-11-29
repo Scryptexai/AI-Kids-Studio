@@ -1,0 +1,158 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "t01_hook_danger",
+      "a": 0,
+      "b": 60,
+      "note": "KOSONG?!"
+    },
+    {
+      "id": 2,
+      "name": "t02_story_detail",
+      "a": 60,
+      "b": 105,
+      "note": "TANPA DANAU"
+    },
+    {
+      "id": 3,
+      "name": "t03_hook_danger",
+      "a": 105,
+      "b": 158,
+      "note": "RATUSAN MILIAR"
+    },
+    {
+      "id": 4,
+      "name": "t04_story_wide",
+      "a": 158,
+      "b": 213,
+      "note": "BENDUNGAN CIAWI"
+    },
+    {
+      "id": 5,
+      "name": "t05_rising_threat",
+      "a": 213,
+      "b": 248,
+      "note": "HUJAN DERAS!"
+    },
+    {
+      "id": 6,
+      "name": "t06_rising_threat",
+      "a": 248,
+      "b": 308,
+      "note": "CILIWUNG BENGKAK"
+    },
+    {
+      "id": 7,
+      "name": "t07_fail_overflow",
+      "a": 308,
+      "b": 352,
+      "note": "BENDUNGAN BIASA"
+    },
+    {
+      "id": 8,
+      "name": "t08_fail_overflow",
+      "a": 352,
+      "b": 403,
+      "note": "LEWAT BEGITU SAJA"
+    },
+    {
+      "id": 9,
+      "name": "t09_reveal_cutaway",
+      "a": 403,
+      "b": 485,
+      "note": "CIAWI KOSONG"
+    },
+    {
+      "id": 10,
+      "name": "t10_reveal_cutaway",
+      "a": 485,
+      "b": 542,
+      "note": "TEROWONGAN KECIL"
+    },
+    {
+      "id": 11,
+      "name": "t11_reveal_cutaway",
+      "a": 542,
+      "b": 568,
+      "note": "MASUK DERAS"
+    },
+    {
+      "id": 12,
+      "name": "t12_reveal_cutaway",
+      "a": 568,
+      "b": 593,
+      "note": "KELUAR PELAN"
+    },
+    {
+      "id": 13,
+      "name": "t13_climax_fill",
+      "a": 593,
+      "b": 657,
+      "note": "6 JUTA m³"
+    },
+    {
+      "id": 14,
+      "name": "t14_relief",
+      "a": 657,
+      "b": 702,
+      "note": "ARUS KE JAKARTA"
+    },
+    {
+      "id": 15,
+      "name": "t15_relief",
+      "a": 702,
+      "b": 791,
+      "note": "−111 m³/DETIK"
+    },
+    {
+      "id": 16,
+      "name": "t16_relief",
+      "a": 791,
+      "b": 854,
+      "note": "DILEPAS PERLAHAN"
+    },
+    {
+      "id": 17,
+      "name": "t17_relief",
+      "a": 854,
+      "b": 924,
+      "note": "KOSONG LAGI"
+    },
+    {
+      "id": 18,
+      "name": "t18_boundary_city",
+      "a": 924,
+      "b": 991,
+      "note": "TAK CUKUP SENDIRI"
+    },
+    {
+      "id": 19,
+      "name": "t19_boundary_city",
+      "a": 991,
+      "b": 1060,
+      "note": "SATU KEPINGAN (±12%)"
+    },
+    {
+      "id": 20,
+      "name": "t20_hook_danger",
+      "a": 1060,
+      "b": 1186,
+      "note": "KOSONGNYA BEKERJA"
+    },
+    {
+      "id": 21,
+      "name": "t21_ab_poll_stage",
+      "a": 1186,
+      "b": 1274,
+      "note": "KAMU PILIH MANA?"
+    },
+    {
+      "id": 22,
+      "name": "t22_cta_white_stage",
+      "a": 1274,
+      "b": 1340,
+      "note": "TOMBOL PUTIH!"
+    }
+  ]
+}

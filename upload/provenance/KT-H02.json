@@ -1,0 +1,25 @@
+{
+  "episode": "KT-H02",
+  "engine": "ai-kids-studio-3d-cpp",
+  "entrypoint": "src/knot_v8_director.py",
+  "scene_builders": "src/knot_v8_scenes.py",
+  "script": "src/knot_v8_scripts.py",
+  "skill_pipeline": [
+    "cartoon-3d-short",
+    "captions"
+  ],
+  "video_filename": "KT-H02_1080x1920_v8_master.mp4",
+  "master_sha256": "c55fb7cb980076522b9eff6afd2e42feccb1da6d94efde5333dab0e601fb0c1f",
+  "size_bytes": 12642862,
+  "duration_seconds": 44.65,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14.0,
+  "voice_id": "voice-00",
+  "shots": 22,
+  "unique_3d_objects": 58,
+  "density_qa": "tools/v8_density_qa.py",
+  "drive_file_id": "1HlDt2trWiXQEqDswShJHV3Xl_d0Z5Ucw",
+  "replaces_episode": "KT-S14",
+  "director_version": "v8_hot_hooks_45s_20plus_shots_50plus_objects_14lufs"
+}

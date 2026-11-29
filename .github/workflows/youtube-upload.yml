@@ -20,6 +20,7 @@ on:
   push:
     paths:
       - "upload/queue/*.json"
+      - "upload/cancel/*.json"
   schedule:
     # 07:30 WITA (23:30 UTC) — Slot 1 Pagi Short (08:00 WITA)
     - cron: "30 23 * * *"
@@ -65,6 +66,11 @@ on:
           - "KT-R06"
           - "KT-R07"
           - "KT-R08"
+          - "KT-H01"
+          - "KT-H02"
+          - "KT-H03"
+          - "KT-H04"
+          - "KT-H05"
           - "LOOKUP"
         default: "BATCH_READY"
       visibility:
@@ -154,6 +160,16 @@ jobs:
             echo "::notice::Episode yang akan diproses: $EPS"
           fi
 
+      - name: Batalkan post lama yang diganti episode lain (upload/cancel/*.json)
+        if: steps.plan.outputs.dry != 'true' && steps.plan.outputs.mode != 'lookup'
+        run: |
+          set -euo pipefail
+          if [ -n "${ZERNIO_API_KEY:-}" ]; then
+            python3 tools/upload_zernio.py --cancel-queue
+          else
+            echo "::warning::ZERNIO_API_KEY kosong; pembatalan ditunda."
+          fi
+
       - name: Cek kredensial Zernio API
         if: steps.plan.outputs.skip != '1' && steps.plan.outputs.dry != 'true'
         run: python3 tools/upload_zernio.py --check
@@ -194,7 +210,7 @@ jobs:
         if: always()
         run: |
           set -euo pipefail
-          if [ -z "$(git status --porcelain -- upload/published.json upload/zernio-posts.json 2>/dev/null)" ]; then
+          if [ -z "$(git status --porcelain -- upload/published.json upload/zernio-posts.json upload/cancel 2>/dev/null)" ]; then
             echo "::notice::published.json tidak berubah."
             exit 0
           fi
@@ -202,6 +218,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           [ -f upload/published.json ] && git add upload/published.json
           [ -f upload/zernio-posts.json ] && git add upload/zernio-posts.json
+          [ -d upload/cancel ] && git add upload/cancel
           git commit -m "chore(zernio): catat jadwal & unggahan $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
           git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" || echo "::warning::Tidak bisa push otomatis buku besar dari GITHUB_TOKEN; deduplikasi tetap aktif lewat sync Zernio API."
 

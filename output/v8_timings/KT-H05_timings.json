@@ -1,0 +1,824 @@
+{
+  "episode_id": "KT-H05",
+  "duration_s": 44.652,
+  "fps": 30,
+  "total_frames": 1340,
+  "shot_count": 24,
+  "shots": [
+    {
+      "index": 0,
+      "id": "t01",
+      "recipe": "hook_danger",
+      "badge": "MOGOK DI BANJIR",
+      "text": "Mobilmu mogok di banjir. Jangan distarter!",
+      "ptr": [
+        [
+          1.6,
+          0.4,
+          0.5
+        ],
+        "AIR SETINGGI BEMPER"
+      ],
+      "objects": [
+        "andi_sedan",
+        "brown_flood_water",
+        "ripple_rings",
+        "other_stuck_car"
+      ],
+      "scene": "car_flood",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 0.0,
+      "speech_end_s": 2.279,
+      "start_s": 0.0,
+      "end_s": 2.342,
+      "frame_a": 0,
+      "frame_b": 70
+    },
+    {
+      "index": 1,
+      "id": "t02",
+      "recipe": "hook_danger",
+      "badge": "ANDI TIDAK TAHU",
+      "text": "Andi tidak tahu itu.",
+      "ptr": [
+        [
+          1.6,
+          0.4,
+          0.5
+        ],
+        "ANDI DI BALIK SETIR"
+      ],
+      "objects": [
+        "andi_sedan",
+        "brown_flood_water",
+        "ripple_rings",
+        "other_stuck_car"
+      ],
+      "scene": "car_flood",
+      "p_range": [
+        0.4,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 2.405,
+      "speech_end_s": 3.386,
+      "start_s": 2.342,
+      "end_s": 3.453,
+      "frame_a": 70,
+      "frame_b": 104
+    },
+    {
+      "index": 2,
+      "id": "t03",
+      "recipe": "story_detail",
+      "badge": "PUTAR KUNCI LAGI",
+      "text": "Ia putar kunci lagi.",
+      "ptr": [
+        [
+          0.05,
+          1.0,
+          -0.08
+        ],
+        "KUNCI KONTAK"
+      ],
+      "objects": [
+        "ignition_key",
+        "steering_wheel",
+        "andi_driver",
+        "dash_warning_lights"
+      ],
+      "scene": "key_turn",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 3.519,
+      "speech_end_s": 4.617,
+      "start_s": 3.453,
+      "end_s": 4.684,
+      "frame_a": 104,
+      "frame_b": 141
+    },
+    {
+      "index": 3,
+      "id": "t04",
+      "recipe": "fail_crack",
+      "badge": "KREK!",
+      "text": "Krek! Logam patah di dalam mesin.",
+      "ptr": [
+        [
+          -0.2,
+          0.7,
+          0.36
+        ],
+        "LOGAM PATAH"
+      ],
+      "objects": [
+        "engine_block_inline4",
+        "crack_line_glow",
+        "metal_shards_flying"
+      ],
+      "scene": "engine_crack",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 4.751,
+      "speech_end_s": 6.568,
+      "start_s": 4.684,
+      "end_s": 6.641,
+      "frame_a": 141,
+      "frame_b": 199
+    },
+    {
+      "index": 4,
+      "id": "t05",
+      "recipe": "story_wide",
+      "badge": "APA YANG TERJADI?",
+      "text": "Apa yang terjadi?",
+      "ptr": [
+        [
+          1.2,
+          1.0,
+          0.0
+        ],
+        "RUANG MESIN"
+      ],
+      "objects": [
+        "andi_sedan",
+        "engine_in_bay",
+        "andi_standing",
+        "open_hood_panel"
+      ],
+      "scene": "engine_bay",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 6.715,
+      "speech_end_s": 7.534,
+      "start_s": 6.641,
+      "end_s": 7.604,
+      "frame_a": 199,
+      "frame_b": 228
+    },
+    {
+      "index": 5,
+      "id": "t06",
+      "recipe": "reveal_cutaway",
+      "badge": "LUBANG NAPAS MESIN",
+      "text": "Lubang napas mesin sering ada di depan, rendah.",
+      "ptr": [
+        [
+          1.85,
+          0.4,
+          0.25
+        ],
+        "SALURAN UDARA RENDAH"
+      ],
+      "objects": [
+        "car_body_xray",
+        "air_intake_duct",
+        "engine_in_bay",
+        "water_level_line"
+      ],
+      "scene": "intake",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 7.675,
+      "speech_end_s": 10.464,
+      "start_s": 7.604,
+      "end_s": 10.464,
+      "frame_a": 228,
+      "frame_b": 314
+    },
+    {
+      "index": 6,
+      "id": "t07",
+      "recipe": "reveal_cutaway",
+      "badge": "AIR TERISAP!",
+      "text": "Saat menerobos, air ikut terisap.",
+      "ptr": [
+        [
+          1.85,
+          0.4,
+          0.25
+        ],
+        "AIR MASUK"
+      ],
+      "objects": [
+        "car_body_xray",
+        "air_intake_duct",
+        "engine_in_bay",
+        "water_level_line"
+      ],
+      "scene": "intake",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 10.464,
+      "speech_end_s": 12.691,
+      "start_s": 10.464,
+      "end_s": 12.753,
+      "frame_a": 314,
+      "frame_b": 383
+    },
+    {
+      "index": 7,
+      "id": "t08",
+      "recipe": "reveal_cutaway",
+      "badge": "MASUK RUANG BAKAR",
+      "text": "Masuk ke ruang bakar, di atas piston.",
+      "ptr": [
+        [
+          0.0,
+          1.85,
+          0.4
+        ],
+        "AIR DI ATAS PISTON"
+      ],
+      "objects": [
+        "cylinder_cutaway",
+        "piston_aluminium",
+        "water_slug_in_chamber",
+        "connecting_rod",
+        "crankshaft"
+      ],
+      "scene": "cylinder",
+      "p_range": [
+        0.0,
+        0.4
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 12.814,
+      "speech_end_s": 14.893,
+      "start_s": 12.753,
+      "end_s": 14.963,
+      "frame_a": 383,
+      "frame_b": 449
+    },
+    {
+      "index": 8,
+      "id": "t09",
+      "recipe": "reveal_cutaway",
+      "badge": "NORMALNYA...",
+      "text": "Normalnya, piston memampatkan udara.",
+      "ptr": [
+        [
+          0.0,
+          1.9,
+          0.4
+        ],
+        "UDARA DIMAMPATKAN"
+      ],
+      "objects": [
+        "cylinder_cutaway",
+        "piston_aluminium",
+        "air_fuel_charge",
+        "spark_plug_top"
+      ],
+      "scene": "compress_air",
+      "p_range": [
+        0.0,
+        0.6
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 15.033,
+      "speech_end_s": 17.102,
+      "start_s": 14.963,
+      "end_s": 17.166,
+      "frame_a": 449,
+      "frame_b": 515
+    },
+    {
+      "index": 9,
+      "id": "t10",
+      "recipe": "reveal_cutaway",
+      "badge": "UDARA BISA MENGECIL",
+      "text": "Udara bisa mengecil.",
+      "ptr": [
+        [
+          0.0,
+          1.9,
+          0.4
+        ],
+        "UDARA MENGECIL"
+      ],
+      "objects": [
+        "cylinder_cutaway",
+        "piston_aluminium",
+        "air_fuel_charge",
+        "spark_plug_top"
+      ],
+      "scene": "compress_air",
+      "p_range": [
+        0.6,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 17.231,
+      "speech_end_s": 18.343,
+      "start_s": 17.166,
+      "end_s": 18.408,
+      "frame_a": 515,
+      "frame_b": 552
+    },
+    {
+      "index": 10,
+      "id": "t11",
+      "recipe": "reveal_cutaway",
+      "badge": "AIR TIDAK BISA",
+      "text": "Air tidak bisa.",
+      "ptr": [
+        [
+          0.0,
+          1.85,
+          0.4
+        ],
+        "TAK BISA DIMAMPATKAN"
+      ],
+      "objects": [
+        "cylinder_cutaway",
+        "piston_aluminium",
+        "water_slug_in_chamber",
+        "connecting_rod",
+        "crankshaft"
+      ],
+      "scene": "cylinder",
+      "p_range": [
+        0.4,
+        0.8
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 18.473,
+      "speech_end_s": 19.353,
+      "start_s": 18.408,
+      "end_s": 19.417,
+      "frame_a": 552,
+      "frame_b": 583
+    },
+    {
+      "index": 11,
+      "id": "t12",
+      "recipe": "reveal_cutaway",
+      "badge": "SEPERTI MENABRAK BATU",
+      "text": "Piston menabrak air seperti menabrak batu.",
+      "ptr": [
+        [
+          0.0,
+          1.85,
+          0.4
+        ],
+        "PISTON TERHENTI"
+      ],
+      "objects": [
+        "cylinder_cutaway",
+        "piston_aluminium",
+        "water_slug_in_chamber",
+        "connecting_rod",
+        "crankshaft"
+      ],
+      "scene": "cylinder",
+      "p_range": [
+        0.8,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 19.481,
+      "speech_end_s": 21.711,
+      "start_s": 19.417,
+      "end_s": 21.777,
+      "frame_a": 583,
+      "frame_b": 653
+    },
+    {
+      "index": 12,
+      "id": "t13",
+      "recipe": "fail_bend",
+      "badge": "TENAGA HARUS LARI",
+      "text": "Tenaganya harus lari ke suatu tempat:",
+      "ptr": [
+        [
+          0.15,
+          0.75,
+          0.0
+        ],
+        "GAYA STARTER"
+      ],
+      "objects": [
+        "connecting_rod_bent",
+        "piston_aluminium",
+        "starter_motor",
+        "force_arrows"
+      ],
+      "scene": "bent_rod",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 21.843,
+      "speech_end_s": 23.774,
+      "start_s": 21.777,
+      "end_s": 23.843,
+      "frame_a": 653,
+      "frame_b": 715
+    },
+    {
+      "index": 13,
+      "id": "t14",
+      "recipe": "fail_bend",
+      "badge": "BATANG PISTON BENGKOK",
+      "text": "batang pistonnya bengkok.",
+      "ptr": [
+        [
+          0.15,
+          0.75,
+          0.0
+        ],
+        "STANG SEHER BENGKOK"
+      ],
+      "objects": [
+        "connecting_rod_bent",
+        "piston_aluminium",
+        "starter_motor",
+        "force_arrows"
+      ],
+      "scene": "bent_rod",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 23.912,
+      "speech_end_s": 25.211,
+      "start_s": 23.843,
+      "end_s": 25.277,
+      "frame_a": 715,
+      "frame_b": 758
+    },
+    {
+      "index": 14,
+      "id": "t15",
+      "recipe": "story_wide",
+      "badge": "WATER HAMMER",
+      "text": "Bengkel menyebutnya water hammer.",
+      "ptr": [
+        [
+          0.0,
+          1.3,
+          0.0
+        ],
+        "ISTILAH BENGKEL"
+      ],
+      "objects": [
+        "engine_on_stand",
+        "mechanic_with_wrench",
+        "parts_table_pistons",
+        "chain_hoist"
+      ],
+      "scene": "workshop",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 25.343,
+      "speech_end_s": 27.098,
+      "start_s": 25.277,
+      "end_s": 27.167,
+      "frame_a": 758,
+      "frame_b": 815
+    },
+    {
+      "index": 15,
+      "id": "t16",
+      "recipe": "story_wide",
+      "badge": "TURUN MESIN",
+      "text": "Mesinnya harus dibongkar.",
+      "ptr": [
+        [
+          0.0,
+          1.3,
+          0.0
+        ],
+        "DIBONGKAR TOTAL"
+      ],
+      "objects": [
+        "engine_on_stand",
+        "mechanic_with_wrench",
+        "parts_table_pistons",
+        "chain_hoist"
+      ],
+      "scene": "workshop",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 27.237,
+      "speech_end_s": 28.432,
+      "start_s": 27.167,
+      "end_s": 28.497,
+      "frame_a": 815,
+      "frame_b": 855
+    },
+    {
+      "index": 16,
+      "id": "t17",
+      "recipe": "hook_danger",
+      "badge": "CUKUP SATU HAL",
+      "text": "Padahal cukup satu hal: jangan starter ulang.",
+      "ptr": [
+        [
+          1.6,
+          0.4,
+          0.5
+        ],
+        "JANGAN STARTER ULANG"
+      ],
+      "objects": [
+        "andi_sedan",
+        "brown_flood_water",
+        "ripple_rings",
+        "other_stuck_car"
+      ],
+      "scene": "car_flood",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 28.563,
+      "speech_end_s": 30.811,
+      "start_s": 28.497,
+      "end_s": 30.882,
+      "frame_a": 855,
+      "frame_b": 926
+    },
+    {
+      "index": 17,
+      "id": "t18",
+      "recipe": "fix_step",
+      "badge": "DORONG KE TEMPAT KERING",
+      "text": "Dorong mobil ke tempat kering,",
+      "ptr": [
+        [
+          0.0,
+          0.8,
+          1.2
+        ],
+        "DORONG, JANGAN STARTER"
+      ],
+      "objects": [
+        "andi_sedan",
+        "pushers_andi_friend",
+        "push_arrows"
+      ],
+      "scene": "push_car",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 30.953,
+      "speech_end_s": 32.333,
+      "start_s": 30.882,
+      "end_s": 32.401,
+      "frame_a": 926,
+      "frame_b": 972
+    },
+    {
+      "index": 18,
+      "id": "t19",
+      "recipe": "fix_step",
+      "badge": "PANGGIL MONTIR",
+      "text": "lalu panggil montir.",
+      "ptr": [
+        [
+          0.25,
+          1.15,
+          1.45
+        ],
+        "CEK BUSI & FILTER UDARA"
+      ],
+      "objects": [
+        "andi_sedan",
+        "tow_truck",
+        "mechanic_checking",
+        "spark_plug_big",
+        "air_filter_box"
+      ],
+      "scene": "tow_truck",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 32.468,
+      "speech_end_s": 33.439,
+      "start_s": 32.401,
+      "end_s": 33.505,
+      "frame_a": 972,
+      "frame_b": 1005
+    },
+    {
+      "index": 19,
+      "id": "t20",
+      "recipe": "boundary_compare",
+      "badge": "TIAP MOBIL BEDA",
+      "text": "Tapi tiap mobil beda tinggi lubang napasnya.",
+      "ptr": [
+        [
+          0.85,
+          0.45,
+          0.6
+        ],
+        "TINGGI LUBANG NAPAS"
+      ],
+      "objects": [
+        "sedan_low_intake",
+        "suv_high_intake",
+        "intake_height_markers",
+        "owners_manual_book"
+      ],
+      "scene": "wading_depth",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 33.57,
+      "speech_end_s": 35.814,
+      "start_s": 33.505,
+      "end_s": 35.88,
+      "frame_a": 1005,
+      "frame_b": 1076
+    },
+    {
+      "index": 20,
+      "id": "t21",
+      "recipe": "boundary_compare",
+      "badge": "CEK BUKU MANUAL",
+      "text": "Cek batasnya di buku manual.",
+      "ptr": [
+        [
+          0.85,
+          0.45,
+          0.6
+        ],
+        "BATAS GENANGAN AMAN"
+      ],
+      "objects": [
+        "sedan_low_intake",
+        "suv_high_intake",
+        "intake_height_markers",
+        "owners_manual_book"
+      ],
+      "scene": "wading_depth",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 35.945,
+      "speech_end_s": 37.334,
+      "start_s": 35.88,
+      "end_s": 37.404,
+      "frame_a": 1076,
+      "frame_b": 1122
+    },
+    {
+      "index": 21,
+      "id": "t22",
+      "recipe": "closing_real",
+      "badge": "PUTAR BALIK",
+      "text": "Lain kali air sampai separuh ban, putar balik.",
+      "ptr": [
+        [
+          2.2,
+          0.27,
+          -0.92
+        ],
+        "AIR SEPARUH BAN"
+      ],
+      "objects": [
+        "andi_sedan",
+        "u_turn_sign",
+        "depth_marker_post",
+        "flood_ahead_water"
+      ],
+      "scene": "u_turn",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": true,
+      "speech_start_s": 37.473,
+      "speech_end_s": 39.974,
+      "start_s": 37.404,
+      "end_s": 40.038,
+      "frame_a": 1122,
+      "frame_b": 1201
+    },
+    {
+      "index": 22,
+      "id": "t23",
+      "recipe": "ab_poll_stage",
+      "badge": "KAMU PILIH MANA?",
+      "text": "Kamu pernah nekat: aman, atau mogok?",
+      "ptr": [
+        [
+          0.0,
+          0.8,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "poll_plinth_safe_crossing",
+        "poll_plinth_stalled_car"
+      ],
+      "scene": "poll",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 40.102,
+      "speech_end_s": 42.076,
+      "start_s": 40.038,
+      "end_s": 42.146,
+      "frame_a": 1201,
+      "frame_b": 1264
+    },
+    {
+      "index": 23,
+      "id": "t24",
+      "recipe": "cta_white_stage",
+      "badge": "TOMBOL PUTIH!",
+      "text": "Tekan tombol putih. Karena musim hujan ini,",
+      "ptr": [
+        [
+          0.0,
+          0.6,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "cta_pedestal_h05",
+        "white_subscribe_3d_h05",
+        "cursor_click_hand_h05"
+      ],
+      "scene": "cta",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 42.216,
+      "speech_end_s": 44.402,
+      "start_s": 42.146,
+      "end_s": 44.652,
+      "frame_a": 1264,
+      "frame_b": 1340
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "episode": "KT-H04",
+  "slot_label": "PAGI_SHORT",
+  "video": "KT-H04_1080x1920_v8_master.mp4",
+  "thumbnail": "KT-H04_thumbnail.jpg",
+  "drive_file_id": "152MTaq_Q76kgl36ug6eCiYNbm1Ir5aXY",
+  "size_bytes": 10232502,
+  "sha256": "b04dbfd4b84324fb79eda0db10bb91bbc42309bdebc4fe01d77c8f65aa74bf91",
+  "title": "Di Demak, Ada Sekolah yang Tinggal Atapnya — Bukan Laut yang Naik, Tanahnya yang Turun #Shorts",
+  "hook": "Di Demak, ada sekolah yang tinggal atapnya.",
+  "description": "Di Demak, ada sekolah yang tinggal atapnya. Air laut sampai jendela kelas. Warga berjalan di jembatan kayu. Semua mengira laut naik. Laut naik, cuma milimeter per tahun. Yang turun jauh lebih cepat: tanahnya. Bisa sampai sepuluh senti setahun. Kok bisa? Kita belah tanahnya. Pesisirnya berdiri di atas lumpur penuh air. Sumur dalam menyedot air tanahnya. Airnya keluar, butiran lumpur merapat. Permanen. Tanah turun, rob datang tiap pasang. Rumah ditinggikan, tenggelam lagi. Kini direncanakan tembok laut, sepanjang lima ratus tujuh puluh lima kilometer. Plus sabuk mangrove.\n\nBatas akurasi: Tembok hanya menahan laut. Selama air tanah disedot, tanah tetap turun.\n\nLain kali dengar laut naik, ingat: tanahnya yang turun.\n\nReferensi: ANTARA / BOPPJ — Tanggul Laut Raksasa Pantura (±575 km, 15 segmen); studi penurunan tanah pesisir Semarang–Demak; laju kenaikan muka laut global ±3–4 mm/tahun.\n\nPertanyaan diskusi: Mana yang lebih ampuh? (TEMBOK LAUT 575 KM vs STOP SEDOT AIR TANAH)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "tags": [
+    "Knot Theory",
+    "demak tenggelam",
+    "penurunan tanah",
+    "giant sea wall",
+    "tanggul laut",
+    "rob pantura",
+    "edukasi sains",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Mana yang lebih ampuh? (TEMBOK LAUT 575 KM vs STOP SEDOT AIR TANAH) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
+  "scheduledFor": "2026-12-01T08:00:00",
+  "timezone": "Asia/Makassar",
+  "replaces": "KT-R02",
+  "render_provenance": {
+    "engine": "ai-kids-studio-3d-cpp",
+    "entrypoint": "src/knot_v8_director.py",
+    "manifest": "upload/provenance/KT-H04.json"
+  }
+}

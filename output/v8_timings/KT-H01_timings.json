@@ -1,0 +1,752 @@
+{
+  "episode_id": "KT-H01",
+  "duration_s": 44.644,
+  "fps": 30,
+  "total_frames": 1339,
+  "shot_count": 22,
+  "shots": [
+    {
+      "index": 0,
+      "id": "t01",
+      "recipe": "hook_danger",
+      "badge": "WAJAN TERBAKAR!",
+      "text": "Wajan minyakmu terbakar. Kamu siram air.",
+      "ptr": [
+        [
+          0.45,
+          1.25,
+          -0.55
+        ],
+        "GELAS AIR DI TANGANMU"
+      ],
+      "objects": [
+        "wok_hot_oil",
+        "wok_flames",
+        "glass_of_water",
+        "cook_protagonist",
+        "gas_stove_2_burner"
+      ],
+      "scene": "wok_fire",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 0.0,
+      "speech_end_s": 2.08,
+      "start_s": 0.0,
+      "end_s": 2.149,
+      "frame_a": 0,
+      "frame_b": 64
+    },
+    {
+      "index": 1,
+      "id": "t02",
+      "recipe": "fail_fireball",
+      "badge": "BUM!",
+      "text": "Sedetik kemudian, bum!",
+      "ptr": [
+        [
+          0.2,
+          1.6,
+          -0.7
+        ],
+        "BOLA API"
+      ],
+      "objects": [
+        "fireball_plume",
+        "wok_hot_oil",
+        "cook_protagonist",
+        "gas_stove_2_burner"
+      ],
+      "scene": "fireball",
+      "p_range": [
+        0.0,
+        0.45
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 2.219,
+      "speech_end_s": 3.064,
+      "start_s": 2.149,
+      "end_s": 3.138,
+      "frame_a": 64,
+      "frame_b": 94
+    },
+    {
+      "index": 2,
+      "id": "t03",
+      "recipe": "fail_fireball",
+      "badge": "SAMPAI LANGIT-LANGIT",
+      "text": "Bola api menyembur ke langit-langit.",
+      "ptr": [
+        [
+          0.2,
+          1.6,
+          -0.7
+        ],
+        "API MENJILAT PLAFON"
+      ],
+      "objects": [
+        "fireball_plume",
+        "wok_hot_oil",
+        "cook_protagonist",
+        "gas_stove_2_burner"
+      ],
+      "scene": "fireball",
+      "p_range": [
+        0.45,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 3.211,
+      "speech_end_s": 5.054,
+      "start_s": 3.138,
+      "end_s": 5.12,
+      "frame_a": 94,
+      "frame_b": 154
+    },
+    {
+      "index": 3,
+      "id": "t04",
+      "recipe": "story_wide",
+      "badge": "KOK BISA?",
+      "text": "Kok air malah memperparah api?",
+      "ptr": [
+        [
+          0.2,
+          1.0,
+          -0.7
+        ],
+        "AIR = PEMADAM?"
+      ],
+      "objects": [
+        "kitchen_counter_tiled",
+        "wok_hot_oil",
+        "cook_protagonist",
+        "question_mark_3d",
+        "lpg_tank_melon_3kg"
+      ],
+      "scene": "kitchen_wide",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 5.186,
+      "speech_end_s": 6.445,
+      "start_s": 5.12,
+      "end_s": 6.513,
+      "frame_a": 154,
+      "frame_b": 195
+    },
+    {
+      "index": 4,
+      "id": "t05",
+      "recipe": "story_rewind",
+      "badge": "MUNDUR 2 DETIK",
+      "text": "Kita mundur dua detik.",
+      "ptr": [
+        [
+          0.2,
+          1.0,
+          -0.7
+        ],
+        "WAJAN MENYALA"
+      ],
+      "objects": [
+        "wok_hot_oil",
+        "wok_flames",
+        "rewind_clock",
+        "gas_stove_2_burner"
+      ],
+      "scene": "wok_rewind",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 6.581,
+      "speech_end_s": 7.505,
+      "start_s": 6.513,
+      "end_s": 7.566,
+      "frame_a": 195,
+      "frame_b": 227
+    },
+    {
+      "index": 5,
+      "id": "t06",
+      "recipe": "story_detail",
+      "badge": "LEBIH DARI 300°C",
+      "text": "Minyak yang menyala ini lebih dari tiga ratus derajat.",
+      "ptr": [
+        [
+          0.2,
+          0.8600000000000001,
+          -0.7
+        ],
+        "MINYAK SUPER PANAS"
+      ],
+      "objects": [
+        "wok_hot_oil",
+        "cooking_thermometer",
+        "oil_heat_shimmer"
+      ],
+      "scene": "oil_thermo",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 7.628,
+      "speech_end_s": 10.159,
+      "start_s": 7.566,
+      "end_s": 10.224,
+      "frame_a": 227,
+      "frame_b": 307
+    },
+    {
+      "index": 6,
+      "id": "t07",
+      "recipe": "reveal_cutaway",
+      "badge": "AIR LEBIH BERAT",
+      "text": "Air lebih berat, ia tenggelam ke dasar wajan.",
+      "ptr": [
+        [
+          0.0,
+          0.4,
+          0.1
+        ],
+        "AIR TENGGELAM KE DASAR"
+      ],
+      "objects": [
+        "wok_section_giant",
+        "hot_oil_layer",
+        "water_droplets_sinking",
+        "steam_bubbles"
+      ],
+      "scene": "wok_cutaway",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 10.289,
+      "speech_end_s": 13.004,
+      "start_s": 10.224,
+      "end_s": 13.072,
+      "frame_a": 307,
+      "frame_b": 392
+    },
+    {
+      "index": 7,
+      "id": "t08",
+      "recipe": "reveal_cutaway",
+      "badge": "MENDIDIH SEKETIKA",
+      "text": "Di sana, air langsung mendidih.",
+      "ptr": [
+        [
+          0.0,
+          0.4,
+          0.1
+        ],
+        "GELEMBUNG UAP"
+      ],
+      "objects": [
+        "wok_section_giant",
+        "hot_oil_layer",
+        "water_droplets_sinking",
+        "steam_bubbles"
+      ],
+      "scene": "wok_cutaway",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 13.141,
+      "speech_end_s": 15.089,
+      "start_s": 13.072,
+      "end_s": 15.15,
+      "frame_a": 392,
+      "frame_b": 454
+    },
+    {
+      "index": 8,
+      "id": "t09",
+      "recipe": "reveal_scale",
+      "badge": "±1.700x LIPAT",
+      "text": "Segelas air jadi uap, hampir dua ribu kali lipat.",
+      "ptr": [
+        [
+          0.45,
+          0.6,
+          0.0
+        ],
+        "SEGELAS AIR → UAP"
+      ],
+      "objects": [
+        "glass_of_water",
+        "water_cube_1x",
+        "steam_cube_1700x",
+        "expand_arrow"
+      ],
+      "scene": "steam_expand",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 15.211,
+      "speech_end_s": 18.422,
+      "start_s": 15.15,
+      "end_s": 18.488,
+      "frame_a": 454,
+      "frame_b": 555
+    },
+    {
+      "index": 9,
+      "id": "t10",
+      "recipe": "fail_steam",
+      "badge": "UAP MELESAT KE ATAS",
+      "text": "Uap itu melesat ke atas,",
+      "ptr": [
+        [
+          0.0,
+          1.6,
+          0.0
+        ],
+        "TIANG UAP"
+      ],
+      "objects": [
+        "wok_section_giant",
+        "steam_column_burst",
+        "oil_droplet_mist"
+      ],
+      "scene": "steam_column",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 18.554,
+      "speech_end_s": 20.224,
+      "start_s": 18.488,
+      "end_s": 20.285,
+      "frame_a": 555,
+      "frame_b": 609
+    },
+    {
+      "index": 10,
+      "id": "t11",
+      "recipe": "fail_steam",
+      "badge": "MINYAK JADI KABUT",
+      "text": "membawa jutaan tetes minyak menyala.",
+      "ptr": [
+        [
+          0.0,
+          1.6,
+          0.0
+        ],
+        "JUTAAN TETES MINYAK"
+      ],
+      "objects": [
+        "wok_section_giant",
+        "steam_column_burst",
+        "oil_droplet_mist"
+      ],
+      "scene": "steam_column",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 20.346,
+      "speech_end_s": 22.592,
+      "start_s": 20.285,
+      "end_s": 22.661,
+      "frame_a": 609,
+      "frame_b": 680
+    },
+    {
+      "index": 11,
+      "id": "t12",
+      "recipe": "fail_fireball",
+      "badge": "TERBAKAR SERENTAK",
+      "text": "Kabut minyak bertemu udara, terbakar serentak.",
+      "ptr": [
+        [
+          0.2,
+          1.6,
+          -0.7
+        ],
+        "KABUT MINYAK MENYALA"
+      ],
+      "objects": [
+        "fireball_plume",
+        "wok_hot_oil",
+        "cook_protagonist",
+        "gas_stove_2_burner"
+      ],
+      "scene": "fireball",
+      "p_range": [
+        0.2,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 22.73,
+      "speech_end_s": 24.962,
+      "start_s": 22.661,
+      "end_s": 25.03,
+      "frame_a": 680,
+      "frame_b": 751
+    },
+    {
+      "index": 12,
+      "id": "t13",
+      "recipe": "story_wide",
+      "badge": "YANG BENAR?",
+      "text": "Lalu apa yang benar?",
+      "ptr": [
+        [
+          0.2,
+          1.0,
+          -0.7
+        ],
+        "KOMPOR MASIH MENYALA"
+      ],
+      "objects": [
+        "kitchen_counter_tiled",
+        "wok_hot_oil",
+        "cook_protagonist",
+        "question_mark_3d",
+        "lpg_tank_melon_3kg"
+      ],
+      "scene": "kitchen_wide",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 25.099,
+      "speech_end_s": 26.035,
+      "start_s": 25.03,
+      "end_s": 26.102,
+      "frame_a": 751,
+      "frame_b": 783
+    },
+    {
+      "index": 13,
+      "id": "t14",
+      "recipe": "fix_step",
+      "badge": "1. MATIKAN KOMPOR",
+      "text": "Matikan kompor.",
+      "ptr": [
+        [
+          0.2,
+          0.745,
+          -0.53
+        ],
+        "PUTAR KE OFF"
+      ],
+      "objects": [
+        "stove_knob_closeup",
+        "cook_hand_turning",
+        "gas_stove_2_burner"
+      ],
+      "scene": "stove_knob",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 26.168,
+      "speech_end_s": 27.027,
+      "start_s": 26.102,
+      "end_s": 27.096,
+      "frame_a": 783,
+      "frame_b": 813
+    },
+    {
+      "index": 14,
+      "id": "t15",
+      "recipe": "fix_step",
+      "badge": "2. TUTUP WAJAN",
+      "text": "Tutup wajan dengan tutup panci.",
+      "ptr": [
+        [
+          0.2,
+          1.0,
+          -0.7
+        ],
+        "TUTUP PANCI / LOYANG"
+      ],
+      "objects": [
+        "pot_lid_steel",
+        "wok_hot_oil",
+        "gas_stove_2_burner",
+        "cook_protagonist"
+      ],
+      "scene": "lid_cover",
+      "p_range": [
+        0.0,
+        0.6
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 27.166,
+      "speech_end_s": 28.708,
+      "start_s": 27.096,
+      "end_s": 28.775,
+      "frame_a": 813,
+      "frame_b": 863
+    },
+    {
+      "index": 15,
+      "id": "t16",
+      "recipe": "fix_step",
+      "badge": "OKSIGEN HABIS",
+      "text": "Api kehabisan oksigen, padam dalam detik.",
+      "ptr": [
+        [
+          0.2,
+          1.0,
+          -0.7
+        ],
+        "API PADAM"
+      ],
+      "objects": [
+        "pot_lid_steel",
+        "wok_hot_oil",
+        "gas_stove_2_burner",
+        "cook_protagonist"
+      ],
+      "scene": "lid_cover",
+      "p_range": [
+        0.6,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 28.842,
+      "speech_end_s": 31.066,
+      "start_s": 28.775,
+      "end_s": 31.134,
+      "frame_a": 863,
+      "frame_b": 934
+    },
+    {
+      "index": 16,
+      "id": "t17",
+      "recipe": "fix_step",
+      "badge": "3. JANGAN DIINTIP",
+      "text": "Jangan diintip sampai dingin.",
+      "ptr": [
+        [
+          0.2,
+          1.0,
+          -0.7
+        ],
+        "TUNGGU SAMPAI DINGIN"
+      ],
+      "objects": [
+        "pot_lid_steel",
+        "wok_hot_oil",
+        "kitchen_timer_clock",
+        "no_peek_sign"
+      ],
+      "scene": "cooldown",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 31.202,
+      "speech_end_s": 32.552,
+      "start_s": 31.134,
+      "end_s": 32.624,
+      "frame_a": 934,
+      "frame_b": 979
+    },
+    {
+      "index": 17,
+      "id": "t18",
+      "recipe": "fail_spread",
+      "badge": "API MENJALAR?",
+      "text": "Tapi kalau api sudah menjalar ke lemari,",
+      "ptr": [
+        [
+          -1.0,
+          1.7,
+          -0.86
+        ],
+        "LEMARI IKUT TERBAKAR"
+      ],
+      "objects": [
+        "cabinet_fire_spread",
+        "wall_cabinets",
+        "black_smoke_ceiling"
+      ],
+      "scene": "wall_fire",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 32.696,
+      "speech_end_s": 34.396,
+      "start_s": 32.624,
+      "end_s": 34.466,
+      "frame_a": 979,
+      "frame_b": 1034
+    },
+    {
+      "index": 18,
+      "id": "t19",
+      "recipe": "boundary_exit",
+      "badge": "KELUAR & TELEPON",
+      "text": "keluar, telepon pemadam kebakaran.",
+      "ptr": [
+        [
+          -0.08,
+          1.38,
+          0.82
+        ],
+        "PEMADAM KEBAKARAN"
+      ],
+      "objects": [
+        "cook_protagonist",
+        "emergency_phone",
+        "house_facade",
+        "fire_truck"
+      ],
+      "scene": "evacuate",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 34.536,
+      "speech_end_s": 36.3,
+      "start_s": 34.466,
+      "end_s": 36.37,
+      "frame_a": 1034,
+      "frame_b": 1091
+    },
+    {
+      "index": 19,
+      "id": "t20",
+      "recipe": "fix_step",
+      "badge": "DITUTUP, BUKAN DISIRAM",
+      "text": "Ingat: minyak terbakar ditutup, bukan disiram.",
+      "ptr": [
+        [
+          0.2,
+          1.0,
+          -0.7
+        ],
+        "INGAT INI"
+      ],
+      "objects": [
+        "pot_lid_steel",
+        "wok_hot_oil",
+        "gas_stove_2_burner",
+        "cook_protagonist"
+      ],
+      "scene": "lid_cover",
+      "p_range": [
+        0.85,
+        1.0
+      ],
+      "boundary": false,
+      "closing": true,
+      "speech_start_s": 36.44,
+      "speech_end_s": 39.098,
+      "start_s": 36.37,
+      "end_s": 39.165,
+      "frame_a": 1091,
+      "frame_b": 1175
+    },
+    {
+      "index": 20,
+      "id": "t21",
+      "recipe": "ab_poll_stage",
+      "badge": "KAMU PILIH MANA?",
+      "text": "Refleksmu dulu: cari tutup, atau cari air?",
+      "ptr": [
+        [
+          0.0,
+          0.8,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "poll_plinth_lid",
+        "poll_plinth_water_glass"
+      ],
+      "scene": "poll",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 39.233,
+      "speech_end_s": 41.903,
+      "start_s": 39.165,
+      "end_s": 41.973,
+      "frame_a": 1175,
+      "frame_b": 1259
+    },
+    {
+      "index": 21,
+      "id": "t22",
+      "recipe": "cta_white_stage",
+      "badge": "TOMBOL PUTIH!",
+      "text": "Tekan tombol putih. Karena suatu hari nanti,",
+      "ptr": [
+        [
+          0.0,
+          0.6,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "cta_pedestal_h01",
+        "white_subscribe_3d_h01",
+        "cursor_click_hand_h01"
+      ],
+      "scene": "cta",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 42.043,
+      "speech_end_s": 44.394,
+      "start_s": 41.973,
+      "end_s": 44.644,
+      "frame_a": 1259,
+      "frame_b": 1339
+    }
+  ]
+}
