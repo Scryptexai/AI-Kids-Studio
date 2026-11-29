@@ -134,3 +134,53 @@ Kolom **Hook** adalah kalimat 2 detik pertama, dan kolom **Frame 1** adalah gamb
 5. **Long lama:** ganti judul dan thumbnail dulu (gratis) sebelum membuat long baru.
 
 Data yang dibutuhkan untuk mengunci strategi: screenshot Studio untuk 3 Short terakhir (*chose to view* dan APV), plus impresi dan CTR KT-L01 dan KT-L02.
+
+---
+
+## V8.1: Topik HOT + Hook "Nendang" (riset 29 Nov 2026)
+
+### Pola hook (≤ 8 kata, objek konkret, twist ditahan sampai ±70% durasi)
+
+| Pola | Contoh |
+|---|---|
+| Larangan misterius | "Tentara dilarang berbaris di atas jembatan ini." |
+| Kesengajaan yang aneh | "Bendungan ini sengaja dibiarkan kosong." |
+| Kesalahan fatal yang umum | "Kamu siram air. Itu kesalahan terakhirmu." |
+| Mitos runtuh | "Larangan HP di SPBU… alasannya bukan HP." |
+| Angka absurd + benda | "Bola baja 660 ton tergantung di puncak gedung." |
+| Berita besar → pertanyaan lokal | "69 tewas di Spanyol. Bisakah terjadi di Whoosh?" |
+| Gambar mustahil | "Sekolah ini tinggal atapnya." |
+
+### A. Sedang HOT (manfaatkan momentum)
+
+| # | Hook (2 detik) | Twist tak terduga | Kenapa sekarang / sumber |
+|---|---|---|---|
+| H1 | "Indonesia mau bangun tembok di laut sepanjang 575 km." | Tembok harus bertahan 300–400 tahun di atas tanah yang ikut tenggelam | Giant Sea Wall Pantura, 15 segmen Serang–Gresik, melindungi 50–55 juta warga (Liputan6 23 Nov, Infobalinews 24 Nov, ANTARA) |
+| H2 | "Di Demak, ada sekolah yang tinggal atapnya." | Bukan laut yang naik, tanahnya yang turun | Timbulsloko, Sayung (ANTARA/BOPPJ) |
+| H3 | "Bendungan ini sengaja dibiarkan kosong." | Bendungan kering pertama di RI. Baru terisi saat hujan; menahan banjir Jakarta, kapasitas 6,05 juta m³ | Ciawi Siaga IV 28 Nov · https://sda.pu.go.id/post/detail/ditjen_sda_siap_minimalisir_banjir_di_jakarta_dengan_bendungan_ciawi_dan_sukamahi |
+| H4 | "Bulan purnama bikin rumah di Jakarta kebanjiran." | Tanpa hujan: purnama perige (360.768 km) membuat pasang lebih tinggi, dan tanah Jakarta terus turun | Supermoon 24 Nov, rob 50 cm Muara Angke · https://inet.detik.com/science/d-8766359/supermoon-24-november-bisa-picu-banjir-rob-wilayah-pesisir-waspada · https://www.beritasatu.com/dki-jakarta/3044145/banjir-rob-rendam-muara-angke-warga-keluhkan-gatal-gatal |
+| H5 | "Kereta cepat menabrak kereta yang berhenti. 69 tewas." | Sistem blok mestinya mencegahnya; di Spanyol, kesalahan manusia dan komputer menembus pengaman | Spanyol 28 Okt, Menhub mundur; Whoosh menjelang Nataru · https://www.bicaraindonesia.net/menteri-spanyol-mengundurkan-diri-usai-insiden-maut-tabrakan-2-kereta/ · **nada hormat; tunggu laporan investigasi** |
+| H6 | "Tanah ini kokoh bertahun-tahun. Satu malam hujan, ia meluncur." | Air mengisi pori dan menghilangkan gesekan antarbutir; 3 tanda bahaya: retak, mata air keruh, pohon miring | Musim longsor (Banjarnegara 27 Nov) · **lereng generik, jangan pakai lokasi korban** |
+| H7 | "Mobil keluar dari banjir. Distarter. Mesinnya hancur dari dalam." | Air tak bisa dimampatkan; piston menghantam air → batang piston bengkok (hydrolock) | Musim hujan |
+
+### B. Evergreen yang mengagetkan (keselamatan, mudah dibagikan)
+
+| # | Hook | Twist / payoff 3D |
+|---|---|---|
+| E1 | "Wajan minyakmu terbakar. Kamu siram air. Itu kesalahan terakhirmu." | Air tenggelam ke bawah minyak, menguap ±1.700× volumenya dan melempar minyak menjadi bola api. Yang benar: tutup wajan, matikan kompor |
+| E2 | "Gas elpiji yang bocor tidak naik. Ia mengendap di lantai, menunggu." | LPG lebih berat dari udara; percikan saklar memicunya. Buka pintu, jangan sentuh saklar |
+| E3 | "Terjebak di mobil? Jangan pecahkan kaca depan." | Kaca depan laminasi tidak hancur; kaca samping tempered pecah jadi butiran (sebagian mobil baru pakai kaca samping laminasi) |
+| E4 | "Larangan HP di SPBU… alasannya bukan HP." | Kebakaran SPBU lebih sering dikaitkan dengan listrik statis tubuh saat kembali menyentuh nozzle |
+| E5 | "Tentara dilarang berbaris di atas jembatan ini." | Resonansi; langkah serempak memompa ayunan (Broughton 1831) |
+| E6 | "Bola baja 660 ton tergantung di puncak gedung ini." | Tuned mass damper Taipei 101 |
+| E7 | "Pesawat ini membuang puluhan ton bahan bakar ke udara. Sengaja." | Batas berat mendarat; hanya pesawat besar punya fuel dump |
+| E8 | "HP yang dicas di bawah bantal bisa membakar dirinya sendiri." | Panas terperangkap → thermal runaway sel litium |
+
+### Prioritas produksi
+1. E1 minyak + air
+2. H3 bendungan sengaja kosong
+3. E2 elpiji mengendap
+4. H2 → H1 (seri 2 Short) + Long "Tembok 575 km di Laut: Bisakah Menyelamatkan Pantura?"
+5. H7 mobil habis banjir
+
+Cadangan Long: "Kereta Cepat Bisa Saling Tabrak? Pelajaran dari Spanyol untuk Whoosh" (bernada hormat, setelah fakta diverifikasi).
