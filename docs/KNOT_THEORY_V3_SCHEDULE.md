@@ -79,3 +79,17 @@ Visual V6 dipertahankan; naskah ditulis ulang sebagai cerita (hook ≤ 3 detik, 
 | `KT-R08` | 2026-12-03 08:00 | "Pipa ini bisa jebol oleh airnya sendiri." | 23 / 82 | 54,8 s | `14Y-JbhNhl72MKGVWBCjiIBzLOZ4gRvVN` |
 | `KT-S15` | 2026-12-03 12:30 | "Pak Darto injak rem. Kosong!" | 24 / 76 | 54,8 s | `1-iQPH1paJ-_xwm8KiJZn7x2nYDxaLBDC` |
 | `KT-S16` | 2026-12-03 20:30 | "Ada lubang di jendela pesawatmu." | 23 / 71 | 57,4 s | `1Bv26U39lC9bXcxf_04QtTHAJehOTyc7X` |
+
+## Batch V8 — Short Hook Panas 45 detik (menggantikan Short V5 "Oh, jadi")
+
+Aturan V8 (Filter 5 Detik): objek yang dikenal orang Indonesia, bahaya terlihat di frame 1 (≤ 5 kata, tanpa banner kanal), payoff yang hanya bisa ditunjukkan 3D, durasi 30–45 detik, pemicu komentar (polling A/B), dan ending yang memutar balik ke hook. Post V5 lama dibatalkan otomatis lewat `upload/cancel/<EP>.json` → `upload_zernio.py --cancel-queue`.
+
+| Episode | Slot (WITA) | Menggantikan | Hook frame 1 | Shot / Objek 3D | Durasi | Drive ID |
+| :--- | :--- | :--- | :--- | :---: | :---: | :--- |
+| `KT-H01` | 2026-11-30 08:00 | `KT-S13` | "Wajan minyakmu terbakar. Kamu siram air." | 22 / 57 | 44,6 s | `14v9coa_Wq5VRtB3KqLhBSzcWUMxZWIDM` |
+| `KT-H02` | 2026-11-30 12:30 | `KT-S14` | "Bendungan ini sengaja dibiarkan kosong." | 22 / 58 | 44,7 s | `1HlDt2trWiXQEqDswShJHV3Xl_d0Z5Ucw` |
+| `KT-H03` | 2026-11-30 20:30 | `KT-R01` | "Gas elpiji bocor tidak naik. Ia mengendap." | 23 / 59 | 44,9 s | `1mXlzCJ2psLbdUfxL_FD7jt-NF_WRmCEd` |
+| `KT-H04` | 2026-12-01 08:00 | `KT-R02` | "Di Demak, ada sekolah yang tinggal atapnya." | 22 / 59 | 44,7 s | `152MTaq_Q76kgl36ug6eCiYNbm1Ir5aXY` |
+| `KT-H05` | 2026-12-01 12:30 | `KT-R03` | "Mobilmu mogok di banjir. Jangan distarter!" | 24 / 74 | 44,7 s | `1pZYur_v5LmKdyLZN4qr-h5B8mRHS9obe` |
+
+Short V5 yang masih memuat "Oh, jadi" dan belum diganti: `KT-R04` (12-01 20:30), `KT-R05` (12-02 08:00), `KT-R06` (12-02 12:30).
