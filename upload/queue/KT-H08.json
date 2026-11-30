@@ -1,0 +1,11 @@
+{
+  "episode": "KT-H08",
+  "status": "requested",
+  "approved": true,
+  "slot": "SIANG_SHORT",
+  "scheduledFor": "2026-12-02T12:30:00",
+  "timezone": "Asia/Makassar",
+  "visibility": "public",
+  "revision": "v9_camera_grammar_45s_20plus_shots_80plus_objects_14lufs",
+  "master_sha256": "9536e7a33eea1136ece45222badc24456bb9f6e1aa225d3f38a9a512048909e3"
+}

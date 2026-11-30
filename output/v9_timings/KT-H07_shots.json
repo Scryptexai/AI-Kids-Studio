@@ -1,0 +1,172 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "t01_hook_danger",
+      "a": 0,
+      "b": 75,
+      "note": "DI BAWAH BANTAL"
+    },
+    {
+      "id": 2,
+      "name": "t02_story_wide",
+      "a": 75,
+      "b": 131,
+      "note": "JAM 2 PAGI"
+    },
+    {
+      "id": 3,
+      "name": "t03_story_detail",
+      "a": 131,
+      "b": 186,
+      "note": "NGECAS = PANAS"
+    },
+    {
+      "id": 4,
+      "name": "t04_story_detail",
+      "a": 186,
+      "b": 234,
+      "note": "PANAS LEPAS KE UDARA"
+    },
+    {
+      "id": 5,
+      "name": "t05_reveal_cutaway",
+      "a": 234,
+      "b": 288,
+      "note": "BANTAL = SELIMUT PANAS"
+    },
+    {
+      "id": 6,
+      "name": "t06_rising_threat",
+      "a": 288,
+      "b": 345,
+      "note": "SUHU TERUS NAIK"
+    },
+    {
+      "id": 7,
+      "name": "t07_reveal_cutaway",
+      "a": 345,
+      "b": 379,
+      "note": "KITA BELAH BATERAINYA"
+    },
+    {
+      "id": 8,
+      "name": "t08_reveal_detail",
+      "a": 379,
+      "b": 432,
+      "note": "ANODA & KATODA"
+    },
+    {
+      "id": 9,
+      "name": "t09_reveal_detail",
+      "a": 432,
+      "b": 489,
+      "note": "LEBIH TIPIS DARI RAMBUT"
+    },
+    {
+      "id": 10,
+      "name": "t10_reveal_detail",
+      "a": 489,
+      "b": 551,
+      "note": "CAIRAN MUDAH TERBAKAR"
+    },
+    {
+      "id": 11,
+      "name": "t11_rising_threat",
+      "a": 551,
+      "b": 608,
+      "note": "PEMISAH MENYUSUT"
+    },
+    {
+      "id": 12,
+      "name": "t12_fail_spark",
+      "a": 608,
+      "b": 660,
+      "note": "KORSLETING!"
+    },
+    {
+      "id": 13,
+      "name": "t13_fail_chain",
+      "a": 660,
+      "b": 710,
+      "note": "REAKSI BERANTAI"
+    },
+    {
+      "id": 14,
+      "name": "t14_fail_swell",
+      "a": 710,
+      "b": 742,
+      "note": "BATERAI MENGGEMBUNG"
+    },
+    {
+      "id": 15,
+      "name": "t15_fail_fire",
+      "a": 742,
+      "b": 792,
+      "note": "GAS & API"
+    },
+    {
+      "id": 16,
+      "name": "t16_fail_wide",
+      "a": 792,
+      "b": 831,
+      "note": "DI BAWAH KEPALAMU"
+    },
+    {
+      "id": 17,
+      "name": "t17_fix_step",
+      "a": 831,
+      "b": 874,
+      "note": "1. CAS DI MEJA"
+    },
+    {
+      "id": 18,
+      "name": "t18_fix_step",
+      "a": 874,
+      "b": 930,
+      "note": "2. JAUHKAN DARI KASUR"
+    },
+    {
+      "id": 19,
+      "name": "t19_fix_step",
+      "a": 930,
+      "b": 986,
+      "note": "3. CHARGER LAYAK"
+    },
+    {
+      "id": 20,
+      "name": "t20_boundary_check",
+      "a": 986,
+      "b": 1057,
+      "note": "ADA PELINDUNG SUHU"
+    },
+    {
+      "id": 21,
+      "name": "t21_boundary_check",
+      "a": 1057,
+      "b": 1144,
+      "note": "RISIKO NAIK JIKA…"
+    },
+    {
+      "id": 22,
+      "name": "t22_fix_step",
+      "a": 1144,
+      "b": 1212,
+      "note": "HP BUTUH BERNAPAS"
+    },
+    {
+      "id": 23,
+      "name": "t23_ab_poll_stage",
+      "a": 1212,
+      "b": 1272,
+      "note": "KAMU PILIH MANA?"
+    },
+    {
+      "id": 24,
+      "name": "t24_cta_white_stage",
+      "a": 1272,
+      "b": 1339,
+      "note": "TOMBOL PUTIH!"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "episode": "KT-H06",
+  "slot_label": "MALAM_SHORT",
+  "video": "KT-H06_1080x1920_v9_master.mp4",
+  "thumbnail": "KT-H06_thumbnail.jpg",
+  "drive_file_id": "15yeWUEku5WvpC589EajdTQohH6D7nlLg",
+  "size_bytes": 23578932,
+  "sha256": "9772d369e4dc845d423bfbbc38bf0bf7d2e166cbc83d0cf7582db3fb063cbe01",
+  "title": "Hujan Semalam, Lereng di Atas Rumahmu Retak — Ini yang Terjadi di Dalam Tanah #Shorts",
+  "hook": "Hujan semalam. Lereng di atas rumahmu retak.",
+  "description": "Hujan semalam. Lereng di atas rumahmu retak. Pagi ini, retakannya melebar. Bertahun-tahun, ia diam. Kenapa sekarang bergerak? Kita belah tanahnya. Butiran tanah saling mengunci. Sedikit air malah merekatkannya. Tapi hujan deras mengisi semua pori. Air mendorong butiran saling menjauh. Gesekan hilang. Tanah makin berat. Satu lapisan jadi bidang gelincir. Lereng pun meluncur, dalam detik. Untungnya, lereng memberi tanda. Satu: retakan baru. Dua: mata air keruh. Tiga: pohon dan tiang miring. Empat: pintu tiba-tiba macet. Satu tanda saat hujan? Jangan tunggu reda. Ajak keluarga menjauh dari jalur lereng.\n\nBatas akurasi: Retak tak selalu berarti longsor. Minta BPBD memeriksanya.\n\nIngat: lereng memberi tanda, kamu bergerak duluan.\n\nReferensi: BNPB & PVMBG (Badan Geologi) — panduan kesiapsiagaan gerakan tanah; prinsip tegangan efektif / tekanan air pori (mekanika tanah).\n\nPertanyaan diskusi: Di dekat rumahmu ada lereng? (ADA, PERNAH LIHAT RETAK vs AMAN, TANAH DATAR)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "tags": [
+    "Knot Theory",
+    "longsor",
+    "tanda tanda longsor",
+    "musim hujan",
+    "gerakan tanah",
+    "mitigasi bencana",
+    "edukasi sains",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Di dekat rumahmu ada lereng? (ADA, PERNAH LIHAT RETAK vs AMAN, TANAH DATAR) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
+  "scheduledFor": "2026-12-01T20:30:00",
+  "timezone": "Asia/Makassar",
+  "replaces": "KT-R04",
+  "render_provenance": {
+    "engine": "ai-kids-studio-3d-cpp",
+    "entrypoint": "src/knot_v9_director.py",
+    "manifest": "upload/provenance/KT-H06.json"
+  }
+}

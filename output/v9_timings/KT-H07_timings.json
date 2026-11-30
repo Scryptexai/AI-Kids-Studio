@@ -1,0 +1,814 @@
+{
+  "episode_id": "KT-H07",
+  "duration_s": 44.649,
+  "fps": 30,
+  "total_frames": 1339,
+  "shot_count": 24,
+  "shots": [
+    {
+      "index": 0,
+      "id": "t01",
+      "recipe": "hook_danger",
+      "badge": "DI BAWAH BANTAL",
+      "text": "HP-mu dicas di bawah bantal. Kamu tertidur.",
+      "ptr": [
+        [
+          0.31,
+          0.62,
+          -0.74
+        ],
+        "HP SEDANG DICAS"
+      ],
+      "objects": [
+        "phone_under_pillow",
+        "pillow_soft",
+        "heat_halo_pillow",
+        "heat_waves_pillow",
+        "battery_warning_icon"
+      ],
+      "scene": "pillow_phone",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 0.107,
+      "speech_end_s": 2.441,
+      "start_s": 0.0,
+      "end_s": 2.497,
+      "frame_a": 0,
+      "frame_b": 75
+    },
+    {
+      "index": 1,
+      "id": "t02",
+      "recipe": "story_wide",
+      "badge": "JAM 2 PAGI",
+      "text": "Jam dua pagi, bantal menghangat.",
+      "ptr": [
+        [
+          0.9,
+          0.58,
+          -0.79
+        ],
+        "BANTAL MULAI HANGAT"
+      ],
+      "objects": [
+        "bed_frame_mattress",
+        "pillow_soft",
+        "alarm_clock_0200",
+        "heat_map_rings",
+        "sleeping_kamu"
+      ],
+      "scene": "pillow_heat",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 2.554,
+      "speech_end_s": 4.309,
+      "start_s": 2.497,
+      "end_s": 4.364,
+      "frame_a": 75,
+      "frame_b": 131
+    },
+    {
+      "index": 2,
+      "id": "t03",
+      "recipe": "story_detail",
+      "badge": "NGECAS = PANAS",
+      "text": "Mengisi daya menghasilkan panas.",
+      "ptr": [
+        [
+          0.0,
+          0.8,
+          0.05
+        ],
+        "BATERAI & CHIP PENGISI"
+      ],
+      "objects": [
+        "phone_charging_desk",
+        "charger_brick_cable",
+        "current_flow_dots",
+        "battery_heat_icon"
+      ],
+      "scene": "phone_desk",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 4.419,
+      "speech_end_s": 6.141,
+      "start_s": 4.364,
+      "end_s": 6.197,
+      "frame_a": 131,
+      "frame_b": 186
+    },
+    {
+      "index": 3,
+      "id": "t04",
+      "recipe": "story_detail",
+      "badge": "PANAS LEPAS KE UDARA",
+      "text": "Biasanya panas lepas ke udara.",
+      "ptr": [
+        [
+          0.0,
+          1.25,
+          0.05
+        ],
+        "UDARA MENDINGINKAN"
+      ],
+      "objects": [
+        "phone_charging_desk",
+        "heat_rising_arrows",
+        "air_flow_swirls"
+      ],
+      "scene": "heat_escape",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 6.252,
+      "speech_end_s": 7.755,
+      "start_s": 6.197,
+      "end_s": 7.812,
+      "frame_a": 186,
+      "frame_b": 234
+    },
+    {
+      "index": 4,
+      "id": "t05",
+      "recipe": "reveal_cutaway",
+      "badge": "BANTAL = SELIMUT PANAS",
+      "text": "Tapi bantal adalah selimut panas.",
+      "ptr": [
+        [
+          -0.05,
+          0.86,
+          0.3
+        ],
+        "PANAS TERKURUNG"
+      ],
+      "objects": [
+        "pillow_cutaway_foam",
+        "phone_in_pillow_cavity",
+        "trapped_heat_arrows"
+      ],
+      "scene": "pillow_trap",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 7.869,
+      "speech_end_s": 9.541,
+      "start_s": 7.812,
+      "end_s": 9.598,
+      "frame_a": 234,
+      "frame_b": 288
+    },
+    {
+      "index": 5,
+      "id": "t06",
+      "recipe": "rising_threat",
+      "badge": "SUHU TERUS NAIK",
+      "text": "Panas terkurung, suhu naik terus.",
+      "ptr": [
+        [
+          0.62,
+          1.5,
+          -0.64
+        ],
+        "TERMOMETER"
+      ],
+      "objects": [
+        "thermometer_tower_big",
+        "temp_scale_marks",
+        "pillow_soft"
+      ],
+      "scene": "thermo_rise",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 9.654,
+      "speech_end_s": 11.461,
+      "start_s": 9.598,
+      "end_s": 11.511,
+      "frame_a": 288,
+      "frame_b": 345
+    },
+    {
+      "index": 6,
+      "id": "t07",
+      "recipe": "reveal_cutaway",
+      "badge": "KITA BELAH BATERAINYA",
+      "text": "Kita belah baterainya.",
+      "ptr": [
+        [
+          0.0,
+          0.7,
+          0.1
+        ],
+        "SEL LITIUM-ION"
+      ],
+      "objects": [
+        "phone_exploded_back",
+        "battery_pouch_cut",
+        "jelly_roll_layers"
+      ],
+      "scene": "battery_cut",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 11.562,
+      "speech_end_s": 12.587,
+      "start_s": 11.511,
+      "end_s": 12.64,
+      "frame_a": 345,
+      "frame_b": 379
+    },
+    {
+      "index": 7,
+      "id": "t08",
+      "recipe": "reveal_detail",
+      "badge": "ANODA & KATODA",
+      "text": "Anoda dan katoda berjajar rapat.",
+      "ptr": [
+        [
+          1.0,
+          1.0,
+          -0.5
+        ],
+        "LAPISAN BERJAJAR"
+      ],
+      "objects": [
+        "anode_graphite_sheets",
+        "cathode_oxide_sheets",
+        "separator_films",
+        "copper_aluminum_foils"
+      ],
+      "scene": "layers",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 12.693,
+      "speech_end_s": 14.297,
+      "start_s": 12.64,
+      "end_s": 14.402,
+      "frame_a": 379,
+      "frame_b": 432
+    },
+    {
+      "index": 8,
+      "id": "t09",
+      "recipe": "reveal_detail",
+      "badge": "LEBIH TIPIS DARI RAMBUT",
+      "text": "Pemisahnya lebih tipis dari rambut.",
+      "ptr": [
+        [
+          1.05,
+          0.95,
+          0.1
+        ],
+        "PEMISAH (SEPARATOR)"
+      ],
+      "objects": [
+        "separator_film_macro",
+        "human_hair_strand",
+        "thickness_compare_bars"
+      ],
+      "scene": "separator",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 14.506,
+      "speech_end_s": 16.196,
+      "start_s": 14.402,
+      "end_s": 16.3,
+      "frame_a": 432,
+      "frame_b": 489
+    },
+    {
+      "index": 9,
+      "id": "t10",
+      "recipe": "reveal_detail",
+      "badge": "CAIRAN MUDAH TERBAKAR",
+      "text": "Semua terendam cairan mudah terbakar.",
+      "ptr": [
+        [
+          0.0,
+          2.1,
+          0.0
+        ],
+        "ELEKTROLIT"
+      ],
+      "objects": [
+        "electrolyte_liquid",
+        "flammable_warning_icon",
+        "separator_films"
+      ],
+      "scene": "electrolyte",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 16.403,
+      "speech_end_s": 18.313,
+      "start_s": 16.3,
+      "end_s": 18.369,
+      "frame_a": 489,
+      "frame_b": 551
+    },
+    {
+      "index": 10,
+      "id": "t11",
+      "recipe": "rising_threat",
+      "badge": "PEMISAH MENYUSUT",
+      "text": "Kepanasan, pemisah itu menyusut.",
+      "ptr": [
+        [
+          0.9,
+          0.75,
+          -0.6
+        ],
+        "CELAH MENGECIL"
+      ],
+      "objects": [
+        "separator_films",
+        "heat_glow_layers",
+        "exposed_edges_gap"
+      ],
+      "scene": "separator_shrink",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 18.426,
+      "speech_end_s": 20.221,
+      "start_s": 18.369,
+      "end_s": 20.282,
+      "frame_a": 551,
+      "frame_b": 608
+    },
+    {
+      "index": 11,
+      "id": "t12",
+      "recipe": "fail_spark",
+      "badge": "KORSLETING!",
+      "text": "Kutub bertemu. Korsleting!",
+      "ptr": [
+        [
+          0.9,
+          0.75,
+          -0.6
+        ],
+        "KUTUB BERTEMU"
+      ],
+      "objects": [
+        "short_circuit_spark",
+        "touching_electrodes",
+        "separator_films"
+      ],
+      "scene": "short_spark",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 20.343,
+      "speech_end_s": 21.925,
+      "start_s": 20.282,
+      "end_s": 21.985,
+      "frame_a": 608,
+      "frame_b": 660
+    },
+    {
+      "index": 12,
+      "id": "t13",
+      "recipe": "fail_chain",
+      "badge": "REAKSI BERANTAI",
+      "text": "Panas memicu korsleting baru.",
+      "ptr": [
+        [
+          0.35,
+          1.0,
+          0.0
+        ],
+        "PANAS → KORSLETING → PANAS"
+      ],
+      "objects": [
+        "runaway_cell_chain",
+        "chain_heat_arrows",
+        "temp_number_bars"
+      ],
+      "scene": "runaway_chain",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 22.044,
+      "speech_end_s": 23.62,
+      "start_s": 21.985,
+      "end_s": 23.68,
+      "frame_a": 660,
+      "frame_b": 710
+    },
+    {
+      "index": 13,
+      "id": "t14",
+      "recipe": "fail_swell",
+      "badge": "BATERAI MENGGEMBUNG",
+      "text": "Baterai menggembung,",
+      "ptr": [
+        [
+          0.0,
+          0.7,
+          0.35
+        ],
+        "SEL GEMBUNG"
+      ],
+      "objects": [
+        "swollen_battery_pouch",
+        "phone_bulging_case",
+        "pressure_arrows_out"
+      ],
+      "scene": "swell",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 23.739,
+      "speech_end_s": 24.669,
+      "start_s": 23.68,
+      "end_s": 24.727,
+      "frame_a": 710,
+      "frame_b": 742
+    },
+    {
+      "index": 14,
+      "id": "t15",
+      "recipe": "fail_fire",
+      "badge": "GAS & API",
+      "text": "menyembur gas, lalu menyala.",
+      "ptr": [
+        [
+          0.0,
+          1.0,
+          0.35
+        ],
+        "GAS MENYEMBUR"
+      ],
+      "objects": [
+        "vent_gas_jet",
+        "phone_fire_flames",
+        "flying_sparks",
+        "phone_bulging_case"
+      ],
+      "scene": "vent_fire",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 24.785,
+      "speech_end_s": 26.344,
+      "start_s": 24.727,
+      "end_s": 26.398,
+      "frame_a": 742,
+      "frame_b": 792
+    },
+    {
+      "index": 15,
+      "id": "t16",
+      "recipe": "fail_wide",
+      "badge": "DI BAWAH KEPALAMU",
+      "text": "Tepat di bawah kepalamu.",
+      "ptr": [
+        [
+          0.0,
+          0.75,
+          -0.72
+        ],
+        "ASAP DARI BANTAL"
+      ],
+      "objects": [
+        "smoke_from_pillow",
+        "sleeping_kamu",
+        "pillow_flames_small",
+        "smoke_detector_ceiling"
+      ],
+      "scene": "bed_smoke",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 26.451,
+      "speech_end_s": 27.636,
+      "start_s": 26.398,
+      "end_s": 27.691,
+      "frame_a": 792,
+      "frame_b": 831
+    },
+    {
+      "index": 16,
+      "id": "t17",
+      "recipe": "fix_step",
+      "badge": "1. CAS DI MEJA",
+      "text": "Yang benar: cas di meja.",
+      "ptr": [
+        [
+          1.0,
+          0.52,
+          -0.95
+        ],
+        "PERMUKAAN KERAS"
+      ],
+      "objects": [
+        "phone_on_nightstand",
+        "nightstand_lamp",
+        "check_mark_green",
+        "cool_air_arrows"
+      ],
+      "scene": "fix_table",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 27.746,
+      "speech_end_s": 29.091,
+      "start_s": 27.691,
+      "end_s": 29.145,
+      "frame_a": 831,
+      "frame_b": 874
+    },
+    {
+      "index": 17,
+      "id": "t18",
+      "recipe": "fix_step",
+      "badge": "2. JAUHKAN DARI KASUR",
+      "text": "Jauhkan dari bantal dan kasur.",
+      "ptr": [
+        [
+          0.0,
+          0.69,
+          -0.78
+        ],
+        "BANTAL, KASUR, SELIMUT"
+      ],
+      "objects": [
+        "no_phone_zone_bed",
+        "clear_zone_ring",
+        "pillow_soft",
+        "phone_on_nightstand"
+      ],
+      "scene": "fix_clear",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 29.2,
+      "speech_end_s": 30.935,
+      "start_s": 29.145,
+      "end_s": 30.991,
+      "frame_a": 874,
+      "frame_b": 930
+    },
+    {
+      "index": 18,
+      "id": "t19",
+      "recipe": "fix_step",
+      "badge": "3. CHARGER LAYAK",
+      "text": "Pakai charger dan kabel yang layak.",
+      "ptr": [
+        [
+          -0.45,
+          0.4,
+          0.19
+        ],
+        "CHARGER & KABEL BAGUS"
+      ],
+      "objects": [
+        "certified_charger_brick",
+        "sni_label_badge",
+        "quality_cable",
+        "usb_c_plug"
+      ],
+      "scene": "fix_charger",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 31.048,
+      "speech_end_s": 32.811,
+      "start_s": 30.991,
+      "end_s": 32.87,
+      "frame_a": 930,
+      "frame_b": 986
+    },
+    {
+      "index": 19,
+      "id": "t20",
+      "recipe": "boundary_check",
+      "badge": "ADA PELINDUNG SUHU",
+      "text": "Tapi HP modern punya pelindung suhu.",
+      "ptr": [
+        [
+          0.0,
+          0.3,
+          -0.9
+        ],
+        "CHIP PELINDUNG"
+      ],
+      "objects": [
+        "bms_protection_chip",
+        "shield_icon",
+        "temp_sensor_probe",
+        "charging_paused_screen"
+      ],
+      "scene": "protect_chip",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 32.93,
+      "speech_end_s": 35.16,
+      "start_s": 32.87,
+      "end_s": 35.218,
+      "frame_a": 986,
+      "frame_b": 1057
+    },
+    {
+      "index": 20,
+      "id": "t21",
+      "recipe": "boundary_check",
+      "badge": "RISIKO NAIK JIKA…",
+      "text": "Risiko naik bila charger abal-abal atau baterai gembung.",
+      "ptr": [
+        [
+          -0.1,
+          0.12,
+          0.36
+        ],
+        "CHARGER ABAL-ABAL / GEMBUNG"
+      ],
+      "objects": [
+        "knockoff_charger",
+        "frayed_cable",
+        "swollen_battery_sample",
+        "warning_triangle"
+      ],
+      "scene": "risk_factors",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 35.277,
+      "speech_end_s": 38.068,
+      "start_s": 35.218,
+      "end_s": 38.128,
+      "frame_a": 1057,
+      "frame_b": 1144
+    },
+    {
+      "index": 21,
+      "id": "t22",
+      "recipe": "fix_step",
+      "badge": "HP BUTUH BERNAPAS",
+      "text": "Ingat: HP yang dicas butuh bernapas.",
+      "ptr": [
+        [
+          1.0,
+          0.52,
+          -0.95
+        ],
+        "INGAT INI"
+      ],
+      "objects": [
+        "phone_on_nightstand",
+        "nightstand_lamp",
+        "check_mark_green",
+        "cool_air_arrows"
+      ],
+      "scene": "fix_table",
+      "p_range": [
+        0.6,
+        1.0
+      ],
+      "boundary": false,
+      "closing": true,
+      "speech_start_s": 38.188,
+      "speech_end_s": 40.35,
+      "start_s": 38.128,
+      "end_s": 40.407,
+      "frame_a": 1144,
+      "frame_b": 1212
+    },
+    {
+      "index": 22,
+      "id": "t23",
+      "recipe": "ab_poll_stage",
+      "badge": "KAMU PILIH MANA?",
+      "text": "Jujur, kamu biasa ngecas di mana?",
+      "ptr": [
+        [
+          0.0,
+          0.8,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "poll_plinth_pillow",
+        "poll_plinth_table"
+      ],
+      "scene": "poll",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 40.463,
+      "speech_end_s": 42.361,
+      "start_s": 40.407,
+      "end_s": 42.416,
+      "frame_a": 1212,
+      "frame_b": 1272
+    },
+    {
+      "index": 23,
+      "id": "t24",
+      "recipe": "cta_white_stage",
+      "badge": "TOMBOL PUTIH!",
+      "text": "Tekan tombol putih. Karena malam ini,",
+      "ptr": [
+        [
+          0.0,
+          0.6,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "cta_pedestal_h07",
+        "white_subscribe_3d_h07",
+        "cursor_click_hand_h07"
+      ],
+      "scene": "cta",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 42.472,
+      "speech_end_s": 44.399,
+      "start_s": 42.416,
+      "end_s": 44.649,
+      "frame_a": 1272,
+      "frame_b": 1339
+    }
+  ]
+}

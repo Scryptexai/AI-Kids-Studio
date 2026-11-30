@@ -92,4 +92,12 @@ Aturan V8 (Filter 5 Detik): objek yang dikenal orang Indonesia, bahaya terlihat 
 | `KT-H04` | 2026-12-01 08:00 | `KT-R02` | "Di Demak, ada sekolah yang tinggal atapnya." | 22 / 59 | 44,7 s | `152MTaq_Q76kgl36ug6eCiYNbm1Ir5aXY` |
 | `KT-H05` | 2026-12-01 12:30 | `KT-R03` | "Mobilmu mogok di banjir. Jangan distarter!" | 24 / 74 | 44,7 s | `1pZYur_v5LmKdyLZN4qr-h5B8mRHS9obe` |
 
-Short V5 yang masih memuat "Oh, jadi" dan belum diganti: `KT-R04` (12-01 20:30), `KT-R05` (12-02 08:00), `KT-R06` (12-02 12:30).
+## Batch V9 — Short Hook Panas + Sinematografi Kamera (menggantikan R04–R06)
+
+Format V8 tetap (Filter 5 Detik, 30–45 detik, polling A/B, loop ke hook), visual dinaikkan lewat `src/knot_camera_grammar.py`: tiap shot memakai gerak kamera bernama (push_in, crash_zoom, pull_reveal, orbit, track, crane_up/down, hero_low, top_down, macro, POV, OTS, dutch), whip-transition di pergantian babak, dan kamera terkunci (`lock_cam`) untuk adegan interior mobil/kamar agar kamera tidak menembus dinding. Gate wajib: `short_qa.py`, `tools/v9_density_qa.py` (semua objek yang dinarasikan terlihat di layar), dan `tools/v9_phone_check.py` (cek 360 px). Dengan batch ini, semua Short V5 "Oh, jadi" sudah diganti.
+
+| Episode | Slot (WITA) | Menggantikan | Hook frame 1 | Shot / Objek 3D | Durasi | Drive ID |
+| :--- | :--- | :--- | :--- | :---: | :---: | :--- |
+| `KT-H06` | 2026-12-01 20:30 | `KT-R04` | "Hujan semalam. Lereng di atas rumahmu retak." | 24 / 91 | 44,8 s | `15yeWUEku5WvpC589EajdTQohH6D7nlLg` |
+| `KT-H07` | 2026-12-02 08:00 | `KT-R05` | "HP-mu dicas di bawah bantal. Kamu tertidur." | 24 / 88 | 44,6 s | `1eoj1-FVLKBYQRn46HBBAXekGdfGzQAtU` |
+| `KT-H08` | 2026-12-02 12:30 | `KT-R06` | "Mobilmu tercebur. Jangan pecahkan kaca depan." | 23 / 88 | 44,7 s | `1zeffR4rrNzIrlteKoiYuFFQVZ4iC4za5` |

@@ -1,0 +1,37 @@
+{
+  "episode": "KT-H07",
+  "slot_label": "PAGI_SHORT",
+  "video": "KT-H07_1080x1920_v9_master.mp4",
+  "thumbnail": "KT-H07_thumbnail.jpg",
+  "drive_file_id": "1eoj1-FVLKBYQRn46HBBAXekGdfGzQAtU",
+  "size_bytes": 16123178,
+  "sha256": "56409d70cf2e712b4b03cc8dc305e7d92ac7f3c2abe6e42a1c91de56ef7c4ffb",
+  "title": "HP-mu Dicas di Bawah Bantal, Kamu Tertidur — Ini yang Terjadi di Dalam Baterainya #Shorts",
+  "hook": "HP-mu dicas di bawah bantal. Kamu tertidur.",
+  "description": "HP-mu dicas di bawah bantal. Kamu tertidur. Jam dua pagi, bantal menghangat. Mengisi daya menghasilkan panas. Biasanya panas lepas ke udara. Tapi bantal adalah selimut panas. Panas terkurung, suhu naik terus. Kita belah baterainya. Anoda dan katoda berjajar rapat. Pemisahnya lebih tipis dari rambut. Semua terendam cairan mudah terbakar. Kepanasan, pemisah itu menyusut. Kutub bertemu. Korsleting! Panas memicu korsleting baru. Baterai menggembung, menyembur gas, lalu menyala. Tepat di bawah kepalamu. Yang benar: cas di meja. Jauhkan dari bantal dan kasur. Pakai charger dan kabel yang layak.\n\nBatas akurasi: HP modern punya pelindung suhu. Risiko naik bila charger abal-abal atau baterai gembung.\n\nIngat: HP yang dicas butuh bernapas.\n\nReferensi: CPSC & UL Standards — lithium-ion battery safety; Battery University — thermal runaway; panduan keselamatan pengisian daya produsen ponsel.\n\nPertanyaan diskusi: Jujur, kamu biasa ngecas HP di mana? (DI KASUR / BANTAL vs DI MEJA)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "tags": [
+    "Knot Theory",
+    "hp meledak",
+    "baterai lithium",
+    "ngecas hp",
+    "thermal runaway",
+    "keselamatan rumah",
+    "edukasi sains",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Jujur, kamu biasa ngecas HP di mana? (DI KASUR / BANTAL vs DI MEJA) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
+  "scheduledFor": "2026-12-02T08:00:00",
+  "timezone": "Asia/Makassar",
+  "replaces": "KT-R05",
+  "render_provenance": {
+    "engine": "ai-kids-studio-3d-cpp",
+    "entrypoint": "src/knot_v9_director.py",
+    "manifest": "upload/provenance/KT-H07.json"
+  }
+}

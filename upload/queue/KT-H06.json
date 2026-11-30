@@ -1,0 +1,11 @@
+{
+  "episode": "KT-H06",
+  "status": "requested",
+  "approved": true,
+  "slot": "MALAM_SHORT",
+  "scheduledFor": "2026-12-01T20:30:00",
+  "timezone": "Asia/Makassar",
+  "visibility": "public",
+  "revision": "v9_camera_grammar_45s_20plus_shots_80plus_objects_14lufs",
+  "master_sha256": "9772d369e4dc845d423bfbbc38bf0bf7d2e166cbc83d0cf7582db3fb063cbe01"
+}

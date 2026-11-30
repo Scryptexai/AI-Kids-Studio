@@ -1,0 +1,818 @@
+{
+  "episode_id": "KT-H06",
+  "duration_s": 44.836,
+  "fps": 30,
+  "total_frames": 1345,
+  "shot_count": 24,
+  "shots": [
+    {
+      "index": 0,
+      "id": "t01",
+      "recipe": "hook_danger",
+      "badge": "LERENG RETAK!",
+      "text": "Hujan semalam. Lereng di atas rumahmu retak.",
+      "ptr": [
+        [
+          0.0,
+          1.2903855284654464,
+          -3.0577433839847594
+        ],
+        "RETAKAN DI ATAS RUMAH"
+      ],
+      "objects": [
+        "slope_crack_line",
+        "village_house_row",
+        "crack_warning_glow",
+        "family_kamu"
+      ],
+      "scene": "slope_crack",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 0.0,
+      "speech_end_s": 2.202,
+      "start_s": 0.0,
+      "end_s": 2.272,
+      "frame_a": 0,
+      "frame_b": 68
+    },
+    {
+      "index": 1,
+      "id": "t02",
+      "recipe": "story_detail",
+      "badge": "MAKIN LEBAR",
+      "text": "Pagi ini, retakannya melebar.",
+      "ptr": [
+        [
+          0.25,
+          1.2903855284654464,
+          -3.0577433839847594
+        ],
+        "RETAKAN MELEBAR"
+      ],
+      "objects": [
+        "crack_widening_close",
+        "crack_ruler_stick",
+        "loose_pebbles"
+      ],
+      "scene": "crack_close",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 2.342,
+      "speech_end_s": 3.905,
+      "start_s": 2.272,
+      "end_s": 3.975,
+      "frame_a": 68,
+      "frame_b": 119
+    },
+    {
+      "index": 2,
+      "id": "t03",
+      "recipe": "story_wide",
+      "badge": "BERTAHUN-TAHUN DIAM",
+      "text": "Bertahun-tahun, ia diam.",
+      "ptr": [
+        [
+          -1.5,
+          0.9263436710811928,
+          -1.661328858826766
+        ],
+        "LERENG YANG SAMA"
+      ],
+      "objects": [
+        "hillside_trees",
+        "village_house_row",
+        "kids_flying_kite",
+        "grazing_goat"
+      ],
+      "scene": "slope_calm",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 4.045,
+      "speech_end_s": 4.849,
+      "start_s": 3.975,
+      "end_s": 4.918,
+      "frame_a": 119,
+      "frame_b": 148
+    },
+    {
+      "index": 3,
+      "id": "t04",
+      "recipe": "rising_threat",
+      "badge": "SATU MALAM HUJAN",
+      "text": "Kenapa sekarang bergerak?",
+      "ptr": [
+        [
+          -0.6,
+          1.4821557439071276,
+          -3.408776408740908
+        ],
+        "HUJAN DERAS"
+      ],
+      "objects": [
+        "village_house_row",
+        "lightning_bolt",
+        "runoff_streams",
+        "hillside_trees"
+      ],
+      "scene": "rain_night",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 4.988,
+      "speech_end_s": 6.731,
+      "start_s": 4.918,
+      "end_s": 6.798,
+      "frame_a": 148,
+      "frame_b": 204
+    },
+    {
+      "index": 4,
+      "id": "t05",
+      "recipe": "reveal_cutaway",
+      "badge": "KITA BELAH TANAHNYA",
+      "text": "Kita belah tanahnya.",
+      "ptr": [
+        [
+          0.85,
+          2.4377619506800317,
+          -6.305208140644337
+        ],
+        "LAPISAN TANAH"
+      ],
+      "objects": [
+        "topsoil_grass_layer",
+        "clay_soil_layer",
+        "weathered_rock_layer",
+        "section_house_foot",
+        "layer_depth_markers"
+      ],
+      "scene": "soil_cut",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 6.866,
+      "speech_end_s": 7.838,
+      "start_s": 6.798,
+      "end_s": 7.905,
+      "frame_a": 204,
+      "frame_b": 237
+    },
+    {
+      "index": 5,
+      "id": "t06",
+      "recipe": "reveal_detail",
+      "badge": "BUTIRAN SALING KUNCI",
+      "text": "Butiran tanah saling mengunci.",
+      "ptr": [
+        [
+          0.25,
+          1.2,
+          0.25
+        ],
+        "GESEKAN ANTARBUTIR"
+      ],
+      "objects": [
+        "soil_grains_cluster",
+        "grain_contact_points",
+        "magnifier_ring"
+      ],
+      "scene": "grains",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 7.971,
+      "speech_end_s": 9.396,
+      "start_s": 7.905,
+      "end_s": 9.468,
+      "frame_a": 237,
+      "frame_b": 284
+    },
+    {
+      "index": 6,
+      "id": "t07",
+      "recipe": "reveal_detail",
+      "badge": "SEDIKIT AIR = LENGKET",
+      "text": "Sedikit air malah merekatkannya.",
+      "ptr": [
+        [
+          0.25,
+          1.2,
+          0.25
+        ],
+        "AIR TIPIS MEREKATKAN"
+      ],
+      "objects": [
+        "soil_grains_cluster",
+        "grain_contact_points",
+        "magnifier_ring"
+      ],
+      "scene": "grains",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 9.539,
+      "speech_end_s": 11.172,
+      "start_s": 9.468,
+      "end_s": 11.236,
+      "frame_a": 284,
+      "frame_b": 337
+    },
+    {
+      "index": 7,
+      "id": "t08",
+      "recipe": "rising_threat",
+      "badge": "PORI PENUH AIR",
+      "text": "Tapi hujan deras mengisi semua pori.",
+      "ptr": [
+        [
+          0.0,
+          1.2,
+          0.2
+        ],
+        "AIR HUJAN MERESAP"
+      ],
+      "objects": [
+        "soil_grains_cluster",
+        "pore_water_fill",
+        "rain_drops_infiltrating"
+      ],
+      "scene": "pores_fill",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 11.299,
+      "speech_end_s": 13.25,
+      "start_s": 11.236,
+      "end_s": 13.312,
+      "frame_a": 337,
+      "frame_b": 399
+    },
+    {
+      "index": 8,
+      "id": "t09",
+      "recipe": "reveal_detail",
+      "badge": "AIR MENDORONG",
+      "text": "Air mendorong butiran saling menjauh.",
+      "ptr": [
+        [
+          0.25,
+          1.6,
+          0.3
+        ],
+        "TEKANAN AIR PORI"
+      ],
+      "objects": [
+        "soil_grains_cluster",
+        "pore_pressure_arrows",
+        "pore_pressure_gauge"
+      ],
+      "scene": "grains_push",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 13.375,
+      "speech_end_s": 15.181,
+      "start_s": 13.312,
+      "end_s": 15.248,
+      "frame_a": 399,
+      "frame_b": 457
+    },
+    {
+      "index": 9,
+      "id": "t10",
+      "recipe": "reveal_detail",
+      "badge": "GESEKAN MELEMAH",
+      "text": "Gesekan hilang. Tanah makin berat.",
+      "ptr": [
+        [
+          1.85,
+          1.5,
+          -0.25
+        ],
+        "TANAH MAKIN BERAT"
+      ],
+      "objects": [
+        "balance_scale_beam",
+        "dry_soil_pan",
+        "wet_soil_pan",
+        "friction_meter_bar"
+      ],
+      "scene": "weight_scale",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 15.315,
+      "speech_end_s": 17.038,
+      "start_s": 15.248,
+      "end_s": 17.158,
+      "frame_a": 457,
+      "frame_b": 515
+    },
+    {
+      "index": 10,
+      "id": "t11",
+      "recipe": "reveal_cutaway",
+      "badge": "BIDANG GELINCIR",
+      "text": "Satu lapisan jadi bidang gelincir.",
+      "ptr": [
+        [
+          0.85,
+          0.8928774792663771,
+          -4.1864981628547975
+        ],
+        "LAPISAN LICIN"
+      ],
+      "objects": [
+        "slip_plane_glow",
+        "clay_soil_layer",
+        "pore_water_in_soil",
+        "slide_direction_arrows"
+      ],
+      "scene": "slip_plane",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 17.278,
+      "speech_end_s": 19.015,
+      "start_s": 17.158,
+      "end_s": 19.081,
+      "frame_a": 515,
+      "frame_b": 572
+    },
+    {
+      "index": 11,
+      "id": "t12",
+      "recipe": "fail_slide",
+      "badge": "MELUNCUR!",
+      "text": "Lereng pun meluncur, dalam detik.",
+      "ptr": [
+        [
+          0.8,
+          0.958851077208406,
+          -2.5551651237807453
+        ],
+        "LERENG AMBRUK"
+      ],
+      "objects": [
+        "topsoil_grass_layer",
+        "clay_soil_layer",
+        "debris_mud_flow",
+        "dust_cloud",
+        "section_house_foot"
+      ],
+      "scene": "slide",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 19.147,
+      "speech_end_s": 20.813,
+      "start_s": 19.081,
+      "end_s": 20.88,
+      "frame_a": 572,
+      "frame_b": 626
+    },
+    {
+      "index": 12,
+      "id": "t13",
+      "recipe": "story_wide",
+      "badge": "LERENG MEMBERI TANDA",
+      "text": "Untungnya, lereng memberi tanda.",
+      "ptr": [
+        [
+          -1.0,
+          1.5097811689380396,
+          -2.937886999333709
+        ],
+        "PERHATIKAN INI"
+      ],
+      "objects": [
+        "four_sign_beacons",
+        "village_house_row",
+        "slope_crack_line"
+      ],
+      "scene": "signs_intro",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 20.948,
+      "speech_end_s": 22.705,
+      "start_s": 20.88,
+      "end_s": 22.769,
+      "frame_a": 626,
+      "frame_b": 683
+    },
+    {
+      "index": 13,
+      "id": "t14",
+      "recipe": "fix_step",
+      "badge": "1. RETAKAN BARU",
+      "text": "Satu: retakan baru.",
+      "ptr": [
+        [
+          -0.7,
+          1.6,
+          -0.17
+        ],
+        "TANAH & TEMBOK RETAK"
+      ],
+      "objects": [
+        "house_wall_closeup",
+        "wall_crack_zigzag",
+        "ground_crack_strip",
+        "crack_marker_tape"
+      ],
+      "scene": "sign_crack",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 22.833,
+      "speech_end_s": 24.166,
+      "start_s": 22.769,
+      "end_s": 24.233,
+      "frame_a": 683,
+      "frame_b": 727
+    },
+    {
+      "index": 14,
+      "id": "t15",
+      "recipe": "fix_step",
+      "badge": "2. MATA AIR KERUH",
+      "text": "Dua: mata air keruh.",
+      "ptr": [
+        [
+          0.1,
+          0.05,
+          -0.10000000000000009
+        ],
+        "AIR KERUH DI KAKI LERENG"
+      ],
+      "objects": [
+        "muddy_spring_seep",
+        "muddy_puddle",
+        "toe_rocks",
+        "clear_water_glass_compare"
+      ],
+      "scene": "sign_spring",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 24.301,
+      "speech_end_s": 25.618,
+      "start_s": 24.233,
+      "end_s": 25.682,
+      "frame_a": 727,
+      "frame_b": 770
+    },
+    {
+      "index": 15,
+      "id": "t16",
+      "recipe": "fix_step",
+      "badge": "3. POHON & TIANG MIRING",
+      "text": "Tiga: pohon dan tiang miring.",
+      "ptr": [
+        [
+          2.1,
+          2.0273852992100605,
+          -1.17377646869076
+        ],
+        "TIANG MIRING"
+      ],
+      "objects": [
+        "tilted_coconut_tree",
+        "utility_pole_slope",
+        "sagging_wires",
+        "bent_fence_posts"
+      ],
+      "scene": "sign_tilt",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 25.746,
+      "speech_end_s": 27.21,
+      "start_s": 25.682,
+      "end_s": 27.279,
+      "frame_a": 770,
+      "frame_b": 818
+    },
+    {
+      "index": 16,
+      "id": "t17",
+      "recipe": "fix_step",
+      "badge": "4. PINTU MACET",
+      "text": "Empat: pintu tiba-tiba macet.",
+      "ptr": [
+        [
+          0.46,
+          1.2,
+          -0.84
+        ],
+        "KUSEN BERUBAH BENTUK"
+      ],
+      "objects": [
+        "skewed_door_frame",
+        "stuck_door",
+        "door_gap_highlight",
+        "window_jammed"
+      ],
+      "scene": "sign_door",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 27.347,
+      "speech_end_s": 28.718,
+      "start_s": 27.279,
+      "end_s": 28.78,
+      "frame_a": 818,
+      "frame_b": 863
+    },
+    {
+      "index": 17,
+      "id": "t18",
+      "recipe": "fix_step",
+      "badge": "JANGAN TUNGGU REDA",
+      "text": "Satu tanda saat hujan? Jangan tunggu reda.",
+      "ptr": [
+        [
+          0.0,
+          1.4,
+          -1.0
+        ],
+        "SATU TANDA = KELUAR"
+      ],
+      "objects": [
+        "open_doorway_view",
+        "family_mother_child",
+        "go_bag_backpack",
+        "exit_arrow_green"
+      ],
+      "scene": "evac_start",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 28.843,
+      "speech_end_s": 30.935,
+      "start_s": 28.78,
+      "end_s": 30.994,
+      "frame_a": 863,
+      "frame_b": 930
+    },
+    {
+      "index": 18,
+      "id": "t19",
+      "recipe": "fix_step",
+      "badge": "MENJAUH DARI JALUR",
+      "text": "Ajak keluarga menjauh dari jalur lereng.",
+      "ptr": [
+        [
+          -5.4,
+          1.7,
+          1.3
+        ],
+        "KE TANAH STABIL"
+      ],
+      "objects": [
+        "evac_path_arrows",
+        "family_walking_group",
+        "danger_zone_red",
+        "assembly_point_sign"
+      ],
+      "scene": "evac_route",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 31.053,
+      "speech_end_s": 32.833,
+      "start_s": 30.994,
+      "end_s": 32.902,
+      "frame_a": 930,
+      "frame_b": 987
+    },
+    {
+      "index": 19,
+      "id": "t20",
+      "recipe": "boundary_check",
+      "badge": "BELUM TENTU LONGSOR",
+      "text": "Tapi retak tak selalu berarti longsor.",
+      "ptr": [
+        [
+          -0.2,
+          1.3342646565599652,
+          -3.0337721070545496
+        ],
+        "RETAK BISA DARI HAL LAIN"
+      ],
+      "objects": [
+        "bpbd_officer_pair",
+        "measuring_tape_across_crack",
+        "crack_stakes_string",
+        "slope_crack_line"
+      ],
+      "scene": "bpbd_check",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 32.971,
+      "speech_end_s": 34.623,
+      "start_s": 32.902,
+      "end_s": 34.692,
+      "frame_a": 987,
+      "frame_b": 1041
+    },
+    {
+      "index": 20,
+      "id": "t21",
+      "recipe": "boundary_check",
+      "badge": "LAPOR BPBD",
+      "text": "Minta BPBD memeriksanya.",
+      "ptr": [
+        [
+          -0.2,
+          1.3342646565599652,
+          -3.0337721070545496
+        ],
+        "PETUGAS MEMERIKSA"
+      ],
+      "objects": [
+        "bpbd_officer_pair",
+        "measuring_tape_across_crack",
+        "crack_stakes_string",
+        "slope_crack_line"
+      ],
+      "scene": "bpbd_check",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 34.761,
+      "speech_end_s": 36.105,
+      "start_s": 34.692,
+      "end_s": 36.169,
+      "frame_a": 1041,
+      "frame_b": 1085
+    },
+    {
+      "index": 21,
+      "id": "t22",
+      "recipe": "hook_danger",
+      "badge": "KAMU BERGERAK DULUAN",
+      "text": "Ingat: lereng memberi tanda, kamu bergerak duluan.",
+      "ptr": [
+        [
+          0.0,
+          1.2903855284654464,
+          -3.0577433839847594
+        ],
+        "INGAT INI"
+      ],
+      "objects": [
+        "slope_crack_line",
+        "village_house_row",
+        "crack_warning_glow",
+        "family_kamu"
+      ],
+      "scene": "slope_crack",
+      "p_range": [
+        0.6,
+        1.0
+      ],
+      "boundary": false,
+      "closing": true,
+      "speech_start_s": 36.233,
+      "speech_end_s": 39.086,
+      "start_s": 36.169,
+      "end_s": 39.158,
+      "frame_a": 1085,
+      "frame_b": 1175
+    },
+    {
+      "index": 22,
+      "id": "t23",
+      "recipe": "ab_poll_stage",
+      "badge": "KAMU PILIH MANA?",
+      "text": "Di dekat rumahmu ada lereng?",
+      "ptr": [
+        [
+          0.0,
+          0.8,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "poll_plinth_slope_house",
+        "poll_plinth_flat_house"
+      ],
+      "scene": "poll",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 39.23,
+      "speech_end_s": 40.611,
+      "start_s": 39.158,
+      "end_s": 40.677,
+      "frame_a": 1175,
+      "frame_b": 1220
+    },
+    {
+      "index": 23,
+      "id": "t24",
+      "recipe": "cta_white_stage",
+      "badge": "TOMBOL PUTIH!",
+      "text": "Tekan tombol putih. Karena malam ini hujan lagi,",
+      "ptr": [
+        [
+          0.0,
+          0.6,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "cta_pedestal_h06",
+        "white_subscribe_3d_h06",
+        "cursor_click_hand_h06"
+      ],
+      "scene": "cta",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 40.743,
+      "speech_end_s": 44.586,
+      "start_s": 40.677,
+      "end_s": 44.836,
+      "frame_a": 1220,
+      "frame_b": 1345
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "t01_hook_danger",
+      "a": 0,
+      "b": 68,
+      "note": "LERENG RETAK!"
+    },
+    {
+      "id": 2,
+      "name": "t02_story_detail",
+      "a": 68,
+      "b": 119,
+      "note": "MAKIN LEBAR"
+    },
+    {
+      "id": 3,
+      "name": "t03_story_wide",
+      "a": 119,
+      "b": 148,
+      "note": "BERTAHUN-TAHUN DIAM"
+    },
+    {
+      "id": 4,
+      "name": "t04_rising_threat",
+      "a": 148,
+      "b": 204,
+      "note": "SATU MALAM HUJAN"
+    },
+    {
+      "id": 5,
+      "name": "t05_reveal_cutaway",
+      "a": 204,
+      "b": 237,
+      "note": "KITA BELAH TANAHNYA"
+    },
+    {
+      "id": 6,
+      "name": "t06_reveal_detail",
+      "a": 237,
+      "b": 284,
+      "note": "BUTIRAN SALING KUNCI"
+    },
+    {
+      "id": 7,
+      "name": "t07_reveal_detail",
+      "a": 284,
+      "b": 337,
+      "note": "SEDIKIT AIR = LENGKET"
+    },
+    {
+      "id": 8,
+      "name": "t08_rising_threat",
+      "a": 337,
+      "b": 399,
+      "note": "PORI PENUH AIR"
+    },
+    {
+      "id": 9,
+      "name": "t09_reveal_detail",
+      "a": 399,
+      "b": 457,
+      "note": "AIR MENDORONG"
+    },
+    {
+      "id": 10,
+      "name": "t10_reveal_detail",
+      "a": 457,
+      "b": 515,
+      "note": "GESEKAN MELEMAH"
+    },
+    {
+      "id": 11,
+      "name": "t11_reveal_cutaway",
+      "a": 515,
+      "b": 572,
+      "note": "BIDANG GELINCIR"
+    },
+    {
+      "id": 12,
+      "name": "t12_fail_slide",
+      "a": 572,
+      "b": 626,
+      "note": "MELUNCUR!"
+    },
+    {
+      "id": 13,
+      "name": "t13_story_wide",
+      "a": 626,
+      "b": 683,
+      "note": "LERENG MEMBERI TANDA"
+    },
+    {
+      "id": 14,
+      "name": "t14_fix_step",
+      "a": 683,
+      "b": 727,
+      "note": "1. RETAKAN BARU"
+    },
+    {
+      "id": 15,
+      "name": "t15_fix_step",
+      "a": 727,
+      "b": 770,
+      "note": "2. MATA AIR KERUH"
+    },
+    {
+      "id": 16,
+      "name": "t16_fix_step",
+      "a": 770,
+      "b": 818,
+      "note": "3. POHON & TIANG MIRING"
+    },
+    {
+      "id": 17,
+      "name": "t17_fix_step",
+      "a": 818,
+      "b": 863,
+      "note": "4. PINTU MACET"
+    },
+    {
+      "id": 18,
+      "name": "t18_fix_step",
+      "a": 863,
+      "b": 930,
+      "note": "JANGAN TUNGGU REDA"
+    },
+    {
+      "id": 19,
+      "name": "t19_fix_step",
+      "a": 930,
+      "b": 987,
+      "note": "MENJAUH DARI JALUR"
+    },
+    {
+      "id": 20,
+      "name": "t20_boundary_check",
+      "a": 987,
+      "b": 1041,
+      "note": "BELUM TENTU LONGSOR"
+    },
+    {
+      "id": 21,
+      "name": "t21_boundary_check",
+      "a": 1041,
+      "b": 1085,
+      "note": "LAPOR BPBD"
+    },
+    {
+      "id": 22,
+      "name": "t22_hook_danger",
+      "a": 1085,
+      "b": 1175,
+      "note": "KAMU BERGERAK DULUAN"
+    },
+    {
+      "id": 23,
+      "name": "t23_ab_poll_stage",
+      "a": 1175,
+      "b": 1220,
+      "note": "KAMU PILIH MANA?"
+    },
+    {
+      "id": 24,
+      "name": "t24_cta_white_stage",
+      "a": 1220,
+      "b": 1345,
+      "note": "TOMBOL PUTIH!"
+    }
+  ]
+}

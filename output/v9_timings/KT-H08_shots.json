@@ -1,0 +1,165 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "t01_hook_danger",
+      "a": 0,
+      "b": 73,
+      "note": "MOBIL TERCEBUR!"
+    },
+    {
+      "id": 2,
+      "name": "t02_story_pov",
+      "a": 73,
+      "b": 109,
+      "note": "AIR NAIK"
+    },
+    {
+      "id": 3,
+      "name": "t03_rising_threat",
+      "a": 109,
+      "b": 166,
+      "note": "PINTU TERKUNCI AIR"
+    },
+    {
+      "id": 4,
+      "name": "t04_story_action",
+      "a": 166,
+      "b": 216,
+      "note": "PUKUL KACA DEPAN?"
+    },
+    {
+      "id": 5,
+      "name": "t05_story_detail",
+      "a": 216,
+      "b": 257,
+      "note": "RETAK, TAPI UTUH"
+    },
+    {
+      "id": 6,
+      "name": "t06_reveal_cutaway",
+      "a": 257,
+      "b": 291,
+      "note": "KENAPA BANDEL?"
+    },
+    {
+      "id": 7,
+      "name": "t07_reveal_detail",
+      "a": 291,
+      "b": 353,
+      "note": "KACA LAMINASI"
+    },
+    {
+      "id": 8,
+      "name": "t08_reveal_detail",
+      "a": 353,
+      "b": 410,
+      "note": "KACA + PLASTIK + KACA"
+    },
+    {
+      "id": 9,
+      "name": "t09_reveal_detail",
+      "a": 410,
+      "b": 465,
+      "note": "SERPIHAN DITAHAN"
+    },
+    {
+      "id": 10,
+      "name": "t10_contrast",
+      "a": 465,
+      "b": 537,
+      "note": "TABRAKAN: BAGUS"
+    },
+    {
+      "id": 11,
+      "name": "t11_reveal_detail",
+      "a": 537,
+      "b": 590,
+      "note": "KACA SAMPING: TEMPERED"
+    },
+    {
+      "id": 12,
+      "name": "t12_reveal_cutaway",
+      "a": 590,
+      "b": 649,
+      "note": "TEGANGAN TERKUNCI"
+    },
+    {
+      "id": 13,
+      "name": "t13_fail_break",
+      "a": 649,
+      "b": 722,
+      "note": "PUKUL SUDUTNYA"
+    },
+    {
+      "id": 14,
+      "name": "t14_reveal_detail",
+      "a": 722,
+      "b": 789,
+      "note": "BUTIRAN KECIL"
+    },
+    {
+      "id": 15,
+      "name": "t15_fix_step",
+      "a": 789,
+      "b": 849,
+      "note": "1. LEPAS SABUK"
+    },
+    {
+      "id": 16,
+      "name": "t16_fix_step",
+      "a": 849,
+      "b": 906,
+      "note": "2. KACA SAMPING"
+    },
+    {
+      "id": 17,
+      "name": "t17_fix_step",
+      "a": 906,
+      "b": 965,
+      "note": "3. ANAK DULUAN"
+    },
+    {
+      "id": 18,
+      "name": "t18_fix_step",
+      "a": 965,
+      "b": 1026,
+      "note": "PEMECAH KACA"
+    },
+    {
+      "id": 19,
+      "name": "t19_boundary_check",
+      "a": 1026,
+      "b": 1114,
+      "note": "ADA YANG LAMINASI"
+    },
+    {
+      "id": 20,
+      "name": "t20_boundary_check",
+      "a": 1114,
+      "b": 1168,
+      "note": "CEK LABEL KACA"
+    },
+    {
+      "id": 21,
+      "name": "t21_fix_step",
+      "a": 1168,
+      "b": 1214,
+      "note": "KELUAR LEWAT SAMPING"
+    },
+    {
+      "id": 22,
+      "name": "t22_ab_poll_stage",
+      "a": 1214,
+      "b": 1264,
+      "note": "KAMU PILIH MANA?"
+    },
+    {
+      "id": 23,
+      "name": "t23_cta_white_stage",
+      "a": 1264,
+      "b": 1340,
+      "note": "TOMBOL PUTIH!"
+    }
+  ]
+}

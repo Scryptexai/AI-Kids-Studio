@@ -1,0 +1,782 @@
+{
+  "episode_id": "KT-H08",
+  "duration_s": 44.661,
+  "fps": 30,
+  "total_frames": 1340,
+  "shot_count": 23,
+  "shots": [
+    {
+      "index": 0,
+      "id": "t01",
+      "recipe": "hook_danger",
+      "badge": "MOBIL TERCEBUR!",
+      "text": "Mobilmu tercebur. Jangan pecahkan kaca depan.",
+      "ptr": [
+        [
+          1.25,
+          1.65,
+          0.0
+        ],
+        "AIR MASUK"
+      ],
+      "objects": [
+        "sinking_car",
+        "windshield_stop_mark",
+        "splash_ring_bubbles",
+        "side_window_go_arrow"
+      ],
+      "scene": "car_plunge",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 0.0,
+      "speech_end_s": 2.385,
+      "start_s": 0.0,
+      "end_s": 2.447,
+      "frame_a": 0,
+      "frame_b": 73
+    },
+    {
+      "index": 1,
+      "id": "t02",
+      "recipe": "story_pov",
+      "badge": "AIR NAIK",
+      "text": "Air naik di kakimu.",
+      "ptr": [
+        [
+          -0.36,
+          0.45,
+          -0.4
+        ],
+        "AIR DI KAKIMU"
+      ],
+      "objects": [
+        "cabin_water_rising",
+        "dashboard_steering",
+        "driver_feet_pedals",
+        "windshield_laminated"
+      ],
+      "scene": "cabin_water",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 2.509,
+      "speech_end_s": 3.577,
+      "start_s": 2.447,
+      "end_s": 3.635,
+      "frame_a": 73,
+      "frame_b": 109
+    },
+    {
+      "index": 2,
+      "id": "t03",
+      "recipe": "rising_threat",
+      "badge": "PINTU TERKUNCI AIR",
+      "text": "Pintu tak terbuka, air menekannya.",
+      "ptr": [
+        [
+          0.1,
+          0.95,
+          1.0
+        ],
+        "TEKANAN AIR DARI LUAR"
+      ],
+      "objects": [
+        "submerged_car_side",
+        "water_pressure_arrows",
+        "door_handle_pull",
+        "pressure_gauge_door"
+      ],
+      "scene": "door_pressure",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 3.693,
+      "speech_end_s": 5.466,
+      "start_s": 3.635,
+      "end_s": 5.522,
+      "frame_a": 109,
+      "frame_b": 166
+    },
+    {
+      "index": 3,
+      "id": "t04",
+      "recipe": "story_action",
+      "badge": "PUKUL KACA DEPAN?",
+      "text": "Refleksmu: pukul kaca depan.",
+      "ptr": [
+        [
+          -0.31,
+          1.12,
+          -0.5
+        ],
+        "KACA DEPAN"
+      ],
+      "objects": [
+        "windshield_laminated",
+        "fist_impact_burst",
+        "dashboard_steering"
+      ],
+      "scene": "hit_windshield",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 5.578,
+      "speech_end_s": 7.141,
+      "start_s": 5.522,
+      "end_s": 7.198,
+      "frame_a": 166,
+      "frame_b": 216
+    },
+    {
+      "index": 4,
+      "id": "t05",
+      "recipe": "story_detail",
+      "badge": "RETAK, TAPI UTUH",
+      "text": "Retak, tapi tidak pecah.",
+      "ptr": [
+        [
+          -0.31,
+          1.12,
+          -0.5
+        ],
+        "RETAK SARANG LABA-LABA"
+      ],
+      "objects": [
+        "windshield_spider_crack",
+        "intact_glass_check",
+        "windshield_laminated"
+      ],
+      "scene": "windshield_crack",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 7.255,
+      "speech_end_s": 8.525,
+      "start_s": 7.198,
+      "end_s": 8.581,
+      "frame_a": 216,
+      "frame_b": 257
+    },
+    {
+      "index": 5,
+      "id": "t06",
+      "recipe": "reveal_cutaway",
+      "badge": "KENAPA BANDEL?",
+      "text": "Kenapa sebandel itu?",
+      "ptr": [
+        [
+          0.95,
+          1.4,
+          -0.1
+        ],
+        "KACA DEPAN DIBELAH"
+      ],
+      "objects": [
+        "windshield_on_frame",
+        "cut_slice_lifted",
+        "cut_saw_line",
+        "question_mark_glass"
+      ],
+      "scene": "windshield_cut",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 8.637,
+      "speech_end_s": 9.641,
+      "start_s": 8.581,
+      "end_s": 9.7,
+      "frame_a": 257,
+      "frame_b": 291
+    },
+    {
+      "index": 6,
+      "id": "t07",
+      "recipe": "reveal_detail",
+      "badge": "KACA LAMINASI",
+      "text": "Kaca depan adalah kaca laminasi.",
+      "ptr": [
+        [
+          1.0,
+          0.65,
+          0.0
+        ],
+        "KACA BERLAPIS"
+      ],
+      "objects": [
+        "outer_glass_ply",
+        "pvb_interlayer",
+        "inner_glass_ply",
+        "car_front_mini"
+      ],
+      "scene": "laminated_layers",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 9.759,
+      "speech_end_s": 11.717,
+      "start_s": 9.7,
+      "end_s": 11.774,
+      "frame_a": 291,
+      "frame_b": 353
+    },
+    {
+      "index": 7,
+      "id": "t08",
+      "recipe": "reveal_detail",
+      "badge": "KACA + PLASTIK + KACA",
+      "text": "Dua kaca, plastik lengket di tengah.",
+      "ptr": [
+        [
+          0.8,
+          0.6,
+          0.0
+        ],
+        "LAPISAN PLASTIK PVB"
+      ],
+      "objects": [
+        "outer_glass_ply",
+        "pvb_interlayer",
+        "inner_glass_ply",
+        "pvb_sticky_strands"
+      ],
+      "scene": "laminated_explode",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 11.832,
+      "speech_end_s": 13.61,
+      "start_s": 11.774,
+      "end_s": 13.669,
+      "frame_a": 353,
+      "frame_b": 410
+    },
+    {
+      "index": 8,
+      "id": "t09",
+      "recipe": "reveal_detail",
+      "badge": "SERPIHAN DITAHAN",
+      "text": "Plastik itu menahan semua serpihan.",
+      "ptr": [
+        [
+          0.1,
+          0.6,
+          -0.11
+        ],
+        "PLASTIK MENAHAN BELING"
+      ],
+      "objects": [
+        "shards_stuck_to_pvb",
+        "pvb_interlayer",
+        "impact_ball"
+      ],
+      "scene": "pvb_hold",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 13.728,
+      "speech_end_s": 15.45,
+      "start_s": 13.669,
+      "end_s": 15.508,
+      "frame_a": 410,
+      "frame_b": 465
+    },
+    {
+      "index": 9,
+      "id": "t10",
+      "recipe": "contrast",
+      "badge": "TABRAKAN: BAGUS",
+      "text": "Bagus saat tabrakan, buruk untuk keluar.",
+      "ptr": [
+        [
+          0.9,
+          1.35,
+          -0.25
+        ],
+        "TIDAK TERLEMPAR"
+      ],
+      "objects": [
+        "crash_test_dummy",
+        "windshield_holds_crash",
+        "escape_blocked_x",
+        "contrast_divider"
+      ],
+      "scene": "crash_contrast",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 15.566,
+      "speech_end_s": 17.836,
+      "start_s": 15.508,
+      "end_s": 17.896,
+      "frame_a": 465,
+      "frame_b": 537
+    },
+    {
+      "index": 10,
+      "id": "t11",
+      "recipe": "reveal_detail",
+      "badge": "KACA SAMPING: TEMPERED",
+      "text": "Kaca samping berbeda: tempered.",
+      "ptr": [
+        [
+          -0.15,
+          0.95,
+          0.6
+        ],
+        "KACA SAMPING"
+      ],
+      "objects": [
+        "car_side_view",
+        "side_window_highlight",
+        "tempered_tag_label",
+        "windshield_compare_tag"
+      ],
+      "scene": "side_glass",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 17.956,
+      "speech_end_s": 19.611,
+      "start_s": 17.896,
+      "end_s": 19.669,
+      "frame_a": 537,
+      "frame_b": 590
+    },
+    {
+      "index": 11,
+      "id": "t12",
+      "recipe": "reveal_cutaway",
+      "badge": "TEGANGAN TERKUNCI",
+      "text": "Luarnya ditekan, intinya ditarik.",
+      "ptr": [
+        [
+          0.0,
+          0.9,
+          0.32
+        ],
+        "LUAR DITEKAN, DALAM DITARIK"
+      ],
+      "objects": [
+        "tempered_cross_section",
+        "compression_arrows_in",
+        "tension_arrows_out",
+        "spring_energy_coil"
+      ],
+      "scene": "stress_layers",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 19.727,
+      "speech_end_s": 21.574,
+      "start_s": 19.669,
+      "end_s": 21.632,
+      "frame_a": 590,
+      "frame_b": 649
+    },
+    {
+      "index": 12,
+      "id": "t13",
+      "recipe": "fail_break",
+      "badge": "PUKUL SUDUTNYA",
+      "text": "Titik tajam di sudut, seluruh kaca rontok.",
+      "ptr": [
+        [
+          0.72,
+          1.17,
+          0.03
+        ],
+        "TITIK TAJAM DI SUDUT"
+      ],
+      "objects": [
+        "tempered_pane",
+        "glass_breaker_tool",
+        "corner_target_ring",
+        "crack_web_spread"
+      ],
+      "scene": "corner_hit",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 21.69,
+      "speech_end_s": 23.985,
+      "start_s": 21.632,
+      "end_s": 24.051,
+      "frame_a": 649,
+      "frame_b": 722
+    },
+    {
+      "index": 13,
+      "id": "t14",
+      "recipe": "reveal_detail",
+      "badge": "BUTIRAN KECIL",
+      "text": "Jadi butiran kecil, tak setajam beling.",
+      "ptr": [
+        [
+          0.0,
+          0.15,
+          0.0
+        ],
+        "TIDAK SETAJAM BELING"
+      ],
+      "objects": [
+        "glass_granules_pile",
+        "sharp_shard_compare",
+        "safe_hand_touch"
+      ],
+      "scene": "granules",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 24.118,
+      "speech_end_s": 26.246,
+      "start_s": 24.051,
+      "end_s": 26.306,
+      "frame_a": 722,
+      "frame_b": 789
+    },
+    {
+      "index": 14,
+      "id": "t15",
+      "recipe": "fix_step",
+      "badge": "1. LEPAS SABUK",
+      "text": "Urutannya: lepas sabuk pengaman.",
+      "ptr": [
+        [
+          -0.12,
+          0.5,
+          0.34
+        ],
+        "TOMBOL SABUK"
+      ],
+      "objects": [
+        "belt_buckle_release",
+        "driver_kamu",
+        "step_number_1"
+      ],
+      "scene": "step_belt",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 26.366,
+      "speech_end_s": 28.228,
+      "start_s": 26.306,
+      "end_s": 28.288,
+      "frame_a": 789,
+      "frame_b": 849
+    },
+    {
+      "index": 15,
+      "id": "t16",
+      "recipe": "fix_step",
+      "badge": "2. KACA SAMPING",
+      "text": "Buka atau pecahkan kaca samping.",
+      "ptr": [
+        [
+          -0.79,
+          1.06,
+          0.0
+        ],
+        "BUKA / PECAHKAN SUDUTNYA"
+      ],
+      "objects": [
+        "side_window_tempered",
+        "window_crank_breaker",
+        "escape_arrow_side",
+        "driver_kamu"
+      ],
+      "scene": "step_window",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 28.347,
+      "speech_end_s": 30.137,
+      "start_s": 28.288,
+      "end_s": 30.194,
+      "frame_a": 849,
+      "frame_b": 906
+    },
+    {
+      "index": 16,
+      "id": "t17",
+      "recipe": "fix_step",
+      "badge": "3. ANAK DULUAN",
+      "text": "Keluarkan anak dulu, lalu kamu.",
+      "ptr": [
+        [
+          -1.0,
+          1.1,
+          0.0
+        ],
+        "ANAK KELUAR DULU"
+      ],
+      "objects": [
+        "child_out_first",
+        "step_order_badges",
+        "side_window_tempered"
+      ],
+      "scene": "step_kids",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 30.25,
+      "speech_end_s": 32.107,
+      "start_s": 30.194,
+      "end_s": 32.165,
+      "frame_a": 906,
+      "frame_b": 965
+    },
+    {
+      "index": 17,
+      "id": "t18",
+      "recipe": "fix_step",
+      "badge": "PEMECAH KACA",
+      "text": "Simpan pemecah kaca dekat kursimu.",
+      "ptr": [
+        [
+          -0.02999999999999997,
+          0.6,
+          -0.05
+        ],
+        "SIMPAN DI DEKAT KURSI"
+      ],
+      "objects": [
+        "safety_hammer_holder",
+        "belt_cutter_blade",
+        "reach_arm_arrow",
+        "front_seats"
+      ],
+      "scene": "glass_hammer",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 32.223,
+      "speech_end_s": 34.157,
+      "start_s": 32.165,
+      "end_s": 34.215,
+      "frame_a": 965,
+      "frame_b": 1026
+    },
+    {
+      "index": 18,
+      "id": "t19",
+      "recipe": "boundary_check",
+      "badge": "ADA YANG LAMINASI",
+      "text": "Tapi sebagian mobil baru berkaca samping laminasi.",
+      "ptr": [
+        [
+          -0.15,
+          1.75,
+          0.65
+        ],
+        "KACA SAMPING LAMINASI"
+      ],
+      "objects": [
+        "car_side_view",
+        "side_window_highlight",
+        "laminated_side_cut",
+        "caution_note"
+      ],
+      "scene": "laminated_side",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 34.274,
+      "speech_end_s": 37.06,
+      "start_s": 34.215,
+      "end_s": 37.12,
+      "frame_a": 1026,
+      "frame_b": 1114
+    },
+    {
+      "index": 19,
+      "id": "t20",
+      "recipe": "boundary_check",
+      "badge": "CEK LABEL KACA",
+      "text": "Cek tulisan kecil di pojok kacamu.",
+      "ptr": [
+        [
+          -0.5,
+          0.48,
+          0.03
+        ],
+        "TULISAN KECIL DI POJOK"
+      ],
+      "objects": [
+        "glass_corner_closeup",
+        "etched_label_text",
+        "magnifier_glass",
+        "tempered_vs_laminated_tags"
+      ],
+      "scene": "glass_label",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 37.18,
+      "speech_end_s": 38.879,
+      "start_s": 37.12,
+      "end_s": 38.936,
+      "frame_a": 1114,
+      "frame_b": 1168
+    },
+    {
+      "index": 20,
+      "id": "t21",
+      "recipe": "fix_step",
+      "badge": "KELUAR LEWAT SAMPING",
+      "text": "Ingat: keluar lewat samping.",
+      "ptr": [
+        [
+          0.2,
+          2.2,
+          1.6
+        ],
+        "INGAT INI"
+      ],
+      "objects": [
+        "submerged_car_side",
+        "family_swim_up",
+        "up_arrow_surface",
+        "open_side_window_glow"
+      ],
+      "scene": "escape_side",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": true,
+      "speech_start_s": 38.994,
+      "speech_end_s": 40.409,
+      "start_s": 38.936,
+      "end_s": 40.465,
+      "frame_a": 1168,
+      "frame_b": 1214
+    },
+    {
+      "index": 21,
+      "id": "t22",
+      "recipe": "ab_poll_stage",
+      "badge": "KAMU PILIH MANA?",
+      "text": "Kaca samping mobilmu jenis apa?",
+      "ptr": [
+        [
+          0.0,
+          0.8,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "poll_plinth_laminated",
+        "poll_plinth_tempered"
+      ],
+      "scene": "poll",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 40.522,
+      "speech_end_s": 42.086,
+      "start_s": 40.465,
+      "end_s": 42.138,
+      "frame_a": 1214,
+      "frame_b": 1264
+    },
+    {
+      "index": 22,
+      "id": "t23",
+      "recipe": "cta_white_stage",
+      "badge": "TOMBOL PUTIH!",
+      "text": "Tekan tombol putih. Karena kalau suatu saat,",
+      "ptr": [
+        [
+          0.0,
+          0.6,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "cta_pedestal_h08",
+        "white_subscribe_3d_h08",
+        "cursor_click_hand_h08"
+      ],
+      "scene": "cta",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 42.19,
+      "speech_end_s": 44.411,
+      "start_s": 42.138,
+      "end_s": 44.661,
+      "frame_a": 1264,
+      "frame_b": 1340
+    }
+  ]
+}

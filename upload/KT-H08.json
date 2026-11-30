@@ -1,0 +1,37 @@
+{
+  "episode": "KT-H08",
+  "slot_label": "SIANG_SHORT",
+  "video": "KT-H08_1080x1920_v9_master.mp4",
+  "thumbnail": "KT-H08_thumbnail.jpg",
+  "drive_file_id": "1zeffR4rrNzIrlteKoiYuFFQVZ4iC4za5",
+  "size_bytes": 19073981,
+  "sha256": "9536e7a33eea1136ece45222badc24456bb9f6e1aa225d3f38a9a512048909e3",
+  "title": "Mobilmu Tercebur, Jangan Pecahkan Kaca Depan — Ini Jalan Keluar yang Benar #Shorts",
+  "hook": "Mobilmu tercebur. Jangan pecahkan kaca depan.",
+  "description": "Mobilmu tercebur. Jangan pecahkan kaca depan. Air naik di kakimu. Pintu tak terbuka, air menekannya. Refleksmu: pukul kaca depan. Retak, tapi tidak pecah. Kenapa sebandel itu? Kaca depan adalah kaca laminasi. Dua kaca, plastik lengket di tengah. Plastik itu menahan semua serpihan. Bagus saat tabrakan, buruk untuk keluar. Kaca samping berbeda: tempered. Luarnya ditekan, intinya ditarik. Titik tajam di sudut, seluruh kaca rontok. Jadi butiran kecil, tak setajam beling. Urutannya: lepas sabuk pengaman. Buka atau pecahkan kaca samping. Keluarkan anak dulu, lalu kamu. Simpan pemecah kaca dekat kursimu.\n\nBatas akurasi: Sebagian mobil baru berkaca samping laminasi. Cek tulisan kecil di pojok kacamu.\n\nIngat: keluar lewat samping.\n\nReferensi: NHTSA & ANSI Z26.1 — automotive safety glazing (laminated vs tempered); Univ. of Manitoba (G. Giesbrecht) — vehicle submersion escape: Seatbelt, Window, Children, Out.\n\nPertanyaan diskusi: Kamu tahu kaca samping mobilmu jenis apa? (TAHU, SUDAH CEK vs BELUM PERNAH CEK)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "tags": [
+    "Knot Theory",
+    "mobil tercebur",
+    "kaca mobil",
+    "kaca tempered",
+    "kaca laminasi",
+    "keselamatan berkendara",
+    "edukasi sains",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Kamu tahu kaca samping mobilmu jenis apa? (TAHU, SUDAH CEK vs BELUM PERNAH CEK) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
+  "scheduledFor": "2026-12-02T12:30:00",
+  "timezone": "Asia/Makassar",
+  "replaces": "KT-R06",
+  "render_provenance": {
+    "engine": "ai-kids-studio-3d-cpp",
+    "entrypoint": "src/knot_v9_director.py",
+    "manifest": "upload/provenance/KT-H08.json"
+  }
+}

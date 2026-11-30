@@ -1,0 +1,11 @@
+{
+  "episode": "KT-H07",
+  "status": "requested",
+  "approved": true,
+  "slot": "PAGI_SHORT",
+  "scheduledFor": "2026-12-02T08:00:00",
+  "timezone": "Asia/Makassar",
+  "visibility": "public",
+  "revision": "v9_camera_grammar_45s_20plus_shots_80plus_objects_14lufs",
+  "master_sha256": "56409d70cf2e712b4b03cc8dc305e7d92ac7f3c2abe6e42a1c91de56ef7c4ffb"
+}
