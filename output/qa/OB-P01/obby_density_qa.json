@@ -1,0 +1,195 @@
+{
+  "episode_id": "OB-P01",
+  "shots": 23,
+  "unique_objects": 75,
+  "mean_coverage": 0.745,
+  "min_onscreen_ratio": 1.0,
+  "pass": true,
+  "fails": [],
+  "per_shot": [
+    {
+      "shot": "t01",
+      "cam": "hero_low",
+      "objects_in_shot": 10,
+      "narrated": 5,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.675
+    },
+    {
+      "shot": "t02",
+      "cam": "push_in",
+      "objects_in_shot": 11,
+      "narrated": 4,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.678
+    },
+    {
+      "shot": "t03",
+      "cam": "track",
+      "objects_in_shot": 9,
+      "narrated": 3,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.63
+    },
+    {
+      "shot": "t04",
+      "cam": "crash_zoom",
+      "objects_in_shot": 10,
+      "narrated": 4,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.715
+    },
+    {
+      "shot": "t05",
+      "cam": "macro",
+      "objects_in_shot": 4,
+      "narrated": 4,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.8
+    },
+    {
+      "shot": "t06",
+      "cam": "crane_up",
+      "objects_in_shot": 10,
+      "narrated": 3,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.835
+    },
+    {
+      "shot": "t07",
+      "cam": "dutch",
+      "objects_in_shot": 10,
+      "narrated": 3,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.681
+    },
+    {
+      "shot": "t08",
+      "cam": "pull_reveal",
+      "objects_in_shot": 4,
+      "narrated": 3,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.787
+    },
+    {
+      "shot": "t09",
+      "cam": "macro",
+      "objects_in_shot": 4,
+      "narrated": 3,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.728
+    },
+    {
+      "shot": "t10",
+      "cam": "track",
+      "objects_in_shot": 5,
+      "narrated": 3,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.638
+    },
+    {
+      "shot": "t11",
+      "cam": "orbit",
+      "objects_in_shot": 6,
+      "narrated": 3,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.652
+    },
+    {
+      "shot": "t12",
+      "cam": "push_in",
+      "objects_in_shot": 6,
+      "narrated": 4,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.644
+    },
+    {
+      "shot": "t13",
+      "cam": "pull_reveal",
+      "objects_in_shot": 4,
+      "narrated": 3,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.787
+    },
+    {
+      "shot": "t14",
+      "cam": "macro",
+      "objects_in_shot": 3,
+      "narrated": 2,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.854
+    },
+    {
+      "shot": "t15",
+      "cam": "orbit",
+      "objects_in_shot": 6,
+      "narrated": 4,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.739
+    },
+    {
+      "shot": "t16",
+      "cam": "hero_low",
+      "objects_in_shot": 10,
+      "narrated": 4,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.53
+    },
+    {
+      "shot": "t17",
+      "cam": "crane_up",
+      "objects_in_shot": 11,
+      "narrated": 4,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.838
+    },
+    {
+      "shot": "t18",
+      "cam": "orbit",
+      "objects_in_shot": 7,
+      "narrated": 4,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.762
+    },
+    {
+      "shot": "t19",
+      "cam": "macro",
+      "objects_in_shot": 5,
+      "narrated": 4,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.863
+    },
+    {
+      "shot": "t20",
+      "cam": "top_down",
+      "objects_in_shot": 5,
+      "narrated": 4,
+      "onscreen_ratio": 1.0,
+      "coverage": 1.0
+    },
+    {
+      "shot": "t21",
+      "cam": "crane_down",
+      "objects_in_shot": 5,
+      "narrated": 4,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.951
+    },
+    {
+      "shot": "t22",
+      "cam": "stage",
+      "objects_in_shot": 5,
+      "narrated": 4,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.633
+    },
+    {
+      "shot": "t23",
+      "cam": "stage",
+      "objects_in_shot": 3,
+      "narrated": 3,
+      "onscreen_ratio": 1.0,
+      "coverage": 0.713
+    }
+  ]
+}

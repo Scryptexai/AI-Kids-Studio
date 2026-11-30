@@ -54,6 +54,10 @@ class V9OverlayArtist(V8OverlayArtist):
         self.q, self.opt_a, self.opt_b = v6.parse_ab_options(self.ep["cta_question"])
 
 
+# Optional per-episode overlay class (e.g. the Obby kids pilot registers its own HUD in src/obby_director.py).
+ARTISTS: Dict[str, type] = {}
+
+
 class V9ShotStateCache(ShotStateCache):
     """Story shot -> V9 scene builder, framed by the shot's camera-grammar move."""
 
@@ -143,7 +147,7 @@ def render_v9_episode(ep_id: str, root: pathlib.Path, out_mp4: Optional[pathlib.
     thumb.parent.mkdir(parents=True, exist_ok=True)
 
     renderer = SceneRenderer(out_w=1080, out_h=1920, ssaa=0.80, shadow_res=640)
-    artist = V9OverlayArtist(ep_id)
+    artist = ARTISTS.get(ep_id, V9OverlayArtist)(ep_id)
     cache = V9ShotStateCache(ep_id)
 
     tmp = out_mp4.with_suffix(".tmp.mp4")
@@ -207,7 +211,7 @@ def render_storyboard(ep_id: str, root: pathlib.Path, out_jpg: pathlib.Path, col
     timing = load_timing(root, ep_id)
     shots = timing["shots"]
     renderer = SceneRenderer(out_w=1080, out_h=1920, ssaa=0.5, shadow_res=384)
-    artist = V9OverlayArtist(ep_id)
+    artist = ARTISTS.get(ep_id, V9OverlayArtist)(ep_id)
     cache = V9ShotStateCache(ep_id)
     idxs = [i for i in range(len(shots)) if not shots_only or shots[i]["id"] in shots_only]
     tile_h = int(tile_w * 16 / 9)

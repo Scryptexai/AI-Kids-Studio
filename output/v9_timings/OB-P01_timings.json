@@ -1,0 +1,781 @@
+{
+  "episode_id": "OB-P01",
+  "duration_s": 44.652,
+  "fps": 30,
+  "total_frames": 1340,
+  "shot_count": 23,
+  "shots": [
+    {
+      "index": 0,
+      "id": "t01",
+      "recipe": "hook_danger",
+      "badge": "BESI ATAU KAYU?",
+      "text": "Lantainya lava! Lompat ke besi, atau kayu?",
+      "ptr": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "avatar_kamu",
+        "metal_plate_platform",
+        "wood_plank_platform",
+        "choice_marker_a",
+        "choice_marker_b"
+      ],
+      "scene": "lava_choice",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 0.0,
+      "speech_end_s": 2.502,
+      "start_s": 0.0,
+      "end_s": 2.603,
+      "frame_a": 0,
+      "frame_b": 78
+    },
+    {
+      "index": 1,
+      "id": "t02",
+      "recipe": "countdown_choice",
+      "badge": "PILIH SEKARANG!",
+      "text": "Pilih sekarang! Tiga, dua, satu!",
+      "ptr": [
+        [
+          0.0,
+          2.15,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "countdown_timer_3d",
+        "metal_plate_platform",
+        "wood_plank_platform",
+        "avatar_kamu"
+      ],
+      "scene": "countdown",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 2.704,
+      "speech_end_s": 5.722,
+      "start_s": 2.603,
+      "end_s": 5.771,
+      "frame_a": 78,
+      "frame_b": 173
+    },
+    {
+      "index": 2,
+      "id": "t03",
+      "recipe": "story_action",
+      "badge": "LOMPAT KE BESI",
+      "text": "Kamu lompat ke besi.",
+      "ptr": [
+        [
+          -1.5,
+          0.86,
+          0.4
+        ],
+        "PIJAKAN BESI"
+      ],
+      "objects": [
+        "avatar_kamu",
+        "jump_arc_trail",
+        "metal_plate_platform"
+      ],
+      "scene": "jump_metal",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 5.819,
+      "speech_end_s": 6.836,
+      "start_s": 5.771,
+      "end_s": 6.885,
+      "frame_a": 173,
+      "frame_b": 207
+    },
+    {
+      "index": 3,
+      "id": "t04",
+      "recipe": "fail_burn",
+      "badge": "ADUH, PANAS!",
+      "text": "Aduh! Panas, panas, panas!",
+      "ptr": [
+        [
+          -1.85,
+          0.86,
+          0.45
+        ],
+        "BESI MEMBARA"
+      ],
+      "objects": [
+        "avatar_kamu",
+        "metal_plate_platform",
+        "heat_waves_up",
+        "exclamation_mark"
+      ],
+      "scene": "metal_hot",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 6.933,
+      "speech_end_s": 8.89,
+      "start_s": 6.885,
+      "end_s": 8.937,
+      "frame_a": 207,
+      "frame_b": 268
+    },
+    {
+      "index": 4,
+      "id": "t05",
+      "recipe": "fail_detail",
+      "badge": "SEPATU BERASAP",
+      "text": "Sepatumu sampai berasap!",
+      "ptr": [
+        [
+          0.0,
+          0.18,
+          0.2
+        ],
+        "SOL SEPATU"
+      ],
+      "objects": [
+        "sneaker_closeup",
+        "smoke_puffs",
+        "hot_plate_surface",
+        "hot_thermometer"
+      ],
+      "scene": "feet_steam",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 8.984,
+      "speech_end_s": 10.139,
+      "start_s": 8.937,
+      "end_s": 10.246,
+      "frame_a": 268,
+      "frame_b": 307
+    },
+    {
+      "index": 5,
+      "id": "t06",
+      "recipe": "story_action",
+      "badge": "BALIK LAGI!",
+      "text": "Cepat, lompat balik!",
+      "ptr": [
+        [
+          0.0,
+          1.0,
+          2.3
+        ],
+        "TEMPAT AMAN"
+      ],
+      "objects": [
+        "avatar_kamu",
+        "sweat_drops",
+        "start_block"
+      ],
+      "scene": "jump_back",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 10.354,
+      "speech_end_s": 11.203,
+      "start_s": 10.246,
+      "end_s": 11.248,
+      "frame_a": 307,
+      "frame_b": 337
+    },
+    {
+      "index": 6,
+      "id": "t07",
+      "recipe": "rising_question",
+      "badge": "KENAPA?",
+      "text": "Kenapa besi cepat panas?",
+      "ptr": [
+        [
+          -1.5,
+          0.86,
+          0.0
+        ],
+        "BESI CEPAT PANAS"
+      ],
+      "objects": [
+        "question_mark_big",
+        "metal_plate_platform",
+        "avatar_kamu"
+      ],
+      "scene": "why_metal",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 11.293,
+      "speech_end_s": 12.675,
+      "start_s": 11.248,
+      "end_s": 12.675,
+      "frame_a": 337,
+      "frame_b": 380
+    },
+    {
+      "index": 7,
+      "id": "t08",
+      "recipe": "reveal_cutaway",
+      "badge": "INTIP KE DALAM BESI",
+      "text": "Ayo intip ke dalam besi.",
+      "ptr": [
+        [
+          0.7,
+          0.7,
+          0.2
+        ],
+        "KACA PEMBESAR"
+      ],
+      "objects": [
+        "metal_slice_block",
+        "magnifier_lens",
+        "atom_grid_preview"
+      ],
+      "scene": "metal_zoom",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 12.675,
+      "speech_end_s": 14.056,
+      "start_s": 12.675,
+      "end_s": 14.104,
+      "frame_a": 380,
+      "frame_b": 423
+    },
+    {
+      "index": 8,
+      "id": "t09",
+      "recipe": "reveal_detail",
+      "badge": "BUTIRAN RAPAT",
+      "text": "Butiran kecilnya berbaris rapat.",
+      "ptr": [
+        [
+          0.15,
+          0.95,
+          0.3
+        ],
+        "ATOM BESI"
+      ],
+      "objects": [
+        "iron_atom_grid",
+        "atom_bonds",
+        "measure_bracket"
+      ],
+      "scene": "atoms_rows",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 14.152,
+      "speech_end_s": 15.924,
+      "start_s": 14.104,
+      "end_s": 15.976,
+      "frame_a": 423,
+      "frame_b": 479
+    },
+    {
+      "index": 9,
+      "id": "t10",
+      "recipe": "reveal_detail",
+      "badge": "BAWAH KENA PANAS",
+      "text": "Yang bawah kena panas, langsung bergoyang.",
+      "ptr": [
+        [
+          0.15,
+          0.35,
+          0.3
+        ],
+        "MULAI BERGOYANG"
+      ],
+      "objects": [
+        "iron_atom_grid",
+        "lava_heat_source",
+        "vibration_marks"
+      ],
+      "scene": "heat_pass",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 16.027,
+      "speech_end_s": 18.46,
+      "start_s": 15.976,
+      "end_s": 18.514,
+      "frame_a": 479,
+      "frame_b": 555
+    },
+    {
+      "index": 10,
+      "id": "t11",
+      "recipe": "reveal_detail",
+      "badge": "MENULAR KE ATAS",
+      "text": "Goyangannya menular ke atas.",
+      "ptr": [
+        [
+          -0.15,
+          0.95,
+          0.3
+        ],
+        "TABRAK TETANGGA"
+      ],
+      "objects": [
+        "iron_atom_grid",
+        "bump_arrows",
+        "top_surface_glow"
+      ],
+      "scene": "chain",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 18.567,
+      "speech_end_s": 20.689,
+      "start_s": 18.514,
+      "end_s": 20.739,
+      "frame_a": 555,
+      "frame_b": 622
+    },
+    {
+      "index": 11,
+      "id": "t12",
+      "recipe": "reveal_detail",
+      "badge": "ELEKTRON NGEBUT",
+      "text": "Elektron kecil ikut membawa panas.",
+      "ptr": [
+        [
+          0.0,
+          0.8,
+          0.45
+        ],
+        "ELEKTRON BEBAS"
+      ],
+      "objects": [
+        "iron_atom_grid",
+        "free_electrons",
+        "electron_trails",
+        "heat_arrow_up"
+      ],
+      "scene": "electrons",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 20.788,
+      "speech_end_s": 23.446,
+      "start_s": 20.739,
+      "end_s": 23.514,
+      "frame_a": 622,
+      "frame_b": 705
+    },
+    {
+      "index": 12,
+      "id": "t13",
+      "recipe": "reveal_cutaway",
+      "badge": "SEKARANG KAYU",
+      "text": "Sekarang, intip kayu.",
+      "ptr": [
+        [
+          0.36,
+          0.2,
+          0.0
+        ],
+        "KAYU DIBELAH"
+      ],
+      "objects": [
+        "wood_plank_slice",
+        "wood_grain_rings",
+        "magnifier_lens_wood"
+      ],
+      "scene": "wood_zoom",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 23.581,
+      "speech_end_s": 24.49,
+      "start_s": 23.514,
+      "end_s": 24.546,
+      "frame_a": 705,
+      "frame_b": 736
+    },
+    {
+      "index": 13,
+      "id": "t14",
+      "recipe": "reveal_detail",
+      "badge": "LORONG BERISI UDARA",
+      "text": "Kayu penuh lorong kecil berisi udara.",
+      "ptr": [
+        [
+          -0.19,
+          0.6,
+          -0.3
+        ],
+        "RONGGA UDARA"
+      ],
+      "objects": [
+        "wood_cell_tubes",
+        "air_pockets"
+      ],
+      "scene": "wood_cells",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 24.602,
+      "speech_end_s": 27.008,
+      "start_s": 24.546,
+      "end_s": 27.053,
+      "frame_a": 736,
+      "frame_b": 812
+    },
+    {
+      "index": 14,
+      "id": "t15",
+      "recipe": "reveal_detail",
+      "badge": "UDARA LAMBAT",
+      "text": "Udara lambat menghantar panas.",
+      "ptr": [
+        [
+          -0.3,
+          0.4,
+          0.62
+        ],
+        "PANAS MERAYAP"
+      ],
+      "objects": [
+        "slow_heat_dots",
+        "snail_slowpoke",
+        "wood_cell_tubes",
+        "lava_heat_source_dim"
+      ],
+      "scene": "air_slow",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 27.099,
+      "speech_end_s": 28.492,
+      "start_s": 27.053,
+      "end_s": 28.542,
+      "frame_a": 812,
+      "frame_b": 856
+    },
+    {
+      "index": 15,
+      "id": "t16",
+      "recipe": "relief_safe",
+      "badge": "LOMPAT KE KAYU",
+      "text": "Jadi kamu lompat ke kayu. Aman!",
+      "ptr": [
+        [
+          1.5,
+          0.86,
+          0.5
+        ],
+        "TETAP ADEM"
+      ],
+      "objects": [
+        "avatar_kamu",
+        "wood_plank_platform",
+        "green_check_safe",
+        "sparkle_stars"
+      ],
+      "scene": "jump_wood",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 28.592,
+      "speech_end_s": 29.779,
+      "start_s": 28.542,
+      "end_s": 29.91,
+      "frame_a": 856,
+      "frame_b": 897
+    },
+    {
+      "index": 16,
+      "id": "t17",
+      "recipe": "relief_checkpoint",
+      "badge": "CHECKPOINT!",
+      "text": "Checkpoint! Kamu lolos!",
+      "ptr": [
+        [
+          2.21,
+          2.11,
+          -0.4
+        ],
+        "BENDERA CHECKPOINT"
+      ],
+      "objects": [
+        "checkpoint_flag",
+        "star_coins",
+        "avatar_kamu",
+        "next_platforms"
+      ],
+      "scene": "checkpoint",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 30.042,
+      "speech_end_s": 31.031,
+      "start_s": 29.91,
+      "end_s": 31.031,
+      "frame_a": 897,
+      "frame_b": 931
+    },
+    {
+      "index": 17,
+      "id": "t18",
+      "recipe": "real_life",
+      "badge": "DI DAPUR JUGA",
+      "text": "Makanya gagang panci dari kayu atau plastik.",
+      "ptr": [
+        [
+          0.33,
+          1.36,
+          0.0
+        ],
+        "GAGANG KAYU"
+      ],
+      "objects": [
+        "cooking_pot_metal",
+        "pot_wood_handle",
+        "stove_burner",
+        "hand_on_handle"
+      ],
+      "scene": "pan_kitchen",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 31.031,
+      "speech_end_s": 33.502,
+      "start_s": 31.031,
+      "end_s": 33.55,
+      "frame_a": 931,
+      "frame_b": 1006
+    },
+    {
+      "index": 18,
+      "id": "t19",
+      "recipe": "real_life",
+      "badge": "SENDOK DI SUP",
+      "text": "Sendok besi cepat panas, sendok kayu tetap adem.",
+      "ptr": [
+        [
+          -0.18,
+          0.62,
+          0.25
+        ],
+        "SENDOK BESI PANAS"
+      ],
+      "objects": [
+        "soup_bowl",
+        "metal_spoon_hot",
+        "wooden_spoon_cool",
+        "temp_icons"
+      ],
+      "scene": "spoon_soup",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 33.599,
+      "speech_end_s": 36.558,
+      "start_s": 33.55,
+      "end_s": 36.614,
+      "frame_a": 1006,
+      "frame_b": 1098
+    },
+    {
+      "index": 19,
+      "id": "t20",
+      "recipe": "boundary_check",
+      "badge": "INGAT!",
+      "text": "Tapi di lava sungguhan, kayu pun terbakar!",
+      "ptr": [
+        [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "KAYU PUN TERBAKAR"
+      ],
+      "objects": [
+        "real_lava_flow",
+        "burning_plank",
+        "plank_flames",
+        "smoke_column"
+      ],
+      "scene": "real_lava",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 36.67,
+      "speech_end_s": 38.485,
+      "start_s": 36.614,
+      "end_s": 38.531,
+      "frame_a": 1098,
+      "frame_b": 1156
+    },
+    {
+      "index": 20,
+      "id": "t21",
+      "recipe": "boundary_check",
+      "badge": "JAGA JARAK",
+      "text": "Jangan pernah dekati api atau lava sungguhan, ya.",
+      "ptr": [
+        [
+          0.0,
+          0.5,
+          -1.6
+        ],
+        "JANGAN DEKAT-DEKAT"
+      ],
+      "objects": [
+        "campfire",
+        "safety_fence",
+        "stop_sign_ring",
+        "avatar_kamu"
+      ],
+      "scene": "safety",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 38.576,
+      "speech_end_s": 41.681,
+      "start_s": 38.531,
+      "end_s": 41.738,
+      "frame_a": 1156,
+      "frame_b": 1252
+    },
+    {
+      "index": 21,
+      "id": "t22",
+      "recipe": "applause_stage",
+      "badge": "KAMU HEBAT!",
+      "text": "Tadi pilih kayu? Tepuk tangan!",
+      "ptr": [
+        [
+          0.0,
+          1.2,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "winner_podium",
+        "avatar_kamu",
+        "confetti_burst",
+        "mini_choice_pair"
+      ],
+      "scene": "applause",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": true,
+      "speech_start_s": 41.795,
+      "speech_end_s": 43.071,
+      "start_s": 41.738,
+      "end_s": 43.071,
+      "frame_a": 1252,
+      "frame_b": 1292
+    },
+    {
+      "index": 22,
+      "id": "t23",
+      "recipe": "cta_white_stage",
+      "badge": "LEVEL BERIKUTNYA",
+      "text": "Tekan tombol putih. Karena di level berikutnya,",
+      "ptr": [
+        [
+          0.0,
+          0.6,
+          0.0
+        ],
+        ""
+      ],
+      "objects": [
+        "cta_pedestal_p01",
+        "white_subscribe_3d_p01",
+        "cursor_click_hand_p01"
+      ],
+      "scene": "cta",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 43.071,
+      "speech_end_s": 44.402,
+      "start_s": 43.071,
+      "end_s": 44.652,
+      "frame_a": 1292,
+      "frame_b": 1340
+    }
+  ]
+}

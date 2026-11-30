@@ -1,0 +1,165 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "t01_hook_danger",
+      "a": 0,
+      "b": 78,
+      "note": "BESI ATAU KAYU?"
+    },
+    {
+      "id": 2,
+      "name": "t02_countdown_choice",
+      "a": 78,
+      "b": 173,
+      "note": "PILIH SEKARANG!"
+    },
+    {
+      "id": 3,
+      "name": "t03_story_action",
+      "a": 173,
+      "b": 207,
+      "note": "LOMPAT KE BESI"
+    },
+    {
+      "id": 4,
+      "name": "t04_fail_burn",
+      "a": 207,
+      "b": 268,
+      "note": "ADUH, PANAS!"
+    },
+    {
+      "id": 5,
+      "name": "t05_fail_detail",
+      "a": 268,
+      "b": 307,
+      "note": "SEPATU BERASAP"
+    },
+    {
+      "id": 6,
+      "name": "t06_story_action",
+      "a": 307,
+      "b": 337,
+      "note": "BALIK LAGI!"
+    },
+    {
+      "id": 7,
+      "name": "t07_rising_question",
+      "a": 337,
+      "b": 380,
+      "note": "KENAPA?"
+    },
+    {
+      "id": 8,
+      "name": "t08_reveal_cutaway",
+      "a": 380,
+      "b": 423,
+      "note": "INTIP KE DALAM BESI"
+    },
+    {
+      "id": 9,
+      "name": "t09_reveal_detail",
+      "a": 423,
+      "b": 479,
+      "note": "BUTIRAN RAPAT"
+    },
+    {
+      "id": 10,
+      "name": "t10_reveal_detail",
+      "a": 479,
+      "b": 555,
+      "note": "BAWAH KENA PANAS"
+    },
+    {
+      "id": 11,
+      "name": "t11_reveal_detail",
+      "a": 555,
+      "b": 622,
+      "note": "MENULAR KE ATAS"
+    },
+    {
+      "id": 12,
+      "name": "t12_reveal_detail",
+      "a": 622,
+      "b": 705,
+      "note": "ELEKTRON NGEBUT"
+    },
+    {
+      "id": 13,
+      "name": "t13_reveal_cutaway",
+      "a": 705,
+      "b": 736,
+      "note": "SEKARANG KAYU"
+    },
+    {
+      "id": 14,
+      "name": "t14_reveal_detail",
+      "a": 736,
+      "b": 812,
+      "note": "LORONG BERISI UDARA"
+    },
+    {
+      "id": 15,
+      "name": "t15_reveal_detail",
+      "a": 812,
+      "b": 856,
+      "note": "UDARA LAMBAT"
+    },
+    {
+      "id": 16,
+      "name": "t16_relief_safe",
+      "a": 856,
+      "b": 897,
+      "note": "LOMPAT KE KAYU"
+    },
+    {
+      "id": 17,
+      "name": "t17_relief_checkpoint",
+      "a": 897,
+      "b": 931,
+      "note": "CHECKPOINT!"
+    },
+    {
+      "id": 18,
+      "name": "t18_real_life",
+      "a": 931,
+      "b": 1006,
+      "note": "DI DAPUR JUGA"
+    },
+    {
+      "id": 19,
+      "name": "t19_real_life",
+      "a": 1006,
+      "b": 1098,
+      "note": "SENDOK DI SUP"
+    },
+    {
+      "id": 20,
+      "name": "t20_boundary_check",
+      "a": 1098,
+      "b": 1156,
+      "note": "INGAT!"
+    },
+    {
+      "id": 21,
+      "name": "t21_boundary_check",
+      "a": 1156,
+      "b": 1252,
+      "note": "JAGA JARAK"
+    },
+    {
+      "id": 22,
+      "name": "t22_applause_stage",
+      "a": 1252,
+      "b": 1292,
+      "note": "KAMU HEBAT!"
+    },
+    {
+      "id": 23,
+      "name": "t23_cta_white_stage",
+      "a": 1292,
+      "b": 1340,
+      "note": "LEVEL BERIKUTNYA"
+    }
+  ]
+}
