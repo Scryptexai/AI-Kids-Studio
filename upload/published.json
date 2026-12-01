@@ -39,13 +39,13 @@
     "scheduled_for": "2026-11-30T20:30:00",
     "sha256": "bf3528ecc0fc4483a030957f75158f485360f8ef114fa3ec44ba7fab1e33b822",
     "slot": "MALAM_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": null,
     "timezone": "Asia/Makassar",
     "title": "Gas Elpiji Bocor Tidak Naik ke Atas — Ia Mengendap di Lantai, Menunggu Satu Percikan #Shorts",
     "uploaded_at": "2026-11-29T16:30:58Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1795969853080_7bdd4979cd3f2293_KT-H03_1080x1920_v8_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=HcV2DjsD8Aw"
   },
   "KT-H04": {
     "drive_file_id": "152MTaq_Q76kgl36ug6eCiYNbm1Ir5aXY",
@@ -55,13 +55,13 @@
     "scheduled_for": "2026-12-01T08:00:00",
     "sha256": "b04dbfd4b84324fb79eda0db10bb91bbc42309bdebc4fe01d77c8f65aa74bf91",
     "slot": "PAGI_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": null,
     "timezone": "Asia/Makassar",
     "title": "Di Demak, Ada Sekolah yang Tinggal Atapnya — Bukan Laut yang Naik, Tanahnya yang Turun #Shorts",
     "uploaded_at": "2026-11-29T16:31:03Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1795969859139_7ce6018493279a0c_KT-H04_1080x1920_v8_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=DtvUQelGwXc"
   },
   "KT-H05": {
     "drive_file_id": "1pZYur_v5LmKdyLZN4qr-h5B8mRHS9obe",
@@ -573,6 +573,54 @@
     "title": "Ada Lubang Kecil di Jendela Pesawatmu — dan Itu yang Menjaga Nyawamu #Shorts",
     "uploaded_at": "2026-11-27T13:03:39Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1795784615463_0aaf9af4f1f3041f_KT-S16_1080x1920_v7_master.mp4",
+    "youtube_url": null
+  },
+  "KT-W1": {
+    "drive_file_id": "1UjcAThTtaRoj2-MBw9Hj599P3j-m0Ykn",
+    "episode": "KT-W1",
+    "idempotency_key": "aiks-kt-w1-78f896cc9367de44a9c67813e28a9c3f",
+    "post_id": "6b0e402c78500e0196294456",
+    "scheduled_for": "2026-12-04T08:00:00",
+    "sha256": "64593dbd4407729b0edaa6dff1cf2c9ebe939cca587ab0141779c22b1075756c",
+    "slot": "PAGI_SHORT",
+    "status": "scheduled",
+    "superseded_post_id": null,
+    "timezone": "Asia/Makassar",
+    "title": "Hujan Petir, Kamu Berteduh di Bawah Pohon — Ini Kenapa Itu Tempat Terburuk #Shorts",
+    "uploaded_at": "2026-12-01T03:34:06Z",
+    "video_url_in_zernio": "https://media.zernio.com/temp/1796096042337_215ac5b467764cb8_KT-W1_1080x1920_v10_master.mp4",
+    "youtube_url": null
+  },
+  "KT-W2": {
+    "drive_file_id": "1bL90IXzVrJ7oid1dQERa-HdMb0PhkUdQ",
+    "episode": "KT-W2",
+    "idempotency_key": "aiks-kt-w2-4ed1936d5f9f219419535bf88aa49d25",
+    "post_id": "6b0e40319071bf3eec9094d6",
+    "scheduled_for": "2026-12-04T12:30:00",
+    "sha256": "90e75a409c756b114c630bf10b0a2f6ba5fe4aa61ad3cae9863d9405c6f6fcdc",
+    "slot": "SIANG_SHORT",
+    "status": "scheduled",
+    "superseded_post_id": null,
+    "timezone": "Asia/Makassar",
+    "title": "Genangan Biasa, Ada Kabel Putus di Dalamnya — Jangan Melangkah Lebar #Shorts",
+    "uploaded_at": "2026-12-01T03:34:11Z",
+    "video_url_in_zernio": "https://media.zernio.com/temp/1796096046531_9c4c2b6595e073e1_KT-W2_1080x1920_v10_master.mp4",
+    "youtube_url": null
+  },
+  "KT-W3": {
+    "drive_file_id": "1G2UmU-Nvdlfe02DdDwTUF8msBcH3fXCa",
+    "episode": "KT-W3",
+    "idempotency_key": "aiks-kt-w3-0594ae9d2a1456d673076d18710fe792",
+    "post_id": "6b0e4036917acca148a7a8f7",
+    "scheduled_for": "2026-12-04T20:30:00",
+    "sha256": "8218356d94765be2c1aa2c6fc0a462170b787ce8a3935e1ee62f2cf98c600c25",
+    "slot": "MALAM_SHORT",
+    "status": "scheduled",
+    "superseded_post_id": null,
+    "timezone": "Asia/Makassar",
+    "title": "Pohon Besar Ini Roboh Tanpa Ditebang — Kenali 4 Tanda Pohon Rawan Tumbang #Shorts",
+    "uploaded_at": "2026-12-01T03:34:15Z",
+    "video_url_in_zernio": "https://media.zernio.com/temp/1796096051827_da044ce2bb4000f2_KT-W3_1080x1920_v10_master.mp4",
     "youtube_url": null
   }
 }
