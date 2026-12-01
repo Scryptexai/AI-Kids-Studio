@@ -1,0 +1,36 @@
+{
+  "episode": "KT-W3",
+  "slot_label": "MALAM_SHORT",
+  "video": "KT-W3_1080x1920_v10_master.mp4",
+  "thumbnail": "KT-W3_thumbnail.jpg",
+  "drive_file_id": "1G2UmU-Nvdlfe02DdDwTUF8msBcH3fXCa",
+  "size_bytes": 17933472,
+  "sha256": "8218356d94765be2c1aa2c6fc0a462170b787ce8a3935e1ee62f2cf98c600c25",
+  "title": "Pohon Besar Ini Roboh Tanpa Ditebang — Kenali 4 Tanda Pohon Rawan Tumbang #Shorts",
+  "hook": "Pohon besar ini roboh tanpa ditebang.",
+  "description": "Pohon besar ini roboh tanpa ditebang. Motormu terparkir di bawahnya. Daunnya hijau, batangnya besar. Lalu angin kencang datang. Tajuknya menangkap angin seperti layar. Batangnya jadi tuas raksasa. Gaya menumpuk di pangkal. Di bawah tanah, hujan melembekkan tanahnya. Cengkeraman akar melemah. Ada pula yang keropos. Satu hembusan lagi, tercabut! Jatuhnya sejauh tinggi pohon. Pohon rawan memberi tanda. Satu: makin hari makin miring. Dua: akar terangkat, tanah retak. Tiga: batang berongga atau berjamur. Empat: dahan mati di tajuk. Saat angin kencang, jangan parkir di bawahnya. Laporkan untuk dipangkas.\n\nBatas akurasi: Pohon sehat pun bisa patah. Saat angin ekstrem, jauhi semua pohon besar.\n\nIngat: yang roboh tak selalu terlihat sakit.\n\nReferensi: ISA (International Society of Arboriculture) — tree risk assessment; BPBD/BMKG — imbauan angin kencang & pohon tumbang; mekanika: gaya angin pada tajuk × lengan = momen di pangkal.\n\nPertanyaan diskusi: Di dekat rumahmu ada pohon besar yang miring? (ADA vs TIDAK ADA)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "tags": [
+    "Knot Theory",
+    "pohon tumbang",
+    "angin kencang",
+    "cuaca ekstrem",
+    "musim hujan",
+    "keselamatan",
+    "edukasi sains",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Di dekat rumahmu ada pohon besar yang miring? (ADA vs TIDAK ADA) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
+  "scheduledFor": "2026-12-04T20:30:00",
+  "timezone": "Asia/Makassar",
+  "render_provenance": {
+    "engine": "ai-kids-studio-3d-cpp",
+    "entrypoint": "src/knot_v10_director.py",
+    "manifest": "upload/provenance/KT-W3.json"
+  }
+}

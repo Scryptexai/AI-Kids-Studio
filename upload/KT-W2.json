@@ -1,0 +1,36 @@
+{
+  "episode": "KT-W2",
+  "slot_label": "SIANG_SHORT",
+  "video": "KT-W2_1080x1920_v10_master.mp4",
+  "thumbnail": "KT-W2_thumbnail.jpg",
+  "drive_file_id": "1bL90IXzVrJ7oid1dQERa-HdMb0PhkUdQ",
+  "size_bytes": 21812568,
+  "sha256": "90e75a409c756b114c630bf10b0a2f6ba5fe4aa61ad3cae9863d9405c6f6fcdc",
+  "title": "Genangan Biasa, Ada Kabel Putus di Dalamnya — Jangan Melangkah Lebar #Shorts",
+  "hook": "Genangan biasa. Ada kabel putus di dalamnya.",
+  "description": "Genangan biasa. Ada kabel putus di dalamnya. Angin semalam memutus kabel. Kamu mau menyeberanginya. Tak ada percikan, tak ada bunyi. Kita lihat arusnya. Tegangan tertinggi di ujung kabel, lalu turun, cincin demi cincin. Melangkah lebar, kakimu di dua cincin. Beda tegangan mendorong arus ke kakimu. Otot kaku. Kamu jatuh ke air. Kini arus melewati dadamu. Temanmu menarikmu. Ia ikut tersengat. Yang benar: lihat kabel? Berhenti. Jaga jarak sepuluh meter. Terlanjur dekat? Seret kaki rapat, langkah kecil menjauh. Telepon PLN satu dua tiga. Jangan sentuh korban sebelum listrik padam.\n\nBatas akurasi: Tak semua kabel jatuh bertegangan. Tak bisa dibedakan, jadi anggap semua berbahaya.\n\nIngat: genangan yang tenang bisa paling berbahaya.\n\nReferensi: PLN — imbauan keselamatan listrik saat banjir & kabel putus (Contact Center PLN 123); OSHA/utility safety — step potential, jarak aman ±10 m.\n\nPertanyaan diskusi: Di jalan dekat rumahmu ada kabel menjuntai rendah? (ADA vs TIDAK ADA)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "tags": [
+    "Knot Theory",
+    "kabel putus",
+    "genangan listrik",
+    "tersengat listrik",
+    "banjir",
+    "keselamatan listrik",
+    "edukasi sains",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Di jalan dekat rumahmu ada kabel menjuntai rendah? (ADA vs TIDAK ADA) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
+  "scheduledFor": "2026-12-04T12:30:00",
+  "timezone": "Asia/Makassar",
+  "render_provenance": {
+    "engine": "ai-kids-studio-3d-cpp",
+    "entrypoint": "src/knot_v10_director.py",
+    "manifest": "upload/provenance/KT-W2.json"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "episode": "KT-W1",
+  "status": "requested",
+  "approved": true,
+  "slot": "PAGI_SHORT",
+  "scheduledFor": "2026-12-04T08:00:00",
+  "timezone": "Asia/Makassar",
+  "visibility": "public",
+  "revision": "v10_weather_set_b_45s_20plus_shots_50plus_objects_14lufs",
+  "master_sha256": "64593dbd4407729b0edaa6dff1cf2c9ebe939cca587ab0141779c22b1075756c"
+}

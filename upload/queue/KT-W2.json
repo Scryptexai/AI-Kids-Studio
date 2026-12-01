@@ -1,0 +1,11 @@
+{
+  "episode": "KT-W2",
+  "status": "requested",
+  "approved": true,
+  "slot": "SIANG_SHORT",
+  "scheduledFor": "2026-12-04T12:30:00",
+  "timezone": "Asia/Makassar",
+  "visibility": "public",
+  "revision": "v10_weather_set_b_45s_20plus_shots_50plus_objects_14lufs",
+  "master_sha256": "90e75a409c756b114c630bf10b0a2f6ba5fe4aa61ad3cae9863d9405c6f6fcdc"
+}

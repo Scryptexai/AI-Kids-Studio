@@ -1,0 +1,11 @@
+{
+  "episode": "KT-W3",
+  "status": "requested",
+  "approved": true,
+  "slot": "MALAM_SHORT",
+  "scheduledFor": "2026-12-04T20:30:00",
+  "timezone": "Asia/Makassar",
+  "visibility": "public",
+  "revision": "v10_weather_set_b_45s_20plus_shots_50plus_objects_14lufs",
+  "master_sha256": "8218356d94765be2c1aa2c6fc0a462170b787ce8a3935e1ee62f2cf98c600c25"
+}

@@ -1,0 +1,36 @@
+{
+  "episode": "KT-W1",
+  "slot_label": "PAGI_SHORT",
+  "video": "KT-W1_1080x1920_v10_master.mp4",
+  "thumbnail": "KT-W1_thumbnail.jpg",
+  "drive_file_id": "1UjcAThTtaRoj2-MBw9Hj599P3j-m0Ykn",
+  "size_bytes": 20409422,
+  "sha256": "64593dbd4407729b0edaa6dff1cf2c9ebe939cca587ab0141779c22b1075756c",
+  "title": "Hujan Petir, Kamu Berteduh di Bawah Pohon — Ini Kenapa Itu Tempat Terburuk #Shorts",
+  "hook": "Hujan petir. Kamu berteduh di bawah pohon.",
+  "description": "Hujan petir. Kamu berteduh di bawah pohon. Rasanya aman. Tapi pohonmu paling tinggi. Di atas, awan mengisi muatan. Kita belah awannya. Es bertabrakan, memisahkan muatan. Awan negatif, tanah positif. Petir turun mencari jalan. Pucuk pohon menjemputnya. Pohonmu disambar! Arus turun lewat batang. Arus melompat ke tubuhmu. Sisanya menyebar di tanah. Kaki terbuka? Arus naik di satu kaki, lewat jantung, turun di kaki lain. Yang benar: masuk bangunan. Atau mobil beratap logam: arus lewat bodinya, bukan karena ban karet. Di lapangan? Jauhi pohon tinggi. Jongkok, kaki rapat, tutup telinga.\n\nBatas akurasi: Jongkok pun tak membuatmu aman. Tunggu tiga puluh menit setelah guntur terakhir.\n\nIngat: pohon menarik petir, bukan melindungimu.\n\nReferensi: NOAA/NWS Lightning Safety — side flash & ground current; BMKG — imbauan keselamatan petir; aturan 30 menit setelah guntur terakhir.\n\nPertanyaan diskusi: Jujur, kamu pernah berteduh di bawah pohon saat petir? (PERNAH vs TIDAK PERNAH)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "tags": [
+    "Knot Theory",
+    "petir",
+    "bahaya petir",
+    "berteduh di bawah pohon",
+    "musim hujan",
+    "keselamatan",
+    "edukasi sains",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Jujur, kamu pernah berteduh di bawah pohon saat petir? (PERNAH vs TIDAK PERNAH) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
+  "scheduledFor": "2026-12-04T08:00:00",
+  "timezone": "Asia/Makassar",
+  "render_provenance": {
+    "engine": "ai-kids-studio-3d-cpp",
+    "entrypoint": "src/knot_v10_director.py",
+    "manifest": "upload/provenance/KT-W1.json"
+  }
+}
