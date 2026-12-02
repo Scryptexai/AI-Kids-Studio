@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 400" fill="none" preserveAspectRatio="xMidYMax slice">
+  <!-- FOREGROUND BRANCH — L5 framing, heavy blur (10px) for cinematic DOF.
+       Black silhouette sweeping from top corners. -->
+  <g stroke="#080605" stroke-linecap="round" fill="none">
+    <path d="M-20 60 C 300 40 520 120 760 90" stroke-width="26"/>
+    <path d="M760 90 C 980 140 1180 60 1420 110" stroke-width="22"/>
+    <path d="M1420 110 C 1620 80 1820 150 1960 90" stroke-width="18"/>
+    <!-- sub-branches -->
+    <path d="M300 46 C 360 90 330 150 280 200" stroke-width="10"/>
+    <path d="M620 96 C 660 150 610 210 560 250" stroke-width="9"/>
+    <path d="M1080 74 C 1120 130 1070 190 1030 235" stroke-width="9"/>
+    <path d="M1600 88 C 1640 140 1590 200 1550 245" stroke-width="8"/>
+    <!-- hanging leaves -->
+    <ellipse cx="290" cy="210" rx="14" ry="26" fill="#080605" stroke="none"/>
+    <ellipse cx="570" cy="262" rx="13" ry="24" fill="#080605" stroke="none"/>
+    <ellipse cx="1040" cy="246" rx="13" ry="24" fill="#080605" stroke="none"/>
+    <ellipse cx="1560" cy="256" rx="12" ry="22" fill="#080605" stroke="none"/>
+  </g>
+</svg>

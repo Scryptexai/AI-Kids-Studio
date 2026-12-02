@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 140" fill="none">
+  <!-- INCENSE STICK — L4 VFX layer. Smoke wisp rises from the tip (riseSmoke micro). -->
+  <line x1="20" y1="120" x2="20" y2="30" stroke="#080605" stroke-width="6" stroke-linecap="round"/>
+  <!-- glowing ember tip -->
+  <circle cx="20" cy="26" r="5" fill="#E07A22"/>
+  <!-- stand -->
+  <path d="M10 120 L30 120 L26 132 L14 132 Z" fill="#080605"/>
+  <!-- smoke wisp (animated via opacity/translate in composer) -->
+  <g id="smoke-wisp">
+    <path d="M20 24 C14 14 26 8 20 -10" stroke="#D8CBB8" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.5"/>
+  </g>
+</svg>

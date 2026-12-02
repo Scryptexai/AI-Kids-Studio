@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 540" fill="none" preserveAspectRatio="xMidYMax slice">
+  <!-- TEMPLE GATE — L2 background architecture (candi-style split gate). -->
+  <g fill="#1A110C">
+    <!-- left pillar -->
+    <rect x="700" y="180" width="54" height="360"/>
+    <rect x="688" y="160" width="78" height="26"/>
+    <!-- right pillar -->
+    <rect x="1166" y="180" width="54" height="360"/>
+    <rect x="1154" y="160" width="78" height="26"/>
+    <!-- central finiament arch (split candi bentar) -->
+    <path d="M810 240 Q960 120 1110 240 L1110 300 Q960 240 810 300 Z"/>
+    <path d="M880 280 Q960 200 1040 280 L1040 330 Q960 270 880 330 Z"/>
+  </g>
+  <!-- faint moon behind gate -->
+  <circle cx="1500" cy="150" r="70" fill="#2a1c10" opacity="0.8"/>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 360" fill="none">
+  <!--
+    MODULAR PUPPET RIG — "lantern-bearer"
+    Hierarchy (pivots are explicit transform-origins):
+      root -> torso -> head / arms / legs
+    All silhouette fill: #080605 (foreground).
+    Visual anchors (#F4F0E8): white hair + glowing book.
+  -->
+  <defs>
+    <linearGradient id="rb-book-glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4F0E8"/>
+      <stop offset="1" stop-color="#C9C2B4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ===== ROOT (scene composer positions/scales this group) ===== -->
+  <g id="root">
+    <!-- ===== TORSO (breathing scale) ===== -->
+    <g id="torso">
+      <!-- torso silhouette: shoulders -> tapered waist -->
+      <path d="M70 120 Q100 108 130 120 L138 210 Q100 224 62 210 Z" fill="#080605"/>
+      <!-- white shirt (visual anchor: kind="shirt" optional; here the book is the anchor) -->
+      <!-- ===== HEAD (pivot at neck, tilt -8..+8deg) ===== -->
+      <g id="head" style="transform-origin: 100px 120px;">
+        <!-- neck -->
+        <rect x="94" y="104" width="12" height="20" rx="4" fill="#080605"/>
+        <!-- skull -->
+        <path d="M76 104 Q100 78 124 104 Q126 118 100 122 Q74 118 76 104 Z" fill="#080605"/>
+        <!-- white hair — VISUAL ANCHOR (kind="hair") -->
+        <path d="M74 102 Q70 74 100 66 Q130 74 126 102 Q118 92 100 92 Q82 92 74 102 Z" fill="#F4F0E8"/>
+        <!-- subtle strand sway for micro-animation target -->
+        <path id="hair-sway" d="M78 96 Q74 84 82 78" stroke="#F4F0E8" stroke-width="4" stroke-linecap="round" fill="none"/>
+      </g>
+
+      <!-- ===== ARM UPPER LEFT (pivot at shoulder 78,126) ===== -->
+      <g id="arm-upper-L" style="transform-origin: 78px 126px;">
+        <path d="M78 126 L62 182" stroke="#080605" stroke-width="14" stroke-linecap="round" fill="none"/>
+        <!-- ===== ARM LOWER LEFT (pivot at elbow 62,182) ===== -->
+        <g id="arm-lower-L" style="transform-origin: 62px 182px;">
+          <path d="M62 182 L50 232" stroke="#080605" stroke-width="12" stroke-linecap="round" fill="none"/>
+          <!-- hand -->
+          <circle cx="50" cy="234" r="7" fill="#080605"/>
+        </g>
+      </g>
+
+      <!-- ===== ARM UPPER RIGHT (pivot at shoulder 122,126) — holds the lantern ===== -->
+      <g id="arm-upper-R" style="transform-origin: 122px 126px;">
+        <path d="M122 126 L138 182" stroke="#080605" stroke-width="14" stroke-linecap="round" fill="none"/>
+        <!-- ===== ARM LOWER RIGHT (pivot at elbow 138,182) ===== -->
+        <g id="arm-lower-R" style="transform-origin: 138px 182px;">
+          <path d="M138 182 L150 232" stroke="#080605" stroke-width="12" stroke-linecap="round" fill="none"/>
+          <!-- hand + lantern rod -->
+          <circle cx="150" cy="234" r="7" fill="#080605"/>
+          <line x1="150" y1="227" x2="150" y2="258" stroke="#080605" stroke-width="3"/>
+        </g>
+      </g>
+
+      <!-- ===== LEG LEFT (pivot at hip 84,210) — slow walk cycle ===== -->
+      <g id="leg-L" style="transform-origin: 84px 210px;">
+        <path d="M84 210 L80 320" stroke="#080605" stroke-width="16" stroke-linecap="round" fill="none"/>
+        <path d="M76 318 L92 318 L90 330 L78 330 Z" fill="#080605"/>
+      </g>
+
+      <!-- ===== LEG RIGHT (pivot at hip 116,210) ===== -->
+      <g id="leg-R" style="transform-origin: 116px 210px;">
+        <path d="M116 210 L122 320" stroke="#080605" stroke-width="16" stroke-linecap="round" fill="none"/>
+        <path d="M112 318 L128 318 L126 330 L114 330 Z" fill="#080605"/>
+      </g>
+
+      <!-- ===== BOOK (visual anchor: kind="book") — held against chest ===== -->
+      <g id="book-anchor">
+        <rect x="86" y="160" width="28" height="36" rx="2" fill="url(#rb-book-glow)" stroke="#8f8a7c" stroke-width="1"/>
+        <line x1="100" y1="162" x2="100" y2="194" stroke="#8f8a7c" stroke-width="1.5"/>
+        <!-- page lines for readability at distance -->
+        <line x1="90" y1="170" x2="96" y2="170" stroke="#8f8a7c" stroke-width="1"/>
+        <line x1="104" y1="182" x2="110" y2="182" stroke="#8f8a7c" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>

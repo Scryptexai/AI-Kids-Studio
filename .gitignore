@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.remotion/
+*.log
+.DS_Store

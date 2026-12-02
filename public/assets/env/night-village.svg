@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 540" fill="none" preserveAspectRatio="xMidYMax slice">
+  <!-- NIGHT VILLAGE — L2 background, drawn at low contrast, 2px blur.
+       Layered rooftops receding toward the temple gate. -->
+  <g fill="#1A110C" opacity="0.9">
+    <!-- far roofs -->
+    <path d="M0 420 L120 340 L240 420 Z"/>
+    <path d="M180 440 L320 350 L460 440 Z"/>
+    <path d="M400 430 L560 330 L720 430 Z"/>
+    <!-- mid roofs -->
+    <path d="M620 460 L800 370 L980 460 Z"/>
+    <path d="M880 470 L1060 380 L1240 470 Z"/>
+    <path d="M1140 460 L1340 360 L1540 460 Z"/>
+    <path d="M1440 470 L1640 380 L1840 470 Z"/>
+    <path d="M1660 450 L1820 370 L1920 450 Z"/>
+  </g>
+  <!-- village huts -->
+  <g fill="#150E0A" opacity="0.85">
+    <rect x="80" y="420" width="60" height="70"/>
+    <rect x="380" y="430" width="54" height="60"/>
+    <rect x="700" y="460" width="60" height="40"/>
+    <rect x="1020" y="470" width="56" height="30"/>
+    <rect x="1400" y="460" width="60" height="40"/>
+    <rect x="1700" y="450" width="58" height="50"/>
+  </g>
+  <!-- distant lit windows (tiny amber dots, part of L1 ambience) -->
+  <g fill="#E07A22" opacity="0.6">
+    <rect x="100" y="450" width="6" height="8"/>
+    <rect x="410" y="455" width="6" height="8"/>
+    <rect x="1045" y="480" width="6" height="8"/>
+    <rect x="1730" y="470" width="6" height="8"/>
+  </g>
+</svg>

@@ -1,0 +1,162 @@
+{
+  "version": "1.0",
+  "title": "Wayang Shadow Studio — Test Scene 01",
+  "fps": 30,
+  "format": "1920x1080",
+  "assets": {
+    "characters": [
+      {
+        "id": "lantern-bearer",
+        "asset": "assets/rigs/lantern-bearer.svg",
+        "groups": {
+          "root": "root",
+          "torso": "torso",
+          "head": "head",
+          "armUpperL": "arm-upper-L",
+          "armLowerL": "arm-lower-L",
+          "armUpperR": "arm-upper-R",
+          "armLowerR": "arm-lower-R",
+          "legL": "leg-L",
+          "legR": "leg-R"
+        },
+        "anchors": ["hair", "book"],
+        "scale": 1
+      }
+    ],
+    "props": [
+      {
+        "id": "blencong-lantern",
+        "asset": "assets/props/blencong-lantern.svg",
+        "x": 0.5,
+        "y": 0.62,
+        "scale": 1,
+        "parallax": 1.0
+      },
+      {
+        "id": "incense-stick",
+        "asset": "assets/props/incense-stick.svg",
+        "x": 0.28,
+        "y": 0.68,
+        "scale": 1,
+        "parallax": 1.0
+      }
+    ],
+    "environments": [
+      {
+        "id": "night-village",
+        "asset": "assets/env/night-village.svg",
+        "x": 0.5,
+        "y": 0.85,
+        "scale": 1,
+        "parallax": 0.3
+      },
+      {
+        "id": "temple-gate",
+        "asset": "assets/env/temple-gate.svg",
+        "x": 0.5,
+        "y": 0.9,
+        "scale": 1,
+        "parallax": 0.3
+      },
+      {
+        "id": "foreground-branch",
+        "asset": "assets/env/foreground-branch.svg",
+        "x": 0.5,
+        "y": 0.98,
+        "scale": 1,
+        "parallax": 1.6
+      }
+    ]
+  },
+  "audio": {
+    "src": "audio/voiceover-test-01.mp3",
+    "offsetFrames": 0
+  },
+  "scenes": [
+    {
+      "id": "scene-01-lantern-bearer",
+      "name": "The Lantern Bearer Approaches",
+      "mood": "amberGlow",
+      "camera": "pushIn",
+      "characters": ["lantern-bearer"],
+      "elements": [
+        "blencong-lantern",
+        "incense-stick",
+        "night-village",
+        "temple-gate",
+        "foreground-branch"
+      ],
+      "layers": {
+        "L1_Backdrop": {
+          "elements": ["night-village"],
+          "blur": 0,
+          "parallax": 0.3,
+          "micro": ["flickerGlow", "dustMotes"]
+        },
+        "L2_Background": {
+          "elements": ["temple-gate"],
+          "blur": 2,
+          "parallax": 0.3,
+          "micro": ["swayCloth"]
+        },
+        "L3_Midground_Action": {
+          "elements": ["lantern-bearer", "blencong-lantern"],
+          "blur": 0,
+          "parallax": 1.0,
+          "micro": ["swayCloth", "flickerGlow"]
+        },
+        "L4_VFX_Lighting": {
+          "elements": ["incense-stick"],
+          "blur": 1,
+          "parallax": 1.0,
+          "micro": ["riseSmoke"]
+        },
+        "L5_Foreground_Framing": {
+          "elements": ["foreground-branch"],
+          "blur": 10,
+          "parallax": 1.6,
+          "micro": ["swayCloth"]
+        }
+      },
+      "anchors": [
+        {
+          "characterId": "lantern-bearer",
+          "kind": "hair",
+          "fromFrame": 0,
+          "toFrame": 450
+        },
+        {
+          "characterId": "lantern-bearer",
+          "kind": "book",
+          "fromFrame": 90,
+          "toFrame": 450
+        }
+      ],
+      "effects": {
+        "rackFocus": {
+          "fromLayer": "L2_Background",
+          "toLayer": "L3_Midground_Action",
+          "atFrame": 150
+        },
+        "lightCone": {
+          "x": 0.5,
+          "y": 0.62,
+          "spreadDeg": 26,
+          "intensity": 0.5
+        },
+        "castShadow": {
+          "elementId": "lantern-bearer",
+          "onWall": false
+        }
+      },
+      "subtitles": [
+        {
+          "atFrame": 30,
+          "text": "Di balik layar, sang penunggul lam menlangkah.",
+          "durationFrames": 90
+        }
+      ],
+      "durationInFrames": 450
+    }
+  ]
+}

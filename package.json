@@ -1,0 +1,26 @@
+{
+  "name": "wayang-shadow-studio",
+  "version": "0.1.0",
+  "description": "2D Wayang/Kelir silhouette puppetry animation pipeline (Remotion + modular SVG rigs + 5-layer 2.5D compositing)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio src/index.tsx --host 0.0.0.0 --port 3100",
+    "ensure:chromium": "node scripts/ensure-chromium.mjs",
+    "render": "node scripts/ensure-chromium.mjs && LD_LIBRARY_PATH=/tmp/al2023/lib FONTCONFIG_PATH=/tmp/fonts HOME=/tmp npx remotion render src/index.tsx wayang-studio out/wayang-studio.mp4",
+    "still": "node scripts/ensure-chromium.mjs && LD_LIBRARY_PATH=/tmp/al2023/lib FONTCONFIG_PATH=/tmp/fonts HOME=/tmp npx remotion still src/index.tsx wayang-studio out/test-frame.png --frame=120",
+    "validate:storyboard": "node scripts/validate-storyboard.mjs"
+  },
+  "dependencies": {
+    "@sparticuz/chromium": "^158.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.5.4"
+  }
+}
