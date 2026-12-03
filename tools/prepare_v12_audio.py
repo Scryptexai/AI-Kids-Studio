@@ -118,7 +118,6 @@ def build_mix(ep_id: str, vo: np.ndarray, shots: List[dict], events: List[dict],
     vpk = float(np.percentile(np.abs(v[np.abs(v) > 1e-4]), 99.5)) if np.any(np.abs(v) > 1e-4) else 0.3
 
     t = np.arange(n) / SR
-    r = np.random.default_rng(sum(map(ord, ep_id)) + 1200)
     bed = np.zeros((2, n))
     for k, f0 in enumerate((110.0, 164.81, 220.0, 261.63, 329.63)):
         lfo = 0.55 + 0.45 * np.sin(2 * np.pi * (0.12 + 0.03 * k) * t + k * 0.8)
