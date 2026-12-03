@@ -464,3 +464,318 @@ SCENE_META["KT-K1"] = {
     "cta": _CTA("k1"),
 }
 _BUILDERS["KT-K1"] = _build_k1
+
+
+# =============================================================================
+# KT-K2 — Sound horeg: desibel itu logaritmik
+# =============================================================================
+HOREG_S = 1.3
+HOUSE_P = (0.6, 0.0, -2.4)
+HOUSE_S = 1.7
+TRUCK_P = (-0.2, 0.0, 0.9)
+LED = ("#F472B6", "#22D3EE", "#A78BFA", "#FACC15")
+
+
+def _speaker_tower(pos: Vec, s: float = HOREG_S, yaw: float = 0.0, t: float = 0.0, rows: int = 4) -> Mesh:
+    """Speaker stack on the truck cargo bed (local truck frame), woofers facing +Z."""
+    parts = []
+    for i in range(4):
+        cx = -0.95 + 0.38 * i
+        for j in range(rows):
+            cyy = 1.44 + 0.36 * j
+            parts.append(bx(0.36, 0.34, 0.8, "#111827", pos=(cx, cyy, 0.0), bevel=0.012, rough=0.6))
+            push = 0.025 * math.sin(t * 22.0 + i + j)
+            parts.append(cy(0.135, 0.12, 0.03, "#374151", pos=(cx, cyy, 0.41 + push), rot=(PI / 2, 0, 0), seg=16))
+            parts.append(sp(0.04, "#9CA3AF", (cx, cyy, 0.43 + push), sub=1))
+    for j in range(rows + 1):
+        parts.append(bx(1.54, 0.025, 0.82, LED[(j + int(t * 6)) % 4], pos=(-0.38, 1.27 + 0.36 * j, 0.0), emit=3.2, bevel=0.002))
+    parts += [cy(0.05, 0.12, 0.16, "#E5E7EB", pos=(-0.95 + 0.38 * i, 1.35 + 0.36 * rows, 0.3), rot=(PI / 2, 0, 0), seg=12) for i in range(4)]
+    return M(parts).transformed(pos=pos, rot=(0.0, yaw, 0.0), scale=s)
+
+
+def _horeg(reg: SceneObjectRegistry, t: float, pos: Vec = TRUCK_P, spin: float = 0.0, rows: int = 4) -> None:
+    reg.add("horeg_truck", _truck(pos, s=HOREG_S, cab="#7C3AED", box="#1F2937", spin=spin))
+    reg.add("speaker_tower", _speaker_tower(pos, t=t, rows=rows))
+
+
+def _roof_tiles(t: float, amp: float = 1.0, slip: float = 0.0, house_p: Vec = HOUSE_P, s: float = HOUSE_S) -> Mesh:
+    x, y, z = house_p
+    ang = 0.62
+    c0 = (x, y + 1.22 * s, z + 0.34 * s)
+    d = (0.0, -math.sin(ang), math.cos(ang))
+    n = (0.0, math.cos(ang), math.sin(ang))
+    parts = []
+    for i in range(8):
+        for j in range(4):
+            a = -0.82 * s + 0.234 * s * i
+            b = -0.32 * s + 0.21 * s * j
+            jit = amp * 0.03 * math.sin(t * 25.0 + i * 1.3 + j * 2.1)
+            off = 0.055 * s + jit
+            if slip and i == 5 and j == 2:
+                b += slip * 0.5
+                off += slip * 0.05
+            col = "#C2410C" if (i + j) % 2 else "#B45309"
+            parts.append(bx(0.22 * s, 0.035 * s, 0.2 * s, col, pos=(c0[0] + a, c0[1] + b * d[1] + off * n[1], c0[2] + b * d[2] + off * n[2]),
+                            rot=(ang + 0.1 * jit * 8, 0.0, 0.05 * jit * 8), bevel=0.006))
+    return M(parts)
+
+
+def _village(reg: SceneObjectRegistry, t: float, tiles: bool = True, amp: float = 1.0) -> None:
+    reg.add("village_road", M(ground("#1C1917"), bx(26.0, 0.02, 3.4, "#3F3F46", pos=(0, 0.01, 0.9), rough=0.8)))
+    reg.add("house_front", _house(HOUSE_P, "#FDE68A", "#9A3412", s=HOUSE_S, lit=1.0))
+    reg.add("house_row", M(_house((-3.4, 0.0, -2.7), "#BFDBFE", "#7C2D12", s=1.5, lit=0.7), _house((4.4, 0.0, -2.7), "#FBCFE8", "#7C2D12", s=1.5, lit=0.5)))
+    reg.add("bunting_flags", M(tb([(-6 + 0.5 * k, 3.6 - 0.25 * math.sin(PI * k / 24), 2.6) for k in range(25)], 0.01, "#E5E7EB"),
+                               *[cy(0.09, 0.0, 0.2, "#DC2626" if k % 2 else "#F8FAFC", pos=(-5.75 + 0.5 * k, 3.45 - 0.25 * math.sin(PI * (k + 0.5) / 24), 2.6), rot=(PI, 0, 0), seg=3) for k in range(24)]))
+    if tiles:
+        reg.add("roof_tiles_shaking", _roof_tiles(t, amp))
+
+
+def _gapura(pos: Vec = (2.6, 0.0, 0.9), crack: float = 0.0) -> Mesh:
+    x, y, z = pos
+    parts = []
+    for dz in (-2.0, 2.0):
+        for k in range(6):
+            parts.append(bx(0.42, 0.5, 0.42, "#DC2626" if k % 2 else "#F8FAFC", pos=(x, y + 0.25 + 0.5 * k, z + dz), bevel=0.01))
+        parts.append(cy(0.0, 0.28, 0.35, "#FACC15", pos=(x, y + 3.25, z + dz), rot=(PI, 0, 0), seg=4))
+    parts.append(bx(0.5, 0.4, 4.6, "#B91C1C", pos=(x, y + 3.2, z)))
+    parts.append(bx(0.52, 0.12, 4.7, "#FACC15", pos=(x, y + 3.45, z), emit=0.4))
+    return M(parts)
+
+
+def _ear(reg: SceneObjectRegistry, t: float, dmg: float = 0.0) -> None:
+    reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 2.6, 0.03, "#F472B6", emit=1.0)))
+    reg.add("outer_ear", M(tb([(-1.9, 1.0 + 0.75 * math.sin(a), 0.75 * math.cos(a) * 0.5) for a in [PI * (0.15 + 1.3 * k / 20) for k in range(21)]], 0.12, "#F2C7A5"),
+                           sp(1.0, "#E7B08A", (0, 0, 0), sub=2).transformed(scale=(0.15, 0.3, 0.3), pos=(-1.75, 0.75, 0.0))))
+    reg.add("ear_canal", cy(0.16, 0.13, 1.2, "#FDA4AF", pos=(-1.1, 1.0, 0.0), rot=(0, 0, PI / 2), seg=18, alpha=0.55))
+    reg.add("eardrum", M(cy(0.2, 0.2, 0.02, "#FB7185", pos=(-0.48 + 0.03 * math.sin(t * 30), 1.0, 0.0), rot=(0, 0, PI / 2 + 0.2), seg=22, emit=0.6 + 1.5 * dmg),
+                         *[sp(0.05, "#F8FAFC", (-0.3 + 0.13 * k, 1.05 + 0.04 * k, 0.0)) for k in range(3)]))
+    pts = [(0.55 + (0.42 - 0.035 * k) * math.cos(k * 0.45), 1.0 + (0.42 - 0.035 * k) * math.sin(k * 0.45), 0.0) for k in range(11)]
+    reg.add("cochlea_spiral", M(tb(pts, 0.07, "#F9A8D4", emit=0.4), tb([(0.2, 1.05, 0), (0.55, 1.42, 0)], 0.05, "#F9A8D4")))
+    hair = []
+    for k in range(12):
+        bend = dmg * (0.6 if k % 3 else 1.0)
+        bx0 = -0.35 + 0.08 * k
+        hair.append(tb([(bx0, 0.2, 0.8), (bx0 + 0.08 * bend, 0.42, 0.8), (bx0 + 0.18 * bend, 0.55 - 0.15 * bend, 0.8)], 0.012, "#EF4444" if bend > 0.5 and k % 3 == 0 else "#86EFAC", emit=2.0))
+    hair.append(bx(1.1, 0.06, 0.2, "#F472B6", pos=(0.1, 0.18, 0.8)))
+    reg.add("hair_cells", M(hair))
+
+
+def _db_dial(c: Vec, val: float, r: float = 0.9) -> Mesh:
+    """Semi-circular dB meter 30..140 dB; val in dB."""
+    x, y, z = c
+    parts = [cy(r * 1.1, r * 1.1, 0.06, "#0F172A", pos=(x, y, z - 0.04), rot=(PI / 2, 0, 0), seg=32)]
+    for k in range(22):
+        db = 30 + 5 * k
+        a = PI * (1 - (db - 30) / 110)
+        col = "#22C55E" if db <= 85 else ("#FACC15" if db <= 100 else "#EF4444")
+        parts.append(bx(0.13 * r, 0.05, 0.03, col, pos=(x + 0.9 * r * math.cos(a), y + 0.9 * r * math.sin(a), z), rot=(0, 0, a), emit=2.4))
+    a = PI * (1 - (max(30.0, min(140.0, val)) - 30) / 110)
+    parts.append(tb([(x, y, z + 0.04), (x + 0.8 * r * math.cos(a), y + 0.8 * r * math.sin(a), z + 0.04)], 0.025, "#F8FAFC", emit=2.0))
+    parts.append(sp(0.06, "#F8FAFC", (x, y, z + 0.04), emit=1.0))
+    return M(parts)
+
+
+def _build_k2(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
+    t = p * 2.0
+    u = ease(p)
+    if scene == "horeg_hook":
+        _village(reg, t)
+        _horeg(reg, t)
+        reg.add("sound_wave_rings", M(_waves_xy((-0.6, 2.6, 1.6), t, 5, 0.3, 2.6, "#F472B6"), _waves_xy((0.4, 2.0, 1.6), t + 0.3, 4, 0.3, 2.0, "#22D3EE")))
+        reg.add("dust_from_roof", M([sp(0.03, "#D6D3D1", (HOUSE_P[0] - 1.2 + 0.25 * k, 2.2 - 1.2 * ((t * 1.5 + k * 0.13) % 1.0), -1.1), alpha=0.8) for k in range(10)]))
+        return (3.4, 0.5, 5.2), (0.2, 2.1, -0.6), 52.0
+
+    if scene == "window_buzz":
+        _village(reg, t)
+        wx, wy, wz = HOUSE_P[0] + 0.55 * HOUSE_S, 0.6 * HOUSE_S, HOUSE_P[2] + 0.68 * HOUSE_S
+        reg.add("window_glass_rattle", M(*[bx(0.2, 0.42, 0.015, "#7DD3FC", pos=(wx - 0.11 + 0.22 * k + 0.012 * math.sin(t * 40 + k), wy, wz + 0.02), alpha=0.6, emit=0.8) for k in range(2)],
+                                         bx(0.5, 0.05, 0.05, "#78350F", pos=(wx, wy + 0.24, wz + 0.02)), bx(0.5, 0.05, 0.05, "#78350F", pos=(wx, wy - 0.24, wz + 0.02))))
+        reg.add("vibration_lines", M(*[tb([(wx + sx * (0.3 + 0.06 * k), wy - 0.2 + 0.4 * j / 6 + 0.0, wz + 0.05 + 0.04 * math.sin(j * 2 + t * 30)) for j in range(7)], 0.008, "#F472B6", emit=3.0)
+                                       for sx in (-1, 1) for k in range(3)]))
+        reg.add("sound_wave_rings", _waves_xy((wx, wy, wz + 1.6), t, 5, 0.2, 1.4, "#F472B6"))
+        return (wx + 0.3, wy + 0.1, wz + 1.9), (wx, wy, wz), 44.0
+
+    if scene == "tower_tall":
+        _village(reg, t, tiles=False)
+        _horeg(reg, t)
+        top = 2.7 * HOREG_S
+        reg.add("height_compare_house", M(bx(0.06, top, 0.06, "#F472B6", pos=(1.6, top / 2, 1.6), emit=2.6), bx(0.06, 2.1 * HOUSE_S * 0.62, 0.06, "#22D3EE", pos=(1.9, 0.65 * HOUSE_S, 1.6), emit=2.6),
+                                          tb([(1.45, top, 1.6), (1.75, top, 1.6)], 0.03, "#F472B6", emit=3.0)))
+        reg.add("led_light_beams", M(*[tb([(-0.6 + 0.4 * k, top, 0.9), (-0.6 + 0.4 * k + 1.2 * math.sin(t * 2 + k), top + 3.0, 0.9 + 0.8 * math.cos(t * 2 + k))], 0.04, LED[k % 4], emit=3.0, alpha=0.55) for k in range(4)]))
+        return (2.4, 0.4, 5.6), (-0.2, 2.2, 0.8), 52.0
+
+    if scene == "versus":
+        left = M(person((-0.15, 0.0, 0.0), 0.3, 0.6, role="civilian_m", jacket="#7C3AED", wave=1.0, t=t), person((0.2, 0.0, 0.1), -0.3, 0.55, role="civilian_f", jacket="#DB2777", wave=1.0, t=t + 0.4))
+        right = M(person((0.0, 0.0, 0.0), 0.0, 0.62, role="civilian_f", jacket="#0EA5E9", startled=1.0, t=t), stop_ring((0.0, 1.15, 0.2), 0.16))
+        return _versus(reg, p, "k2", left, right)
+
+    if scene == "crowd_dance":
+        _village(reg, t, tiles=False)
+        _horeg(reg, t, pos=(-0.6, 0.0, -0.2))
+        reg.add("dancing_crowd", M(*[person((-2.4 + 0.7 * (k % 7), 0.0, 1.5 + 0.6 * (k // 7)), PI * 0.9 + 0.3 * math.sin(k), 0.95, role="civilian_f" if k % 3 == 0 else "civilian_m",
+                                            jacket=("#F59E0B", "#22C55E", "#0EA5E9", "#DB2777", "#EF4444")[k % 5], wave=0.5 + 0.5 * math.sin(t * 6 + k), t=t + k * 0.2) for k in range(12)]))
+        reg.add("confetti", M([bx(0.05, 0.05, 0.005, LED[k % 4], pos=(-2.5 + 0.37 * (k % 14), 3.4 - 2.8 * ((t * 0.7 + k * 0.071) % 1.0), 1.2 + 0.4 * (k % 3)), rot=(k, t * 5 + k, 0), emit=2.0) for k in range(42)]))
+        return (1.4, 1.6, 6.4), (-0.6, 1.3, 0.8), 52.0
+
+    if scene == "economy":
+        reg.add("village_road", M(ground("#1C1917"), bx(26.0, 0.02, 3.4, "#3F3F46", pos=(0, 0.01, 0.9), rough=0.8)))
+        reg.add("food_carts", M(*[M(bx(1.0, 0.7, 0.6, c, pos=(x, 0.55, -0.6)), *[cy(0.2, 0.2, 0.05, "#111827", pos=(x + dx, 0.2, -0.28), rot=(PI / 2, 0, 0), seg=14) for dx in (-0.35, 0.35)],
+                                    cy(0.7, 0.0, 0.3, "#F8FAFC" if k else "#FACC15", pos=(x, 1.9, -0.6), seg=12), cy(0.02, 0.02, 1.0, "#78350F", pos=(x, 1.35, -0.6), seg=6),
+                                    smoke((x, 1.0, -0.6), 0.4, 4, "#E5E7EB", 0.5)) for k, (x, c) in enumerate(((-2.0, "#0EA5E9"), (0.0, "#16A34A")))]))
+        reg.add("sound_crew", M(person((1.6, 0.0, 0.4), -0.6, 1.0, role="engineer", jacket="#111827", t=t), person((2.3, 0.0, 0.0), -1.2, 1.0, role="engineer", jacket="#111827", point=0.6, t=t)))
+        reg.add("rental_amp_racks", M(*[bx(0.5, 0.18, 0.4, "#1F2937", pos=(2.0, 0.09 + 0.2 * k, -0.9), bevel=0.01) for k in range(5)],
+                                      *[bx(0.4, 0.02, 0.01, LED[k % 4], pos=(2.0, 0.12 + 0.2 * k, -0.69), emit=3.0) for k in range(5)]))
+        reg.add("cash_flow_arrows", M(*[arrow((-2.0 + 2.0 * k, 2.4, -0.3), (-1.0 + 2.0 * k, 2.7, -0.3), "#22C55E", 0.04, 2.6) for k in range(2)],
+                                      *[_coins((-1.5 + 2.0 * k + 0.6 * u, 2.6, -0.3), 2, 0.09) for k in range(2)]))
+        return (0.2, 1.8, 5.6), (0.1, 1.2, -0.3), 48.0
+
+    if scene == "community":
+        reg.add("village_road", M(ground("#1C1917"), bx(26.0, 0.02, 3.4, "#3F3F46", pos=(0, 0.01, 0.9), rough=0.8)))
+        reg.add("community_group", M(*[person((-1.8 + 0.6 * k, 0.0, 0.6 + 0.35 * (k % 2)), 0.1 * math.sin(k), 0.98, role="civilian_m" if k % 3 else "civilian_f",
+                                              jacket="#111827" if k % 2 else "#7C3AED", walk=t * 0.8, t=t + k * 0.3) for k in range(7)]))
+        reg.add("protest_boards", M(*[M(cy(0.015, 0.015, 0.9, "#78350F", pos=(-1.6 + 1.2 * k, 1.75, 0.75), seg=6), bx(0.7, 0.42, 0.03, "#F8FAFC", pos=(-1.6 + 1.2 * k, 2.3, 0.75), emit=0.6),
+                                        _xmark((-1.6 + 1.2 * k, 2.3, 0.78), 0.12) if k != 1 else check_mark((-1.6 + 1.2 * k, 2.3, 0.78), 0.14)) for k in range(3)]))
+        reg.add("small_speaker_cart", M(bx(0.9, 0.5, 0.6, "#1F2937", pos=(2.4, 0.45, 0.2)), *[cy(0.14, 0.14, 0.03, "#374151", pos=(2.2 + 0.4 * k, 0.5, 0.52), rot=(PI / 2, 0, 0), seg=14) for k in range(2)],
+                                        *[cy(0.12, 0.12, 0.06, "#111827", pos=(2.4 + dx, 0.12, 0.52), rot=(PI / 2, 0, 0), seg=12) for dx in (-0.3, 0.3)]))
+        return (1.0, 1.2, 5.4), (0.2, 1.4, 0.4), 50.0
+
+    if scene == "ear_cut":
+        _ear(reg, t, 0.0)
+        reg.add("ear_sound_waves", _sine(-3.2, -1.9, 1.0, 0.0, 0.15, 0.4, -t * 10, "#F472B6", 0.025))
+        return (-0.4, 1.4, 3.6), (-0.6, 0.9, 0.0), 46.0
+
+    if scene == "db_meter":
+        reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 2.4, 0.03, "#22C55E", emit=1.0)))
+        val = 85.0 + 50.0 * u
+        reg.add("db_meter_dial", _db_dial((0.0, 1.3, 0.0), val))
+        reg.add("number_85", M(_number((-1.25, 0.25, 0.3), "85", 0.36, "#22C55E"), bx(0.9, 0.5, 0.05, "#14532D", pos=(-1.25, 0.25, 0.22))))
+        reg.add("clock_8h", _clock((1.35, 0.45, 0.3), 8 / 12, 0.36, "#22C55E"))
+        reg.add("number_135", M(_number((0.0, 2.55, 0.0), "135", 0.4, "#EF4444"), sp(0.3, "#EF4444", (0.9, 2.55, -0.1), emit=1.5 * u, alpha=0.3)))
+        return (0.0, 1.4, 4.8), (0.0, 1.3, 0.0), 44.0
+
+    if scene == "gapura_hit":
+        reg.add("village_road", M(ground("#1C1917"), bx(26.0, 0.02, 5.0, "#3F3F46", pos=(0, 0.01, 0.9), rough=0.8)))
+        x = -1.8 + 1.2 * u
+        reg.add("gapura_gate", _gapura((1.6, 0.0, 0.9)))
+        _horeg(reg, t, pos=(x, 0.0, 0.9), spin=-t * 2)
+        hit = (1.25, 3.25, 0.9)
+        reg.add("gapura_impact", M(*[tb([hit, (hit[0] - 0.35 * math.cos(a) * u, hit[1] + 0.35 * math.sin(a) * u, hit[2] + 0.3 * math.cos(a * 2))], 0.02, "#FDE047", emit=4.0) for a in [k * 0.9 for k in range(7)]],
+                                   *[tb([(1.35, 3.1, z), (1.38, 3.3, z + 0.1), (1.35, 3.42, z)], 0.012, "#0A0A0A") for z in (0.3, 0.9, 1.4)]))
+        reg.add("memorial_flowers", M(*[_flower((2.2, 0.0, -1.6 + 0.25 * k), 1.0) for k in range(3)], bx(0.9, 0.04, 0.3, "#78716C", pos=(2.2, 0.02, -1.35))))
+        reg.add("warning_cone_line", M(*[cy(0.12, 0.0, 0.35, "#F97316", pos=(0.4, 0.18, -1.2 + 0.7 * k), seg=10) for k in range(4)]))
+        return (4.6, 1.0, 5.2), (0.6, 2.4, 0.6), 50.0
+
+    if scene == "city_rules":
+        reg.add("village_road", M(ground("#1C1917"), bx(26.0, 0.02, 3.4, "#3F3F46", pos=(0, 0.01, 0.9), rough=0.8)))
+        reg.add("rule_board_ban", M(cy(0.04, 0.04, 2.0, "#94A3B8", pos=(-1.4, 1.0, 0.0), seg=8), cy(0.55, 0.55, 0.06, "#F8FAFC", pos=(-1.4, 2.3, 0.0), rot=(PI / 2, 0, 0), seg=28),
+                                    stop_ring((-1.4, 2.3, 0.05), 0.42), _speaker_tower((-1.62, 1.95, 0.02), 0.22, rows=2)))
+        reg.add("rule_board_limit_100", M(cy(0.04, 0.04, 2.0, "#94A3B8", pos=(1.4, 1.0, 0.0), seg=8), cy(0.55, 0.55, 0.06, "#F8FAFC", pos=(1.4, 2.3, 0.0), rot=(PI / 2, 0, 0), seg=28),
+                                          ring_xy((1.4, 2.3, 0.05), 0.48, 0.05, "#F59E0B", emit=2.6), _number((1.4, 2.3, 0.06), "100", 0.26, "#0F172A")))
+        reg.add("city_gate_pillars", M(*[bx(0.35, 1.4, 0.35, "#57534E", pos=(x, 0.7, -1.6)) for x in (-2.6, -0.4, 0.4, 2.6)],
+                                       bx(2.6, 0.2, 0.3, "#0F766E", pos=(-1.5, 1.5, -1.6)), bx(2.6, 0.2, 0.3, "#1D4ED8", pos=(1.5, 1.5, -1.6))))
+        reg.add("rule_divider", M(bx(0.04, 3.0, 0.04, "#FACC15", pos=(0.0, 1.5, 0.3), emit=2.0), question_mark((0.0, 3.0, 0.3), 0.3)))
+        return (0.0, 1.8, 5.4), (0.0, 1.8, 0.0), 46.0
+
+    if scene == "log_ruler":
+        reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 2.6, 0.03, "#A78BFA", emit=1.0)))
+        reg.add("linear_ruler", M(bx(4.0, 0.12, 0.2, "#334155", pos=(0.0, 1.9, 0.0)), *[bx(0.025, 0.2, 0.05, "#CBD5E1", pos=(-1.9 + 0.38 * k, 2.06, 0.08), emit=1.0) for k in range(11)]))
+        reg.add("log_ruler", M(bx(4.0, 0.12, 0.2, "#4C1D95", pos=(0.0, 0.9, 0.0)), *[bx(0.025, 0.2, 0.05, "#C4B5FD", pos=(-1.9 + 3.8 * math.log10(1 + 9 * k / 10), 1.06, 0.08), emit=1.6) for k in range(11)]))
+        reg.add("db_mini_meter", _db_dial((1.5, 2.7, 0.0), 85 + 50 * u, 0.4))
+        reg.add("ruler_question", question_mark((-1.6, 2.5, 0.0), 0.36))
+        return (0.0, 1.7, 5.0), (0.0, 1.6, 0.0), 44.0
+
+    if scene == "energy_x10":
+        reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 2.8, 0.03, "#A78BFA", emit=1.0)))
+        steps = max(1, 1 + int(3 * u))
+        reg.add("energy_cubes_x10", M(*[bx(0.12 * (10 ** (k / 3.0)), 0.12 * (10 ** (k / 3.0)), 0.12 * (10 ** (k / 3.0)), ("#22C55E", "#FACC15", "#F97316", "#EF4444")[k],
+                                          pos=(-2.0 + 0.4 * k + 0.25 * k * k, 0.06 * (10 ** (k / 3.0)) + 0.06 * k, 0.0), emit=1.0) for k in range(steps)]))
+        reg.add("db_step_stairs", M(*[bx(1.0, 0.1 + 0.15 * k, 0.6, "#334155", pos=(-2.0 + 1.0 * k, 0.05 + 0.075 * k, 1.0)) for k in range(4)],
+                                    *[_plus((-2.2 + 1.0 * k, 0.5 + 0.15 * k, 1.32), 0.12, "#A78BFA") for k in range(4)]))
+        reg.add("times_10_label", M(_times((0.2, 2.2, 0.0), 0.4), _number((0.65, 2.2, 0.0), "10", 0.4, "#FACC15")))
+        return (0.0, 1.6, 5.6), (-0.2, 1.0, 0.3), 46.0
+
+    if scene == "energy_100k":
+        reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 3.0, 0.03, "#EF4444", emit=1.0)))
+        g = 0.4 + 1.6 * u
+        reg.add("energy_giant_block", M(bx(g, g, g, "#EF4444", pos=(0.9, g / 2, -0.4), emit=1.2, alpha=0.85), *[ring_xz((0.9, 0.03, -0.4), g * 0.75 + 0.15 * k, 0.02, "#F87171", emit=2.4) for k in range(3)]))
+        reg.add("energy_tiny_cube", M(bx(0.06, 0.06, 0.06, "#22C55E", pos=(-1.2, 0.33, 0.4), emit=2.5), _plinth_mini((-1.2, 0.0, 0.4), "#14532D"), _number((-1.2, 0.75, 0.4), "85", 0.22, "#22C55E")))
+        reg.add("number_100000", M(_number((0.3, 2.6 + 0.2 * u, 0.4), "100000", 0.34, "#FACC15"), _times((-0.9, 2.6 + 0.2 * u, 0.4), 0.34)))
+        reg.add("number_135_tag", _number((0.9, g + 0.35, 0.3), "135", 0.26, "#F8FAFC"))
+        return (0.0, 1.6, 6.2), (0.0, 1.3, 0.0), 46.0
+
+    if scene == "halving":
+        reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 2.6, 0.03, "#FACC15", emit=1.0)))
+        reg.add("clock_pies_halving", M(_clock((-1.6, 1.3, 0.0), 8 / 12, 0.48, "#22C55E"), _clock((0.0, 1.3, 0.0), 4 / 12, 0.42, "#FACC15"), _clock((1.5, 1.3, 0.0), 2 / 12 * (1.0 if u > 0.4 else 2.0), 0.36, "#EF4444")))
+        reg.add("plus3_arrows", M(*[M(arrow((-1.05 + 1.5 * k, 1.95, 0.0), (-0.55 + 1.5 * k, 1.95, 0.0), "#F472B6", 0.035, 2.8), _plus((-0.9 + 1.5 * k, 2.3, 0.0), 0.12, "#F472B6"),
+                                      _number((-0.7 + 1.5 * k, 2.3, 0.0), "3", 0.2, "#F472B6")) for k in range(2)]))
+        reg.add("hours_bars", M(_bar((-1.6, 0.0, 0.5), 0.6, "#22C55E", 0.25), _bar((0.0, 0.0, 0.5), 0.3, "#FACC15", 0.25), _bar((1.5, 0.0, 0.5), 0.15, "#EF4444", 0.25)))
+        return (0.0, 1.4, 5.0), (0.0, 1.2, 0.0), 44.0
+
+    if scene == "safe_15":
+        reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 2.4, 0.03, "#EF4444", emit=1.0)))
+        reg.add("clock_15_min", _clock((-0.6, 1.4, 0.0), 0.25 * (0.3 + 0.7 * u), 0.7, "#EF4444"))
+        reg.add("number_100_db", M(_number((1.2, 1.9, 0.0), "100", 0.34, "#FACC15"), bx(1.3, 0.55, 0.05, "#1C1917", pos=(1.2, 1.9, -0.06))))
+        reg.add("number_15", M(_number((1.2, 1.1, 0.0), "15", 0.34, "#EF4444"), bx(1.0, 0.55, 0.05, "#1C1917", pos=(1.2, 1.1, -0.06))))
+        reg.add("ear_warning_icon", M(sp(1.0, "#F2C7A5", (0, 0, 0), sub=2).transformed(scale=(0.12, 0.25, 0.08), pos=(-0.6, 0.35, 0.3)),
+                                      tb([(-0.9, 0.05, 0.3), (-0.3, 0.05, 0.3), (-0.6, 0.62, 0.3), (-0.9, 0.05, 0.3)], 0.025, "#FACC15", emit=2.8)))
+        return (0.2, 1.3, 4.4), (0.2, 1.2, 0.0), 44.0
+
+    if scene == "bass_wave":
+        _village(reg, t, amp=0.6)
+        _horeg(reg, t, pos=(-3.4, 0.0, 0.9))
+        reg.add("bass_sine_wave", _sine(-2.4, 4.6, 1.8, 0.2, 0.35, 3.5, -t * 8, "#F472B6", 0.06))
+        reg.add("wavelength_bracket", M(tb([(-0.5, 2.5, 0.2), (-0.5, 2.7, 0.2), (3.0, 2.7, 0.2), (3.0, 2.5, 0.2)], 0.025, "#FACC15", emit=3.0),
+                                        _number((1.25, 3.1, 0.2), "7", 0.34, "#FACC15"), _number((0.75, 3.1, 0.2), "3", 0.34, "#FACC15"), _minus((1.0, 3.1, 0.2), 0.14, "#FACC15")))
+        return (0.6, 1.6, 7.6), (0.4, 1.8, -0.4), 52.0
+
+    if scene == "tile_resonance":
+        _village(reg, t, tiles=False)
+        reg.add("roof_tile_rows", _roof_tiles(t, 2.0, slip=u))
+        reg.add("resonance_arcs", M(*[tb([(HOUSE_P[0] - 1.5 + 3.0 * j / 16, 2.3 + 0.12 * math.sin(j * 0.8 + t * 20) * (1 + k), -1.1 + 0.3 * k) for j in range(17)], 0.012, "#F472B6", emit=2.8, alpha=0.8) for k in range(3)]))
+        reg.add("roof_battens", M(*[bx(3.3, 0.04, 0.04, "#78350F", pos=(HOUSE_P[0], 1.22 * HOUSE_S + 0.12 - 0.17 * k, HOUSE_P[2] + 0.34 * HOUSE_S + 0.24 * k)) for k in range(3)]))
+        reg.add("tile_dust", M([sp(0.035, "#E7E5E4", (HOUSE_P[0] + 0.3 + 0.1 * math.sin(k), 2.0 - 1.9 * ((t + k * 0.11) % 1.0), -0.8 + 0.05 * k), alpha=0.8) for k in range(9)]))
+        return (HOUSE_P[0] + 1.6, 2.8, 1.2), (HOUSE_P[0], 2.0, -1.6), 46.0
+
+    if scene == "distance":
+        reg.add("village_road", M(ground("#1C1917"), bx(26.0, 0.02, 3.4, "#3F3F46", pos=(0, 0.01, 0.9), rough=0.8)))
+        _horeg(reg, t, pos=(-0.6, 0.0, 0.0))
+        reg.add("distance_rings", M(*[ring_xz((0, 0.04, 0), r, 0.05, c, emit=2.6, n=48) for r, c in ((1.5, "#EF4444"), (3.2, "#F97316"), (5.0, "#22C55E"))]))
+        reg.add("number_10m", M(_number((1.5, 0.5, 0.4), "10", 0.4, "#EF4444"), _number((1.5, 1.2, 0.4), "100", 0.3, "#F8FAFC")))
+        reg.add("number_40m", M(_number((5.0, 0.5, 0.4), "40", 0.4, "#22C55E"), _number((5.0, 1.2, 0.4), "80", 0.3, "#F8FAFC")))
+        reg.add("listeners_near_far", M(person((1.8, 0.0, -0.9), -1.4, 1.0, role="civilian_f", jacket="#DB2777", startled=0.8, t=t), person((5.3, 0.0, -0.6), -1.4, 1.0, role="civilian_m", jacket="#0EA5E9", t=t)))
+        return (2.2, 7.5, 6.5), (2.2, 0.0, 0.0), 50.0
+
+    if scene == "poll":
+        left = M(stop_ring((0.0, 0.5, 0.15), 0.3), _speaker_tower((-0.2, -0.3, -0.1), 0.25, rows=2))
+        right = _db_dial((0.0, 0.35, 0.0), 70 + 30 * p, 0.38)
+        return poll_stage(reg, p, ("poll_plinth_larang", "poll_plinth_atur_db"), left, right)
+
+    if scene == "cta":
+        return cta_stage(reg, p, "k2")
+    raise KeyError(scene)
+
+
+SCENE_META["KT-K2"] = {
+    "horeg_hook": _m("hook_danger", ["speaker_tower", "roof_tiles_shaking", "sound_wave_rings", "house_front"], (0.6, 2.6, -1.0)),
+    "window_buzz": _m("story_detail", ["window_glass_rattle", "vibration_lines", "sound_wave_rings"], (HOUSE_P[0] + 0.55 * HOUSE_S, 0.6 * HOUSE_S, -1.2)),
+    "tower_tall": _m("story_wide", ["speaker_tower", "horeg_truck", "height_compare_house", "house_front"], (-0.6, 3.0, 0.9)),
+    "versus": _m("rising_threat", ["versus_plinth_pro_k2", "versus_plinth_kontra_k2", "balance_scale_k2", "versus_question_k2"], (0.0, 1.9, 0.3)),
+    "crowd_dance": _m("story_wide", ["dancing_crowd", "confetti", "speaker_tower"], (-0.5, 1.4, 1.6)),
+    "economy": _m("story_detail", ["food_carts", "sound_crew", "rental_amp_racks", "cash_flow_arrows"], (0.0, 2.5, -0.3)),
+    "community": _m("story_detail", ["community_group", "protest_boards", "small_speaker_cart"], (-0.4, 2.3, 0.75)),
+    "ear_cut": _m("reveal_cutaway", ["outer_ear", "ear_canal", "eardrum", "cochlea_spiral", "hair_cells"], (-0.48, 1.0, 0.0)),
+    "db_meter": _m("reveal_detail", ["db_meter_dial", "number_85", "clock_8h", "number_135"], (0.0, 1.3, 0.0)),
+    "gapura_hit": _m("fail_gapura", ["gapura_gate", "speaker_tower", "gapura_impact", "memorial_flowers"], (1.25, 3.25, 0.9)),
+    "city_rules": _m("story_detail", ["rule_board_ban", "rule_board_limit_100", "city_gate_pillars", "rule_divider"], (1.4, 2.3, 0.0)),
+    "log_ruler": _m("reveal_cutaway", ["linear_ruler", "log_ruler", "db_mini_meter", "ruler_question"], (0.0, 1.0, 0.1)),
+    "energy_x10": _m("reveal_detail", ["energy_cubes_x10", "db_step_stairs", "times_10_label"], (0.5, 1.0, 0.0)),
+    "energy_100k": _m("reveal_detail", ["energy_giant_block", "energy_tiny_cube", "number_100000"], (0.3, 2.6, 0.4)),
+    "halving": _m("reveal_detail", ["clock_pies_halving", "plus3_arrows", "hours_bars"], (0.0, 1.3, 0.0)),
+    "safe_15": _m("fail_safe_time", ["clock_15_min", "number_100_db", "number_15", "ear_warning_icon"], (-0.6, 1.4, 0.0)),
+    "bass_wave": _m("reveal_detail", ["bass_sine_wave", "wavelength_bracket", "house_front", "speaker_tower"], (1.25, 2.7, 0.2)),
+    "tile_resonance": _m("fail_resonance", ["roof_tile_rows", "resonance_arcs", "roof_battens", "tile_dust"], (HOUSE_P[0], 2.1, -1.4)),
+    "distance": _m("boundary_check", ["distance_rings", "number_10m", "number_40m", "speaker_tower", "listeners_near_far"], (3.2, 0.5, 0.4)),
+    "poll": _m("ab_poll_stage", ["poll_plinth_larang", "poll_plinth_atur_db"], (0.0, 0.8, 0.0)),
+    "cta": _CTA("k2"),
+}
+_BUILDERS["KT-K2"] = _build_k2
