@@ -779,3 +779,284 @@ SCENE_META["KT-K2"] = {
     "cta": _CTA("k2"),
 }
 _BUILDERS["KT-K2"] = _build_k2
+
+
+# =============================================================================
+# KT-K3 — PLTN di negeri gempa: yang gagal di Fukushima adalah pendinginnya
+# =============================================================================
+SEA_Z = -3.4
+
+
+def _dome(pos: Vec, s: float = 1.0, col: str = "#E5E7EB", alpha: float = 1.0) -> Mesh:
+    x, y, z = pos
+    return M(cy(1.0 * s, 1.0 * s, 1.4 * s, col, pos=(x, y + 0.7 * s, z), seg=32, alpha=alpha, rough=0.4),
+             sp(1.0, col, (0, 0, 0), sub=2, alpha=alpha).transformed(scale=(1.0 * s, 0.7 * s, 1.0 * s), pos=(x, y + 1.4 * s, z)),
+             ring_xz((x, y + 1.1 * s, z), 1.01 * s, 0.025 * s, "#94A3B8"))
+
+
+def _sea(reg: SceneObjectRegistry, t: float, oid: str = "coast_sea", y: float = 0.12) -> None:
+    reg.add(oid, M(bx(30.0, 0.05, 12.0, "#0E7490", pos=(0, y, SEA_Z - 6.1), alpha=0.85, emit=0.2, rough=0.2),
+                   *[tb([(-12 + 1.0 * j, y + 0.04 + 0.03 * math.sin(j + t * 3 + k), SEA_Z - 0.6 - 1.4 * k) for j in range(25)], 0.015, "#A5F3FC", emit=0.8, alpha=0.7) for k in range(4)]))
+
+
+def _npp(reg: SceneObjectRegistry, t: float, steam: float = 1.0, gens: bool = True, pumps: bool = True) -> None:
+    reg.add("site_ground", M(ground("#3F6212"), bx(9.0, 0.06, 5.2, "#A8A29E", pos=(0.4, 0.03, -0.6))))
+    _sea(reg, t)
+    reg.add("seawall", bx(14.0, 0.8, 0.3, "#78716C", pos=(0.0, 0.4, SEA_Z + 0.2)))
+    reg.add("reactor_dome", _dome((0.0, 0.0, 0.0)))
+    reg.add("turbine_hall", M(bx(2.4, 1.2, 1.5, "#CBD5E1", pos=(2.3, 0.6, 0.1)), bx(2.5, 0.12, 1.6, "#475569", pos=(2.3, 1.26, 0.1)),
+                              *[bx(0.3, 0.4, 0.02, "#7DD3FC", pos=(1.5 + 0.55 * k, 0.8, 0.86), emit=0.6) for k in range(4)],
+                              smoke((2.9, 1.5 + 0.2 * ((t * 1.5) % 1.0), 0.1), 0.6 * steam + 0.05, 5, "#F1F5F9", 0.6)))
+    if gens:
+        reg.add("diesel_generators", M(bx(1.4, 0.55, 0.9, "#FACC15", pos=(-2.1, 0.28, -2.2)), *[cy(0.06, 0.06, 0.6, "#475569", pos=(-2.5 + 0.4 * k, 0.85, -2.3), seg=10) for k in range(3)],
+                                       bx(1.2, 0.12, 0.02, "#0F172A", pos=(-2.1, 0.35, -1.74), emit=0.4)))
+    if pumps:
+        reg.add("cooling_pumps", M(*[M(cy(0.18, 0.18, 0.4, "#2563EB", pos=(0.2 + 0.5 * k, 0.2, SEA_Z + 0.75), rot=(0, 0, PI / 2), seg=14),
+                                       cy(0.08, 0.08, 0.4, "#1E40AF", pos=(0.45 + 0.5 * k, 0.45, SEA_Z + 0.75), seg=10)) for k in range(3)],
+                                   tb([(0.2, 0.3, SEA_Z + 0.75), (0.2, 0.3, -1.0), (0.0, 0.3, -0.9)], 0.06, "#3B82F6"),
+                                   tb([(1.2, 0.3, SEA_Z + 0.75), (1.2, 0.3, -0.8)], 0.06, "#3B82F6")))
+
+
+def _map(reg: SceneObjectRegistry, t: float, babel_glow: float = 1.0) -> None:
+    reg.add("map_sea_plane", M(ground("#0C4A6E"), bx(10.0, 0.02, 5.0, "#075985", pos=(0, 0.01, 0.2), emit=0.15)))
+
+    def isl(cx, cz, sx, sz, yaw, col="#4D7C0F"):
+        return sp(1.0, col, (0, 0, 0), sub=2).transformed(scale=(sx, 0.08, sz), rot=(0, yaw, 0), pos=(cx, 0.04, cz))
+    reg.add("indonesia_islands", M(isl(-3.0, -0.25, 1.25, 0.28, -0.72), isl(-0.9, 1.1, 0.85, 0.18, -0.08), isl(-0.4, -0.6, 0.85, 0.75, 0.2),
+                                   isl(1.4, -0.4, 0.5, 0.1, 1.2), isl(1.55, 0.1, 0.45, 0.1, -0.3), isl(1.75, -0.7, 0.45, 0.09, 0.1),
+                                   isl(3.6, 0.2, 1.0, 0.42, -0.15), *[isl(0.35 + 0.4 * k, 1.38 + 0.03 * k, 0.17, 0.07, 0.0) for k in range(5)], isl(2.4, -0.3, 0.2, 0.25, 0.0)))
+    reg.add("babel_island", M(isl(-1.95, 0.0, 0.26, 0.11, -0.4, "#65A30D"), isl(-1.5, 0.12, 0.13, 0.11, 0.0, "#65A30D"),
+                              ring_xz((-1.75, 0.06, 0.05), 0.42 + 0.03 * math.sin(t * 4), 0.02, "#22D3EE", emit=2.6 * babel_glow)))
+
+
+def _reactor_cut(reg: SceneObjectRegistry, t: float, ins: float = 0.0, heat: float = 0.3, water: float = 1.0, shell: bool = True) -> None:
+    reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 2.6, 0.03, "#22D3EE", emit=1.0)))
+    if shell:
+        reg.add("containment_shell_cut", M(_dome((0.0, 0.0, 0.0), 1.55, "#CBD5E1", alpha=0.14), ring_xz((0, 0.03, 0), 1.55, 0.03, "#94A3B8", emit=1.0)))
+    reg.add("reactor_vessel", M(cy(0.6, 0.6, 1.8, "#64748B", pos=(0, 1.2, 0), seg=28, alpha=0.32), sp(0.6, "#64748B", (0, 2.1, 0), alpha=0.3, sub=2),
+                                cy(0.58, 0.58, 1.65 * water + 0.02, "#38BDF8", pos=(0, 0.35 + 0.825 * water, 0), seg=28, alpha=0.25, emit=0.5)))
+    hot = ("#22D3EE", "#FACC15", "#F97316", "#EF4444")[min(3, int(heat * 3.99))]
+    reg.add("fuel_rods", M(*[cy(0.035, 0.035, 0.9, hot, pos=(-0.32 + 0.16 * i, 0.95, -0.32 + 0.16 * j), seg=8, emit=1.5 + 2.5 * heat) for i in range(5) for j in range(5) if (i, j) not in ((0, 0), (4, 4), (0, 4), (4, 0))]))
+    yb = 2.25 - 1.25 * ins
+    reg.add("control_rods", M(*[M(cy(0.03, 0.03, 1.1, "#1F2937", pos=(-0.24 + 0.16 * k * 1.0, yb + 0.55, -0.08 + 0.16 * (k % 2)), seg=8),
+                                  cy(0.05, 0.05, 0.06, "#94A3B8", pos=(-0.24 + 0.16 * k, yb + 1.12, -0.08 + 0.16 * (k % 2)), seg=8)) for k in range(4)]))
+    reg.add("coolant_loops", M(tb([(0.6, 1.6, 0), (1.4, 1.6, 0), (1.6, 1.9, 0)], 0.07, "#EF4444", emit=1.2), cy(0.28, 0.28, 1.4, "#94A3B8", pos=(1.8, 1.4, 0), seg=20),
+                               tb([(1.6, 0.8, 0), (1.3, 0.6, 0), (0.6, 0.6, 0)], 0.07, "#3B82F6", emit=1.2)))
+
+
+def _tsunami(zf: float, h: float, t: float) -> Mesh:
+    r = h / 2
+    return M(cy(r, r, 16.0, "#0E7490", pos=(0.0, r, zf - r), rot=(0, 0, PI / 2), seg=20, alpha=0.92, rough=0.2),
+             bx(16.0, h * 0.8, 4.0, "#155E75", pos=(0.0, h * 0.4, zf - r - 2.0), alpha=0.92),
+             *[sp(0.12 + 0.04 * math.sin(k), "#ECFEFF", (-7.5 + 0.5 * k, h + 0.05 * math.sin(t * 6 + k), zf - r * 0.6), emit=0.8) for k in range(31)],
+             *[sp(0.08, "#CFFAFE", (-7.5 + 0.5 * k + 0.25, h * 0.75, zf - 0.05), emit=0.6, alpha=0.8) for k in range(30)])
+
+
+def _build_k3(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
+    t = p * 2.0
+    u = ease(p)
+    if scene == "reactor_quake":
+        _npp(reg, t)
+        sh = 0.05 * math.sin(t * 40)
+        reg.add("seismic_rings", M(*[ring_xz((-1.0, 0.07, 1.6), 0.4 + 2.6 * ((t * 0.6 + k * 0.2) % 1.0), 0.04, "#F97316", emit=3.0 * (1 - ((t * 0.6 + k * 0.2) % 1.0)) + 0.2, n=40) for k in range(5)]))
+        reg.add("ground_crack_quake", M(tb([(-3.5 + 0.5 * k, 0.07, 1.8 + 0.25 * math.sin(k * 1.7) + sh) for k in range(14)], 0.04, "#1C1917"),
+                                        *[tb([(-2.5 + 1.0 * k, 0.07, 1.8), (-2.3 + 1.0 * k, 0.07, 2.3)], 0.02, "#1C1917") for k in range(4)]))
+        reg.add("warning_beacon", M(cy(0.04, 0.04, 0.8, "#94A3B8", pos=(-1.4, 0.4, 0.9), seg=8), sp(0.1, "#EF4444", (-1.4, 0.85, 0.9), emit=4.0 * (0.5 + 0.5 * math.sin(t * 14)))))
+        return (2.4, 0.5, 5.6), (0.2, 1.3, 0.0), 52.0
+
+    if scene == "plan_map":
+        _map(reg, t)
+        reg.add("site_markers", M(*[M(cy(0.03, 0.03, 0.6, "#F8FAFC", pos=(x, 0.32, z), seg=8), sp(0.1, "#22D3EE", (x, 0.66 + 0.04 * math.sin(t * 5), z), emit=3.0)) for x, z in ((-1.75, 0.05), (-1.1, -0.75))]))
+        reg.add("year_2032", M(_number((0.6, 1.2, -1.4), "2032", 0.42, "#22D3EE"), bx(2.0, 0.6, 0.05, "#082F49", pos=(0.6, 1.2, -1.46))))
+        reg.add("mini_smr_icon", _dome((-1.75, 0.08, 0.05), 0.12 + 0.06 * u))
+        return (-0.4, 4.6, 3.6), (-0.6, 0.2, -0.2), 48.0
+
+    if scene == "versus":
+        left = M(_dome((0.0, 0.0, 0.0), 0.3), _bolt((0.45, 0.9, 0.1), (0.35, 0.45, 0.1), seed=1.0, jag=0.05, n=4, r=0.02), check_mark((0.0, 1.05, 0.2), 0.12))
+        right = M(_dome((0.0, 0.0, 0.0), 0.3), tb([(-0.2, 0.6, 0.31), (0.0, 0.45, 0.31), (0.1, 0.3, 0.31)], 0.02, "#0A0A0A"), _hourglass((0.45, 0.0, 0.1), 0.35, 0.5))
+        return _versus(reg, p, "k3", left, right)
+
+    if scene == "coal_plant":
+        reg.add("site_ground", ground("#44403C"))
+        reg.add("coal_power_plant", M(bx(2.6, 1.4, 1.6, "#78716C", pos=(0.0, 0.7, -0.4)), *[cy(0.28, 0.2, 3.4, "#A8A29E", pos=(-0.8 + 1.6 * k, 1.7, -1.2), seg=18) for k in range(2)],
+                                      *[ring_xz((-0.8 + 1.6 * k, 3.0, -1.2), 0.24, 0.04, "#DC2626") for k in range(2)]))
+        reg.add("coal_smoke", M(*[smoke((-0.8 + 1.6 * k + 0.3 * u, 3.6 + 0.4 * ((t + k * 0.5) % 1.0), -1.2), 1.4, 7, "#57534E", 0.75) for k in range(2)]))
+        reg.add("coal_pile", M(*[sp(1.0, "#1C1917", (0, 0, 0), sub=2).transformed(scale=(0.9 - 0.15 * k, 0.45 - 0.08 * k, 0.7), pos=(2.2 + 0.2 * k, 0.1, 0.8 - 0.3 * k)) for k in range(3)]))
+        reg.add("coal_conveyor", M(tb([(2.0, 0.6, 0.6), (1.2, 1.3, 0.2)], 0.08, "#475569"), *[sp(0.06, "#0A0A0A", (2.0 - 0.8 * ((t + k * 0.2) % 1.0), 0.7 + 0.7 * ((t + k * 0.2) % 1.0), 0.6 - 0.4 * ((t + k * 0.2) % 1.0))) for k in range(5)]))
+        return (1.6, 0.6, 6.0), (0.4, 1.8, -0.4), 50.0
+
+    if scene == "zero_carbon":
+        _npp(reg, t, gens=False, pumps=False)
+        reg.add("clean_steam", M(*[sp(0.25 + 0.05 * k, "#F8FAFC", (2.9 + 0.1 * k, 1.8 + 0.35 * k + 0.2 * ((t * 1.2) % 1.0), 0.1), alpha=0.55) for k in range(5)]))
+        c = (-1.6, 2.4, 1.0)
+        reg.add("co2_molecule_crossed", M(sp(0.18, "#1F2937", c), sp(0.15, "#EF4444", (c[0] - 0.33, c[1], c[2])), sp(0.15, "#EF4444", (c[0] + 0.33, c[1], c[2])),
+                                          stop_ring((c[0], c[1], c[2] + 0.25), 0.5)))
+        reg.add("green_leaf_check", M(sp(1.0, "#22C55E", (0, 0, 0), emit=1.0).transformed(scale=(0.3, 0.05, 0.16), rot=(0.4, 0.5, 0.0), pos=(0.9, 2.6, 1.0)), check_mark((1.5, 2.6, 1.0), 0.2)))
+        return (0.4, 1.2, 6.4), (0.2, 1.6, 0.0), 48.0
+
+    if scene == "day_night":
+        reg.add("site_ground", ground("#1E293B"))
+        reg.add("solar_panel_row", M(*[M(bx(0.9, 0.04, 0.6, "#1E3A8A", pos=(-2.6 + 1.0 * k, 0.5, 0.6), rot=(0.5, 0, 0)), cy(0.025, 0.025, 0.45, "#94A3B8", pos=(-2.6 + 1.0 * k, 0.22, 0.6), seg=6)) for k in range(4)]))
+        reg.add("moon_night", M(sp(0.35, "#F1F5F9", (-2.4, 3.1, -1.5), emit=1.4), *[sp(0.03, "#F8FAFC", (-3.5 + 0.6 * k, 3.3 + 0.3 * math.sin(k * 2), -1.8), emit=3.0) for k in range(8)]))
+        reg.add("reactor_dome", _dome((1.6, 0.0, -0.4), 0.8))
+        reg.add("power_bars_compare", M(_bar((-1.2, 0.0, 1.6), 0.2 + 0.1 * math.sin(t * 3), "#FACC15", 0.3), _bar((1.6, 0.0, 1.6), 1.3, "#22D3EE", 0.3, 2.4),
+                                        _bolt((1.6, 1.9, 1.6), (1.6, 1.45, 1.6), seed=2.0, jag=0.05, n=4, r=0.025)))
+        return (0.0, 1.4, 6.0), (-0.2, 1.2, 0.0), 48.0
+
+    if scene == "fuel_pellet":
+        reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 2.6, 0.03, "#22D3EE", emit=1.0)))
+        reg.add("fingertip_hand", M(cy(0.11, 0.1, 0.7, "#F2C7A5", pos=(-1.3, 0.75, 0.3), rot=(0, 0, 0.3), seg=14), sp(0.105, "#F2C7A5", (-1.4, 1.08, 0.3), sub=2),
+                                    bx(0.4, 0.4, 0.3, "#F2C7A5", pos=(-1.15, 0.3, 0.3))))
+        reg.add("fuel_pellet", M(cy(0.05, 0.05, 0.08, "#475569", pos=(-1.42, 1.23, 0.3), seg=14, rough=0.3), ring_xz((-1.42, 1.27, 0.3), 0.12, 0.01, "#22D3EE", emit=3.0)))
+        reg.add("equals_sign", M(bx(0.5, 0.07, 0.07, "#F8FAFC", pos=(-0.2, 1.05, 0.3), emit=2.0), bx(0.5, 0.07, 0.07, "#F8FAFC", pos=(-0.2, 0.85, 0.3), emit=2.0)))
+        g = 0.4 + 0.6 * u
+        reg.add("coal_ton_pile", M(*[sp(1.0, "#1C1917", (0, 0, 0), sub=2).transformed(scale=(0.9 * g, 0.6 * g, 0.8 * g), pos=(1.3 + 0.1 * k, 0.1 + 0.15 * k * g, 0.0 - 0.1 * k)) for k in range(3)],
+                                   _number((1.3, 1.5, 0.3), "1", 0.4, "#FACC15")))
+        return (0.0, 1.1, 4.0), (0.0, 0.9, 0.2), 44.0
+
+    if scene == "ring_of_fire":
+        _map(reg, t, babel_glow=0.0)
+        pts = [(-4.1, 0.1, -0.9), (-2.6, 0.1, 0.8), (-0.9, 0.1, 1.65), (1.5, 0.1, 1.8), (2.8, 0.1, 1.35), (3.0, 0.1, 0.6), (2.3, 0.1, 0.45), (2.2, 0.1, -0.4), (2.0, 0.1, -1.5)]
+        k = max(2, int(len(pts) * (0.4 + 0.6 * u)))
+        reg.add("ring_of_fire_line", tb(pts[:k], 0.05, "#EF4444", emit=3.0))
+        reg.add("volcano_cones", M(*[M(cy(0.12, 0.02, 0.22, "#7C2D12", pos=(x, 0.15, z), seg=10), sp(0.03, "#F97316", (x, 0.28, z), emit=3.0)) for x, z in
+                                     ((-3.6, -0.5), (-3.0, 0.0), (-2.5, 0.4), (-1.5, 1.0), (-0.8, 1.15), (-0.2, 1.2), (0.6, 1.4), (1.4, 1.42), (2.4, -0.6))]))
+        reg.add("quake_epicenters", M(*[ring_xz((x, 0.08, z), 0.1 + 0.4 * ((t + q * 0.3) % 1.0), 0.02, "#FACC15", emit=2.8) for q, (x, z) in enumerate(((-2.8, 0.7), (-0.4, 1.7), (2.7, 1.0), (2.3, -0.9)))]))
+        return (0.0, 7.0, 3.0), (0.0, 0.0, 0.2), 50.0
+
+    if scene == "tsunami":
+        _npp(reg, t, steam=0.3)
+        zf = SEA_Z - 5.0 + 4.6 * u
+        reg.add("tsunami_wave", _tsunami(zf, 1.6 + 0.6 * u, t))
+        reg.add("spray_over_wall", M(*[sp(0.1, "#E0F2FE", (-5 + 0.7 * k, 0.9 + 1.4 * u * ((k * 0.37) % 1.0), SEA_Z + 0.3 * u), emit=0.6, alpha=0.8) for k in range(15)]))
+        return (1.6, 0.5, 6.4), (0.0, 1.3, -1.6), 52.0
+
+    if scene == "waste_cask":
+        reg.add("site_ground", ground("#334155"))
+        reg.add("dry_casks", M(*[M(cy(0.32, 0.32, 1.3, "#94A3B8", pos=(-1.6 + 0.8 * k, 0.65, -0.3), seg=24, rough=0.3), cy(0.34, 0.34, 0.08, "#475569", pos=(-1.6 + 0.8 * k, 1.32, -0.3), seg=24))
+                                 for k in range(5)]))
+        tc = (0.0, 2.2, 0.4)
+        reg.add("radiation_trefoil", M(cy(0.42, 0.42, 0.03, "#FACC15", pos=tc, rot=(PI / 2, 0, 0), seg=28, emit=1.2), sp(0.06, "#0A0A0A", (tc[0], tc[1], tc[2] + 0.03)),
+                                       *[M(*[tb([(tc[0] + 0.1 * math.cos(a + d), tc[1] + 0.1 * math.sin(a + d), tc[2] + 0.03), (tc[0] + 0.36 * math.cos(a + d), tc[1] + 0.36 * math.sin(a + d), tc[2] + 0.03)], 0.03, "#0A0A0A")
+                                             for d in (-0.4, -0.2, 0.0, 0.2, 0.4)]) for a in (PI / 2 + t * 0.5, PI / 2 + 2.094 + t * 0.5, PI / 2 + 4.189 + t * 0.5)]))
+        reg.add("waste_timeline", M(bx(4.4 * (0.3 + 0.7 * u), 0.06, 0.06, "#A78BFA", pos=(-2.2 + 2.2 * (0.3 + 0.7 * u), 0.15, 1.2), emit=2.4),
+                                    *[bx(0.03, 0.2, 0.03, "#C4B5FD", pos=(-2.2 + 0.44 * k, 0.2, 1.2), emit=2.0) for k in range(int(1 + 10 * u))]))
+        reg.add("spent_fuel_pool", M(bx(1.6, 0.3, 1.0, "#1E293B", pos=(2.6, 0.15, -0.6)), bx(1.4, 0.05, 0.85, "#38BDF8", pos=(2.6, 0.3, -0.6), emit=1.6, alpha=0.7)))
+        return (0.0, 1.6, 5.4), (0.2, 1.1, 0.0), 48.0
+
+    if scene == "cost_delay":
+        reg.add("site_ground", M(ground("#57534E"), bx(6.0, 0.04, 4.0, "#A8A29E", pos=(0, 0.02, -0.6))))
+        reg.add("half_built_dome", M(cy(1.0, 1.0, 0.9 + 0.3 * u, "#D6D3D1", pos=(0.0, 0.45 + 0.15 * u, -1.0), seg=32), *[cy(0.02, 0.02, 2.0, "#F97316", pos=(math.cos(a), 1.0, -1.0 + math.sin(a)), seg=6) for a in [k * 0.785 for k in range(8)]]))
+        reg.add("construction_crane", M(bx(0.15, 3.8, 0.15, "#FACC15", pos=(1.8, 1.9, -1.4)), bx(3.0, 0.12, 0.12, "#FACC15", pos=(1.0, 3.8, -1.4)), tb([(0.1, 3.75, -1.4), (0.1, 2.6, -1.4)], 0.01, "#1C1917"),
+                                       bx(0.3, 0.2, 0.3, "#78716C", pos=(0.1, 2.5, -1.4))))
+        reg.add("money_tower", M(*[_bills((-1.8, 0.0, 0.7 + 0.0 * k), 6 + int(18 * u)) for k in range(1)], *[_coins((-1.2 + 0.3 * k, 0.0, 1.0), 3 + 2 * k + int(3 * u)) for k in range(3)]))
+        reg.add("calendar_pages", M(*[bx(0.35, 0.4, 0.01, "#F8FAFC", pos=(1.6 + 0.5 * math.sin(k * 1.3 + t), 0.6 + 2.0 * ((t * 0.6 + k * 0.17) % 1.0), 1.0 + 0.2 * k), rot=(0.4 * k, t + k, 0.2), emit=0.6) for k in range(6)],
+                                    _calendar((1.4, 0.55, 1.2), "2032", 0.55)))
+        return (0.2, 1.4, 6.0), (0.0, 1.4, -0.3), 48.0
+
+    if scene == "reactor_cut":
+        _reactor_cut(reg, t, ins=0.0, heat=0.4)
+        reg.add("cut_plane_glow", M(ring_xy((0.0, 1.5, 1.56), 1.55, 0.02, "#22D3EE", emit=3.0 * (1 - u) + 0.5)))
+        return (0.4, 1.8, 4.8), (0.3, 1.3, 0.0), 44.0
+
+    if scene == "scram":
+        _reactor_cut(reg, t, ins=u, heat=0.6 * (1 - u) + 0.1, shell=False)
+        reg.add("scram_arrows", M(*[arrow((-0.6 - 0.3 * k, 3.4, 0.3), (-0.6 - 0.3 * k, 2.6 - 0.6 * u, 0.3), "#22C55E", 0.04, 2.8) for k in range(2)]))
+        reg.add("seismic_sensor", M(bx(0.4, 0.3, 0.3, "#1F2937", pos=(-1.6, 0.15, 0.6)), _sine(-1.85, -1.35, 0.4, 0.76, 0.06, 0.12, t * 20, "#F97316", 0.012)))
+        reg.add("scram_check", check_mark((0.9, 2.6, 0.3), 0.3 * (0.3 + 0.7 * u)))
+        return (0.6, 1.6, 4.0), (0.0, 1.5, 0.0), 44.0
+
+    if scene == "decay_heat":
+        _reactor_cut(reg, t, ins=1.0, heat=0.45, shell=False)
+        reg.add("decay_thermometer", M(cy(0.07, 0.07, 1.6, "#F8FAFC", pos=(-1.3, 1.2, 0.4), seg=12, alpha=0.6), sp(0.14, "#EF4444", (-1.3, 0.35, 0.4), emit=2.0),
+                                       cy(0.045, 0.045, 0.6 + 0.6 * u, "#EF4444", pos=(-1.3, 0.4 + 0.3 + 0.3 * u, 0.4), seg=10, emit=2.0)))
+        reg.add("heat_shimmer", M(*[tb([(-0.3 + 0.15 * k, 1.5 + 0.08 * j, 0.0 + 0.05 * math.sin(j + t * 8 + k)) for j in range(10)], 0.01, "#FB923C", emit=2.6, alpha=0.7) for k in range(5)]))
+        return (0.6, 1.3, 3.8), (-0.2, 1.2, 0.0), 44.0
+
+    if scene == "pumps":
+        _npp(reg, t, steam=0.4)
+        reg.add("power_cables", M(tb([(-2.1, 0.6, -1.75), (-1.2, 0.9, -2.2), (0.2, 0.6, SEA_Z + 0.75)], 0.03, "#111827"), tb([(-1.4, 0.56, -2.2), (-0.8, 0.8, -1.2), (-0.6, 0.6, -0.4)], 0.03, "#111827"),
+                                  *[sp(0.04, "#FACC15", (-2.1 + 2.3 * f, 0.6 + 0.3 * math.sin(PI * f), -1.75 - 0.9 * f), emit=3.5) for f in [((t * 0.8 + q * 0.25) % 1.0) for q in range(4)]]))
+        reg.add("coolant_flow_dots", M(*[sp(0.05, "#38BDF8", (0.2, 0.32, SEA_Z + 0.75 + (SEA_Z * -1 - 1.75) * ((t * 0.9 + q * 0.2) % 1.0)), emit=3.0) for q in range(5)]))
+        return (-3.2, 2.6, 3.2), (-0.6, 0.5, -1.8), 48.0
+
+    if scene == "gen_flood":
+        _npp(reg, t, steam=0.1)
+        wl = 0.15 + 0.85 * u
+        reg.add("flood_water", bx(11.0, wl, 5.0, "#0E7490", pos=(-0.5, wl / 2, -1.5), alpha=0.7, emit=0.2, rough=0.15))
+        reg.add("short_sparks", M(*[_bolt((-2.4 + 0.5 * k, 0.6, -1.7), (-2.3 + 0.5 * k, 0.9, -1.6), seed=k + int(t * 8), jag=0.06, n=4, r=0.015) for k in range(3)]))
+        reg.add("pump_stop_sign", M(stop_ring((0.7, 1.4, SEA_Z + 0.9), 0.35), stop_ring((-2.1, 1.5, -1.6), 0.3)))
+        reg.add("floating_debris", M(*[bx(0.3, 0.06, 0.15, "#78350F", pos=(-3.0 + 0.9 * k, wl + 0.03, -0.4 + 0.3 * math.sin(k)), rot=(0, k, 0)) for k in range(6)]))
+        return (-3.6, 1.4, 2.6), (-1.0, 0.5, -1.8), 50.0
+
+    if scene == "overheat":
+        _reactor_cut(reg, t, ins=1.0, heat=0.5 + 0.5 * u, water=1.0 - 0.7 * u, shell=False)
+        reg.add("steam_burst", M(*[sp(0.15 + 0.04 * k, "#F1F5F9", (0.1 * math.sin(k * 2.0), 1.9 + 0.12 * k + 0.2 * ((t * 2) % 1.0), 0.1 * math.cos(k * 2.0)), alpha=0.5) for k in range(8)]))
+        reg.add("warning_light", M(cy(0.12, 0.12, 0.2, "#EF4444", pos=(-1.3, 2.6, 0.2), seg=14, emit=4.0 * (0.5 + 0.5 * math.sin(t * 16))), bx(0.3, 0.1, 0.3, "#1F2937", pos=(-1.3, 2.45, 0.2))))
+        return (0.5, 1.5, 3.8), (0.0, 1.4, 0.0), 44.0
+
+    if scene == "passive_cool":
+        reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 2.6, 0.03, "#22C55E", emit=1.0)))
+        reg.add("smr_module", M(cy(0.45, 0.45, 1.6, "#94A3B8", pos=(0.0, 0.8, 0.0), seg=24, alpha=0.5),
+                                *[cy(0.03, 0.03, 0.7, "#22D3EE", pos=(-0.15 + 0.1 * i, 0.6, -0.1 + 0.1 * j), seg=6, emit=2.0) for i in range(4) for j in range(3)]))
+        reg.add("passive_water_tank", M(bx(1.6, 0.7, 1.0, "#1E3A8A", pos=(0.0, 2.8, 0.0), alpha=0.6), bx(1.5, 0.55, 0.9, "#38BDF8", pos=(0.0, 2.75, 0.0), alpha=0.6, emit=0.6)))
+        reg.add("gravity_arrows", M(*[arrow((x, 2.4, 0.6), (x, 1.5 - 0.2 * u, 0.6), "#38BDF8", 0.04, 2.8) for x in (-0.6, 0.6)]))
+        f = (t * 0.6) % 1.0
+        loop = [(0.6, 0.4, 0.5), (1.2, 0.6, 0.5), (1.2, 2.2, 0.5), (0.6, 2.4, 0.5)]
+        reg.add("convection_loop", M(tb(loop, 0.03, "#F97316", emit=2.0), tb([(-0.6, 2.4, 0.5), (-1.2, 2.2, 0.5), (-1.2, 0.6, 0.5), (-0.6, 0.4, 0.5)], 0.03, "#38BDF8", emit=2.0),
+                                     sp(0.06, "#FDE68A", (1.2, 0.6 + 1.6 * f, 0.5), emit=3.0), sp(0.06, "#BAE6FD", (-1.2, 2.2 - 1.6 * f, 0.5), emit=3.0)))
+        reg.add("no_pump_icon", M(cy(0.18, 0.18, 0.35, "#475569", pos=(1.9, 0.18, 0.6), rot=(0, 0, PI / 2), seg=14), _xmark((1.9, 0.75, 0.6), 0.22)))
+        return (0.4, 1.6, 4.8), (0.2, 1.5, 0.2), 46.0
+
+    if scene == "babel_low":
+        _map(reg, t)
+        reg.add("low_seismic_rings", M(*[ring_xz((-1.75, 0.07, 0.05), 0.1 + 0.15 * ((t + k * 0.5) % 1.0), 0.015, "#22C55E", emit=2.6) for k in range(2)]))
+        reg.add("java_quake_rings", M(*[ring_xz((-0.9, 0.07, 1.5), 0.2 + 0.7 * ((t * 0.8 + k * 0.33) % 1.0), 0.025, "#EF4444", emit=2.6) for k in range(3)]))
+        reg.add("babel_check", check_mark((-1.75, 0.6, 0.05), 0.25))
+        return (-1.4, 3.2, 3.0), (-1.4, 0.1, 0.3), 46.0
+
+    if scene == "boundary":
+        reg.add("desk_floor", ground("#1E293B"))
+        reg.add("blueprint_sheet", M(bx(2.4, 0.04, 1.5, "#1D4ED8", pos=(0.0, 0.82, 0.0), emit=0.4), bx(2.6, 0.06, 1.7, "#78350F", pos=(0.0, 0.77, 0.0)),
+                                     *[cy(0.05, 0.05, 0.76, "#78350F", pos=(x, 0.38, z), seg=8) for x in (-1.2, 1.2) for z in (-0.75, 0.75)],
+                                     ring_xz((-0.5, 0.85, 0.0), 0.35, 0.012, "#E0F2FE", emit=2.0), *[tb([(0.1, 0.85, -0.5 + 0.2 * k), (1.0, 0.85, -0.5 + 0.2 * k)], 0.008, "#E0F2FE", emit=2.0) for k in range(6)]))
+        reg.add("site_question", question_mark((-0.5, 1.2 + 0.05 * math.sin(t * 4), 0.0), 0.45))
+        reg.add("regulation_folder", M(bx(0.6, 0.06, 0.8, "#F59E0B", pos=(0.7, 0.88, 0.1), rot=(0, 0.3, 0)), bx(0.5, 0.02, 0.7, "#F8FAFC", pos=(0.7, 0.92, 0.1), rot=(0, 0.3, 0))))
+        reg.add("pending_hourglass", _hourglass((1.45, 0.8, -0.3), 0.45, u))
+        return (0.4, 2.2, 3.0), (0.2, 0.9, 0.0), 46.0
+
+    if scene == "poll":
+        left = M(_dome((0.0, 0.0, 0.0), 0.28), check_mark((0.0, 0.85, 0.2), 0.16))
+        right = M(_dome((0.0, 0.0, 0.0), 0.28), stop_ring((0.0, 0.85, 0.2), 0.16))
+        return poll_stage(reg, p, ("poll_plinth_setuju", "poll_plinth_tolak"), left, right)
+
+    if scene == "cta":
+        return cta_stage(reg, p, "k3")
+    raise KeyError(scene)
+
+
+SCENE_META["KT-K3"] = {
+    "reactor_quake": _m("hook_danger", ["reactor_dome", "seismic_rings", "ground_crack_quake", "turbine_hall"], (0.0, 2.0, 0.0)),
+    "plan_map": _m("story_wide", ["indonesia_islands", "babel_island", "site_markers", "year_2032"], (-1.75, 0.7, 0.05)),
+    "versus": _m("rising_threat", ["versus_plinth_pro_k3", "versus_plinth_kontra_k3", "balance_scale_k3", "versus_question_k3"], (0.0, 1.9, 0.3)),
+    "coal_plant": _m("story_detail", ["coal_power_plant", "coal_smoke", "coal_pile", "coal_conveyor"], (0.0, 3.6, -1.2)),
+    "zero_carbon": _m("reveal_detail", ["reactor_dome", "clean_steam", "co2_molecule_crossed", "green_leaf_check"], (-1.6, 2.4, 1.0)),
+    "day_night": _m("story_detail", ["solar_panel_row", "moon_night", "reactor_dome", "power_bars_compare"], (1.6, 1.4, 1.6)),
+    "fuel_pellet": _m("reveal_detail", ["fuel_pellet", "fingertip_hand", "equals_sign", "coal_ton_pile"], (-1.42, 1.25, 0.3)),
+    "ring_of_fire": _m("rising_threat", ["ring_of_fire_line", "volcano_cones", "indonesia_islands", "quake_epicenters"], (-0.9, 0.1, 1.6)),
+    "tsunami": _m("fail_tsunami", ["tsunami_wave", "seawall", "reactor_dome", "coast_sea"], (0.0, 1.8, SEA_Z - 0.5)),
+    "waste_cask": _m("story_detail", ["dry_casks", "radiation_trefoil", "waste_timeline", "spent_fuel_pool"], (0.0, 2.2, 0.4)),
+    "cost_delay": _m("fail_cost", ["half_built_dome", "construction_crane", "money_tower", "calendar_pages"], (-1.8, 0.8, 0.7)),
+    "reactor_cut": _m("reveal_cutaway", ["containment_shell_cut", "reactor_vessel", "fuel_rods", "control_rods", "coolant_loops"], (0.0, 1.2, 0.0)),
+    "scram": _m("reveal_detail", ["control_rods", "fuel_rods", "scram_arrows", "scram_check"], (0.0, 1.6, 0.0)),
+    "decay_heat": _m("rising_threat", ["decay_thermometer", "heat_shimmer", "fuel_rods", "reactor_vessel"], (-1.3, 1.2, 0.4)),
+    "pumps": _m("reveal_detail", ["cooling_pumps", "diesel_generators", "power_cables", "coolant_flow_dots"], (-2.1, 0.7, -2.2)),
+    "gen_flood": _m("fail_flood", ["flood_water", "diesel_generators", "short_sparks", "pump_stop_sign"], (-2.1, 0.8, -2.0)),
+    "overheat": _m("fail_overheat", ["fuel_rods", "steam_burst", "warning_light", "reactor_vessel"], (0.0, 1.0, 0.0)),
+    "passive_cool": _m("fix_step", ["smr_module", "passive_water_tank", "gravity_arrows", "convection_loop", "no_pump_icon"], (0.0, 2.8, 0.5)),
+    "babel_low": _m("fix_step", ["babel_island", "low_seismic_rings", "java_quake_rings", "babel_check"], (-1.75, 0.3, 0.05)),
+    "boundary": _m("boundary_check", ["blueprint_sheet", "site_question", "regulation_folder", "pending_hourglass"], (-0.5, 1.3, 0.0)),
+    "poll": _m("ab_poll_stage", ["poll_plinth_setuju", "poll_plinth_tolak"], (0.0, 0.8, 0.0)),
+    "cta": _CTA("k3"),
+}
+_BUILDERS["KT-K3"] = _build_k3
