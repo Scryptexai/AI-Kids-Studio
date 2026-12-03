@@ -305,12 +305,14 @@ def _build_k1(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
 
     if scene == "accident_share":
         reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 3.0, 0.03, "#F59E0B", emit=1.2)))
-        reg.add("truck_icon_row", M(*[_truck((-3.0 + 0.68 * k, 0.0, 0.0), 0.26, cab="#64748B", box="#94A3B8") for k in range(10) if k != 6]))
-        reg.add("red_truck_icon", M(_truck((-3.0 + 0.68 * 6, 0.0 + 0.15 * u, 0.0), 0.26, cab="#EF4444", box="#FCA5A5"),
-                                    ring_xz((-3.0 + 0.68 * 6, 0.03, 0.0), 0.42, 0.025, "#EF4444", emit=3.0)))
-        reg.add("percent_10", M(_number((-0.3, 1.25, 0.0), "10", 0.5, "#FACC15"), _percent((0.55, 1.25, 0.0), 0.5)))
-        reg.add("crash_star", M(*[tb([(1.08, 0.5, 0.25), (1.08 + 0.3 * math.cos(a), 0.5 + 0.3 * math.sin(a), 0.25)], 0.025, "#FDE047", emit=3.5) for a in [k * 0.785 for k in range(8)]]))
-        return (0.0, 1.0, 5.2), (0.0, 0.6, 0.0), 46.0
+        def slot(k):
+            return (-1.5 + 0.75 * (k % 5), 0.0, -0.45 + 0.9 * (k // 5))
+        reg.add("truck_icon_row", M(*[_truck(slot(k), 0.3, cab="#64748B", box="#94A3B8") for k in range(10) if k != 6]))
+        rx, _, rz = slot(6)
+        reg.add("red_truck_icon", M(_truck((rx, 0.15 * u, rz), 0.3, cab="#EF4444", box="#FCA5A5"), ring_xz((rx, 0.03, rz), 0.45, 0.03, "#EF4444", emit=3.0)))
+        reg.add("percent_10", M(_number((-0.35, 1.45, -0.45), "10", 0.55, "#FACC15"), _percent((0.55, 1.45, -0.45), 0.55)))
+        reg.add("crash_star", M(*[tb([(rx + 0.3, 0.55, rz + 0.3), (rx + 0.3 + 0.3 * math.cos(a), 0.55 + 0.3 * math.sin(a), rz + 0.3)], 0.025, "#FDE047", emit=3.5) for a in [k * 0.785 for k in range(8)]]))
+        return (0.0, 2.0, 4.6), (0.0, 0.6, 0.0), 46.0
 
     if scene == "driver_ticket":
         _highway(reg, t, shoulder=False)
@@ -434,7 +436,7 @@ SCENE_META["KT-K1"] = {
     "versus": _m("rising_threat", ["versus_plinth_pro_k1", "versus_plinth_kontra_k1", "balance_scale_k1", "versus_question_k1"], (0.0, 1.9, 0.3)),
     "road_damage": _m("story_detail", ["potholes", "alligator_cracks", "wheel_ruts", "repair_patches"], (0.8, 0.05, -0.7)),
     "repair_cost": _m("reveal_detail", ["money_stack_41", "road_roller", "road_worker", "asphalt_patch_hot"], (-1.2, 1.7, -0.2)),
-    "accident_share": _m("reveal_detail", ["truck_icon_row", "red_truck_icon", "percent_10", "crash_star"], (1.08, 0.4, 0.0)),
+    "accident_share": _m("reveal_detail", ["truck_icon_row", "red_truck_icon", "percent_10", "crash_star"], (-0.75, 0.5, 0.45)),
     "driver_ticket": _m("fail_ticket", ["truck_driver", "traffic_officer", "ticket_paper", "owner_office"], (0.85, 1.05, 1.05)),
     "driver_wage": _m("story_detail", ["wage_coins", "wage_number_200", "driver_wallet", "fuel_receipts"], (-0.15, 1.35, 0.0)),
     "more_trucks": _m("rising_threat", ["half_load_truck_a", "half_load_truck_b", "fuel_pump", "truck_plus_sign"], (1.6, 2.0, 0.5)),
@@ -652,9 +654,10 @@ def _build_k2(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
 
     if scene == "energy_x10":
         reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 2.8, 0.03, "#A78BFA", emit=1.0)))
-        steps = max(1, 1 + int(3 * u))
-        reg.add("energy_cubes_x10", M(*[bx(0.12 * (10 ** (k / 3.0)), 0.12 * (10 ** (k / 3.0)), 0.12 * (10 ** (k / 3.0)), ("#22C55E", "#FACC15", "#F97316", "#EF4444")[k],
-                                          pos=(-2.0 + 0.4 * k + 0.25 * k * k, 0.06 * (10 ** (k / 3.0)) + 0.06 * k, 0.0), emit=1.0) for k in range(steps)]))
+        steps = max(1, 1 + int(3 * min(1.0, 1.7 * u)))
+        xs = (-1.9, -1.35, -0.5, 0.95)
+        reg.add("energy_cubes_x10", M(*[bx(0.22 * (10 ** (k / 3.0)), 0.22 * (10 ** (k / 3.0)), 0.22 * (10 ** (k / 3.0)), ("#22C55E", "#FACC15", "#F97316", "#EF4444")[k],
+                                          pos=(xs[k], 0.11 * (10 ** (k / 3.0)) + 0.06 * k, 0.0), emit=1.0) for k in range(steps)]))
         reg.add("db_step_stairs", M(*[bx(1.0, 0.1 + 0.15 * k, 0.6, "#334155", pos=(-2.0 + 1.0 * k, 0.05 + 0.075 * k, 1.0)) for k in range(4)],
                                     *[_plus((-2.2 + 1.0 * k, 0.5 + 0.15 * k, 1.32), 0.12, "#A78BFA") for k in range(4)]))
         reg.add("times_10_label", M(_times((0.2, 2.2, 0.0), 0.4), _number((0.65, 2.2, 0.0), "10", 0.4, "#FACC15")))
@@ -799,12 +802,13 @@ def _reactor_cut(reg: SceneObjectRegistry, t: float, ins: float = 0.0, heat: flo
                                tb([(1.6, 0.8, 0), (1.3, 0.6, 0), (0.6, 0.6, 0)], 0.07, "#3B82F6", emit=1.2)))
 
 
-def _tsunami(zf: float, h: float, t: float) -> Mesh:
+def _tsunami(zf: float, h: float, t: float, w: float = 16.0, x0: float = 0.0) -> Mesh:
     r = h / 2
-    return M(cy(r, r, 16.0, "#0E7490", pos=(0.0, r, zf - r), rot=(0, 0, PI / 2), seg=20, alpha=0.92, rough=0.2),
-             bx(16.0, h * 0.8, 4.0, "#155E75", pos=(0.0, h * 0.4, zf - r - 2.0), alpha=0.92),
-             *[sp(0.12 + 0.04 * math.sin(k), "#ECFEFF", (-7.5 + 0.5 * k, h + 0.05 * math.sin(t * 6 + k), zf - r * 0.6), emit=0.8) for k in range(31)],
-             *[sp(0.08, "#CFFAFE", (-7.5 + 0.5 * k + 0.25, h * 0.75, zf - 0.05), emit=0.6, alpha=0.8) for k in range(30)])
+    n = int(w / 0.5)
+    return M(cy(r, r, w, "#0E7490", pos=(x0, r, zf - r), rot=(0, 0, PI / 2), seg=20, alpha=0.92, rough=0.2),
+             bx(w, h * 0.8, 3.0, "#155E75", pos=(x0, h * 0.4, zf - r - 1.5), alpha=0.92),
+             *[sp(0.12 + 0.04 * math.sin(k), "#ECFEFF", (x0 - w / 2 + 0.25 + 0.5 * k, h + 0.05 * math.sin(t * 6 + k), zf - r * 0.6), emit=0.8) for k in range(n)],
+             *[sp(0.08, "#CFFAFE", (x0 - w / 2 + 0.5 + 0.5 * k, h * 0.75, zf - 0.05), emit=0.6, alpha=0.8) for k in range(n - 1)])
 
 
 def _build_k3(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
@@ -814,8 +818,9 @@ def _build_k3(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
         _npp(reg, t)
         sh = 0.05 * math.sin(t * 40)
         reg.add("seismic_rings", M(*[ring_xz((-1.0, 0.07, 1.6), 0.4 + 2.6 * ((t * 0.6 + k * 0.2) % 1.0), 0.04, "#F97316", emit=3.0 * (1 - ((t * 0.6 + k * 0.2) % 1.0)) + 0.2, n=40) for k in range(5)]))
-        reg.add("ground_crack_quake", M(tb([(-3.5 + 0.5 * k, 0.07, 1.8 + 0.25 * math.sin(k * 1.7) + sh) for k in range(14)], 0.04, "#1C1917"),
-                                        *[tb([(-2.5 + 1.0 * k, 0.07, 1.8), (-2.3 + 1.0 * k, 0.07, 2.3)], 0.02, "#1C1917") for k in range(4)]))
+        reg.add("ground_crack_quake", M(tb([(-2.2 + 0.3 * k, 0.07, 1.5 + 0.2 * math.sin(k * 1.7) + sh) for k in range(13)], 0.05, "#1C1917"),
+                                        *[tb([(-1.8 + 0.8 * k, 0.07, 1.5), (-1.6 + 0.8 * k, 0.07, 2.0)], 0.025, "#1C1917") for k in range(4)],
+                                        bx(3.8, 0.012, 0.25, "#F97316", pos=(-0.4, 0.06, 1.5), emit=1.2, alpha=0.5)))
         reg.add("warning_beacon", M(cy(0.04, 0.04, 0.8, "#94A3B8", pos=(-1.4, 0.4, 0.9), seg=8), sp(0.1, "#EF4444", (-1.4, 0.85, 0.9), emit=4.0 * (0.5 + 0.5 * math.sin(t * 14)))))
         return (2.4, 0.5, 5.6), (0.2, 1.3, 0.0), 52.0
 
@@ -871,11 +876,15 @@ def _build_k3(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
         return (0.0, 7.0, 3.0), (0.0, 0.0, 0.2), 50.0
 
     if scene == "tsunami":
-        _npp(reg, t, steam=0.3)
-        zf = SEA_Z - 5.0 + 4.6 * u
-        reg.add("tsunami_wave", _tsunami(zf, 1.6 + 0.6 * u, t))
-        reg.add("spray_over_wall", M(*[sp(0.1, "#E0F2FE", (-5 + 0.7 * k, 0.9 + 1.4 * u * ((k * 0.37) % 1.0), SEA_Z + 0.3 * u), emit=0.6, alpha=0.8) for k in range(15)]))
-        return (1.6, 0.5, 6.4), (0.0, 1.3, -1.6), 52.0
+        reg.add("site_ground", M(ground("#3F6212"), bx(9.0, 0.06, 5.2, "#A8A29E", pos=(0.4, 0.03, -0.6))))
+        _sea(reg, t)
+        reg.add("seawall", bx(14.0, 0.8, 0.3, "#78716C", pos=(0.0, 0.4, SEA_Z + 0.2)))
+        reg.add("reactor_dome", _dome((2.4, 0.0, 0.4), 0.9))
+        reg.add("diesel_generators", M(bx(1.4, 0.55, 0.9, "#FACC15", pos=(-0.6, 0.28, -2.3)), *[cy(0.06, 0.06, 0.6, "#475569", pos=(-1.0 + 0.4 * k, 0.85, -2.4), seg=10) for k in range(3)]))
+        zf = SEA_Z - 3.6 + 3.4 * u
+        reg.add("tsunami_wave", _tsunami(zf, 2.2 + 0.9 * u, t, w=9.0, x0=-0.5))
+        reg.add("spray_over_wall", M(*[sp(0.1, "#E0F2FE", (-4.5 + 0.6 * k, 0.9 + 1.4 * u * ((k * 0.37) % 1.0), SEA_Z + 0.3 * u), emit=0.6, alpha=0.8) for k in range(15)]))
+        return (-5.0, 3.2, 3.6), (0.0, 0.9, -2.6), 52.0
 
     if scene == "waste_cask":
         reg.add("site_ground", ground("#334155"))
@@ -982,14 +991,14 @@ def _build_k3(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
 
 
 SCENE_META["KT-K3"] = {
-    "reactor_quake": _m("hook_danger", ["reactor_dome", "seismic_rings", "ground_crack_quake", "turbine_hall"], (0.0, 2.0, 0.0)),
+    "reactor_quake": _m("hook_danger", ["reactor_dome", "ground_crack_quake", "warning_beacon"], (0.0, 2.0, 0.0)),
     "plan_map": _m("story_wide", ["indonesia_islands", "babel_island", "site_markers", "year_2032"], (-1.75, 0.7, 0.05)),
     "versus": _m("rising_threat", ["versus_plinth_pro_k3", "versus_plinth_kontra_k3", "balance_scale_k3", "versus_question_k3"], (0.0, 1.9, 0.3)),
     "coal_plant": _m("story_detail", ["coal_power_plant", "coal_smoke", "coal_pile", "coal_conveyor"], (0.0, 3.6, -1.2)),
     "zero_carbon": _m("reveal_detail", ["reactor_dome", "clean_steam", "co2_molecule_crossed", "green_leaf_check"], (-1.6, 2.4, 1.0)),
     "fuel_pellet": _m("reveal_detail", ["fuel_pellet", "fingertip_hand", "equals_sign", "coal_ton_pile"], (-1.42, 1.25, 0.3)),
     "ring_of_fire": _m("rising_threat", ["ring_of_fire_line", "volcano_cones", "indonesia_islands", "quake_epicenters"], (-0.9, 0.1, 1.6)),
-    "tsunami": _m("fail_tsunami", ["tsunami_wave", "seawall", "reactor_dome", "coast_sea"], (0.0, 1.8, SEA_Z - 0.5)),
+    "tsunami": _m("fail_tsunami", ["tsunami_wave", "reactor_dome", "diesel_generators", "spray_over_wall"], (-0.5, 2.0, SEA_Z - 1.0)),
     "waste_cask": _m("story_detail", ["dry_casks", "radiation_trefoil", "waste_timeline", "spent_fuel_pool"], (0.0, 2.2, 0.4)),
     "cost_delay": _m("fail_cost", ["half_built_dome", "construction_crane", "money_tower", "calendar_pages"], (-1.8, 0.8, 0.7)),
     "reactor_cut": _m("reveal_cutaway", ["containment_shell_cut", "reactor_vessel", "fuel_rods", "control_rods", "coolant_loops"], (0.0, 1.2, 0.0)),

@@ -122,7 +122,7 @@ STORY: dict[str, dict] = {
                text="Aman: 85 desibel, delapan jam."),
             _S(scene="gapura_hit", badge="3 NYAWA DI KARNAVAL", ptr="GAPURA", cam="hero_low",
                text="Agustus lalu, tiga nyawa melayang."),
-            _S(scene="city_rules", badge="MALANG vs BATU", ptr="ATURAN BERBEDA", cam="top_down",
+            _S(scene="city_rules", badge="MALANG vs BATU", ptr="ATURAN BERBEDA", cam="track",
                text="Malang melarang, Batu membatasi."),
             _S(scene="log_ruler", badge="BUKAN SKALA BIASA", ptr="SKALA DESIBEL", cam="pull_reveal", whip=True,
                text="Desibel bukan skala biasa."),
