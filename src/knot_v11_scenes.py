@@ -17,11 +17,11 @@ import math
 from src.knot_v4_models import V4HeroModels
 from src.knot_v6_objects import SceneObjectRegistry
 from src.knot_v8_scenes import (
-    PI, Cam, M, Vec, _car, arrow, bx, check_mark, cta_stage, cy, ease, person, poll_stage, question_mark, ring_xy,
+    PI, Cam, M, Vec, arrow, bx, check_mark, cta_stage, cy, ease, person, poll_stage, question_mark, ring_xy,
     ring_xz, smoke, sp, stop_ring, tb,
 )
 from src.knot_v9_scenes import _BUILDERS, _CTA, SCENE_META, _house, _m, ground
-from src.knot_v10_scenes import _bolt, _clouds, _minus, _number, _plus
+from src.knot_v10_scenes import _bolt, _minus, _number, _plus
 from src.renderer3d import Mesh
 
 LAB = "#0B1120"
@@ -303,19 +303,6 @@ def _build_k1(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
         reg.add("asphalt_patch_hot", M(bx(1.4, 0.04, 1.0, "#111827", pos=(0.3, 0.04, 0.0)), smoke((0.3, 0.2, 0.0), 0.7, 5, "#94A3B8", 0.4)))
         return (0.0, 2.0, 5.6), (0.0, 1.0, 0.0), 46.0
 
-    if scene == "brake_fail":
-        _highway(reg, t, scroll=-t * 2)
-        x = -0.4 + 1.0 * u
-        _odol(reg, (x, 0.0, 0.7), t, spin=-t * 2)
-        reg.add("brake_disc_glow", M(cy(0.2, 0.2, 0.04, "#EF4444", pos=(x * 1.0 + 1.14, 0.33, 1.42), rot=(PI / 2, 0, 0), seg=20, emit=3.5),
-                                     *[sp(0.025, "#FDE047", (x + 1.14 + 0.3 * math.cos(k), 0.2 + 0.1 * ((t * 3 + k * 0.2) % 1.0), 1.5 + 0.1 * math.sin(k)), emit=4.0) for k in range(10)]))
-        reg.add("skid_marks", M(bx(4.0 * (0.3 + 0.7 * u), 0.012, 0.16, "#0A0A0A", pos=(x - 2.0 * (0.3 + 0.7 * u) + 1.1, 0.036, 1.36)),
-                                bx(4.0 * (0.3 + 0.7 * u), 0.012, 0.16, "#0A0A0A", pos=(x - 2.0 * (0.3 + 0.7 * u) + 1.1, 0.036, 0.04))))
-        reg.add("car_ahead", _car((x + 4.0, 0.0, 0.7), PI / 2 * 0 + 0.0, "#DC2626", s=1.6))
-        reg.add("stopping_bars", M(_bar((x + 2.2, 0.0, 2.6), 0.15, "#22C55E", 0.2), bx(1.4, 0.06, 0.12, "#22C55E", pos=(x + 2.0, 0.08, 2.6), emit=2.0),
-                                   bx(2.8, 0.06, 0.12, "#EF4444", pos=(x + 2.7, 0.08, 2.9), emit=2.4)))
-        return (x + 5.5, 1.0, 4.2), (x + 1.8, 0.9, 0.9), 48.0
-
     if scene == "accident_share":
         reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 3.0, 0.03, "#F59E0B", emit=1.2)))
         reg.add("truck_icon_row", M(*[_truck((-3.0 + 0.68 * k, 0.0, 0.0), 0.26, cab="#64748B", box="#94A3B8") for k in range(10) if k != 6]))
@@ -447,7 +434,6 @@ SCENE_META["KT-K1"] = {
     "versus": _m("rising_threat", ["versus_plinth_pro_k1", "versus_plinth_kontra_k1", "balance_scale_k1", "versus_question_k1"], (0.0, 1.9, 0.3)),
     "road_damage": _m("story_detail", ["potholes", "alligator_cracks", "wheel_ruts", "repair_patches"], (0.8, 0.05, -0.7)),
     "repair_cost": _m("reveal_detail", ["money_stack_41", "road_roller", "road_worker", "asphalt_patch_hot"], (-1.2, 1.7, -0.2)),
-    "brake_fail": _m("fail_brake", ["brake_disc_glow", "skid_marks", "overloaded_truck", "car_ahead"], (1.6, 0.4, 1.4)),
     "accident_share": _m("reveal_detail", ["truck_icon_row", "red_truck_icon", "percent_10", "crash_star"], (1.08, 0.4, 0.0)),
     "driver_ticket": _m("fail_ticket", ["truck_driver", "traffic_officer", "ticket_paper", "owner_office"], (0.85, 1.05, 1.05)),
     "driver_wage": _m("story_detail", ["wage_coins", "wage_number_200", "driver_wallet", "fuel_receipts"], (-0.15, 1.35, 0.0)),
@@ -629,16 +615,6 @@ def _build_k2(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
                                       *[_coins((-1.5 + 2.0 * k + 0.6 * u, 2.6, -0.3), 2, 0.09) for k in range(2)]))
         return (0.2, 1.8, 5.6), (0.1, 1.2, -0.3), 48.0
 
-    if scene == "community":
-        reg.add("village_road", M(ground("#1C1917"), bx(26.0, 0.02, 3.4, "#3F3F46", pos=(0, 0.01, 0.9), rough=0.8)))
-        reg.add("community_group", M(*[person((-1.8 + 0.6 * k, 0.0, 0.6 + 0.35 * (k % 2)), 0.1 * math.sin(k), 0.98, role="civilian_m" if k % 3 else "civilian_f",
-                                              jacket="#111827" if k % 2 else "#7C3AED", walk=t * 0.8, t=t + k * 0.3) for k in range(7)]))
-        reg.add("protest_boards", M(*[M(cy(0.015, 0.015, 0.9, "#78350F", pos=(-1.6 + 1.2 * k, 1.75, 0.75), seg=6), bx(0.7, 0.42, 0.03, "#F8FAFC", pos=(-1.6 + 1.2 * k, 2.3, 0.75), emit=0.6),
-                                        _xmark((-1.6 + 1.2 * k, 2.3, 0.78), 0.12) if k != 1 else check_mark((-1.6 + 1.2 * k, 2.3, 0.78), 0.14)) for k in range(3)]))
-        reg.add("small_speaker_cart", M(bx(0.9, 0.5, 0.6, "#1F2937", pos=(2.4, 0.45, 0.2)), *[cy(0.14, 0.14, 0.03, "#374151", pos=(2.2 + 0.4 * k, 0.5, 0.52), rot=(PI / 2, 0, 0), seg=14) for k in range(2)],
-                                        *[cy(0.12, 0.12, 0.06, "#111827", pos=(2.4 + dx, 0.12, 0.52), rot=(PI / 2, 0, 0), seg=12) for dx in (-0.3, 0.3)]))
-        return (1.0, 1.2, 5.4), (0.2, 1.4, 0.4), 50.0
-
     if scene == "ear_cut":
         _ear(reg, t, 0.0)
         reg.add("ear_sound_waves", _sine(-3.2, -1.9, 1.0, 0.0, 0.15, 0.4, -t * 10, "#F472B6", 0.025))
@@ -762,7 +738,6 @@ SCENE_META["KT-K2"] = {
     "versus": _m("rising_threat", ["versus_plinth_pro_k2", "versus_plinth_kontra_k2", "balance_scale_k2", "versus_question_k2"], (0.0, 1.9, 0.3)),
     "crowd_dance": _m("story_wide", ["dancing_crowd", "confetti", "speaker_tower"], (-0.5, 1.4, 1.6)),
     "economy": _m("story_detail", ["food_carts", "sound_crew", "rental_amp_racks", "cash_flow_arrows"], (0.0, 2.5, -0.3)),
-    "community": _m("story_detail", ["community_group", "protest_boards", "small_speaker_cart"], (-0.4, 2.3, 0.75)),
     "ear_cut": _m("reveal_cutaway", ["outer_ear", "ear_canal", "eardrum", "cochlea_spiral", "hair_cells"], (-0.48, 1.0, 0.0)),
     "db_meter": _m("reveal_detail", ["db_meter_dial", "number_85", "clock_8h", "number_135"], (0.0, 1.3, 0.0)),
     "gapura_hit": _m("fail_gapura", ["gapura_gate", "speaker_tower", "gapura_impact", "memorial_flowers"], (1.25, 3.25, 0.9)),
@@ -893,15 +868,6 @@ def _build_k3(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
                                           stop_ring((c[0], c[1], c[2] + 0.25), 0.5)))
         reg.add("green_leaf_check", M(sp(1.0, "#22C55E", (0, 0, 0), emit=1.0).transformed(scale=(0.3, 0.05, 0.16), rot=(0.4, 0.5, 0.0), pos=(0.9, 2.6, 1.0)), check_mark((1.5, 2.6, 1.0), 0.2)))
         return (0.4, 1.2, 6.4), (0.2, 1.6, 0.0), 48.0
-
-    if scene == "day_night":
-        reg.add("site_ground", ground("#1E293B"))
-        reg.add("solar_panel_row", M(*[M(bx(0.9, 0.04, 0.6, "#1E3A8A", pos=(-2.6 + 1.0 * k, 0.5, 0.6), rot=(0.5, 0, 0)), cy(0.025, 0.025, 0.45, "#94A3B8", pos=(-2.6 + 1.0 * k, 0.22, 0.6), seg=6)) for k in range(4)]))
-        reg.add("moon_night", M(sp(0.35, "#F1F5F9", (-2.4, 3.1, -1.5), emit=1.4), *[sp(0.03, "#F8FAFC", (-3.5 + 0.6 * k, 3.3 + 0.3 * math.sin(k * 2), -1.8), emit=3.0) for k in range(8)]))
-        reg.add("reactor_dome", _dome((1.6, 0.0, -0.4), 0.8))
-        reg.add("power_bars_compare", M(_bar((-1.2, 0.0, 1.6), 0.2 + 0.1 * math.sin(t * 3), "#FACC15", 0.3), _bar((1.6, 0.0, 1.6), 1.3, "#22D3EE", 0.3, 2.4),
-                                        _bolt((1.6, 1.9, 1.6), (1.6, 1.45, 1.6), seed=2.0, jag=0.05, n=4, r=0.025)))
-        return (0.0, 1.4, 6.0), (-0.2, 1.2, 0.0), 48.0
 
     if scene == "fuel_pellet":
         reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 2.6, 0.03, "#22D3EE", emit=1.0)))
@@ -1041,7 +1007,6 @@ SCENE_META["KT-K3"] = {
     "versus": _m("rising_threat", ["versus_plinth_pro_k3", "versus_plinth_kontra_k3", "balance_scale_k3", "versus_question_k3"], (0.0, 1.9, 0.3)),
     "coal_plant": _m("story_detail", ["coal_power_plant", "coal_smoke", "coal_pile", "coal_conveyor"], (0.0, 3.6, -1.2)),
     "zero_carbon": _m("reveal_detail", ["reactor_dome", "clean_steam", "co2_molecule_crossed", "green_leaf_check"], (-1.6, 2.4, 1.0)),
-    "day_night": _m("story_detail", ["solar_panel_row", "moon_night", "reactor_dome", "power_bars_compare"], (1.6, 1.4, 1.6)),
     "fuel_pellet": _m("reveal_detail", ["fuel_pellet", "fingertip_hand", "equals_sign", "coal_ton_pile"], (-1.42, 1.25, 0.3)),
     "ring_of_fire": _m("rising_threat", ["ring_of_fire_line", "volcano_cones", "indonesia_islands", "quake_epicenters"], (-0.9, 0.1, 1.6)),
     "tsunami": _m("fail_tsunami", ["tsunami_wave", "seawall", "reactor_dome", "coast_sea"], (0.0, 1.8, SEA_Z - 0.5)),
