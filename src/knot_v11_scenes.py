@@ -571,16 +571,6 @@ def _build_k2(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
         reg.add("dust_from_roof", M([sp(0.03, "#D6D3D1", (HOUSE_P[0] - 1.2 + 0.25 * k, 2.2 - 1.2 * ((t * 1.5 + k * 0.13) % 1.0), -1.1), alpha=0.8) for k in range(10)]))
         return (3.4, 0.5, 5.2), (0.2, 2.1, -0.6), 52.0
 
-    if scene == "window_buzz":
-        _village(reg, t)
-        wx, wy, wz = HOUSE_P[0] + 0.55 * HOUSE_S, 0.6 * HOUSE_S, HOUSE_P[2] + 0.68 * HOUSE_S
-        reg.add("window_glass_rattle", M(*[bx(0.2, 0.42, 0.015, "#7DD3FC", pos=(wx - 0.11 + 0.22 * k + 0.012 * math.sin(t * 40 + k), wy, wz + 0.02), alpha=0.6, emit=0.8) for k in range(2)],
-                                         bx(0.5, 0.05, 0.05, "#78350F", pos=(wx, wy + 0.24, wz + 0.02)), bx(0.5, 0.05, 0.05, "#78350F", pos=(wx, wy - 0.24, wz + 0.02))))
-        reg.add("vibration_lines", M(*[tb([(wx + sx * (0.3 + 0.06 * k), wy - 0.2 + 0.4 * j / 6 + 0.0, wz + 0.05 + 0.04 * math.sin(j * 2 + t * 30)) for j in range(7)], 0.008, "#F472B6", emit=3.0)
-                                       for sx in (-1, 1) for k in range(3)]))
-        reg.add("sound_wave_rings", _waves_xy((wx, wy, wz + 1.6), t, 5, 0.2, 1.4, "#F472B6"))
-        return (wx + 0.3, wy + 0.1, wz + 1.9), (wx, wy, wz), 44.0
-
     if scene == "tower_tall":
         _village(reg, t, tiles=False)
         _horeg(reg, t)
@@ -679,14 +669,6 @@ def _build_k2(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
         reg.add("number_135_tag", _number((0.9, g + 0.35, 0.3), "135", 0.26, "#F8FAFC"))
         return (0.0, 1.6, 6.2), (0.0, 1.3, 0.0), 46.0
 
-    if scene == "halving":
-        reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 2.6, 0.03, "#FACC15", emit=1.0)))
-        reg.add("clock_pies_halving", M(_clock((-1.6, 1.3, 0.0), 8 / 12, 0.48, "#22C55E"), _clock((0.0, 1.3, 0.0), 4 / 12, 0.42, "#FACC15"), _clock((1.5, 1.3, 0.0), 2 / 12 * (1.0 if u > 0.4 else 2.0), 0.36, "#EF4444")))
-        reg.add("plus3_arrows", M(*[M(arrow((-1.05 + 1.5 * k, 1.95, 0.0), (-0.55 + 1.5 * k, 1.95, 0.0), "#F472B6", 0.035, 2.8), _plus((-0.9 + 1.5 * k, 2.3, 0.0), 0.12, "#F472B6"),
-                                      _number((-0.7 + 1.5 * k, 2.3, 0.0), "3", 0.2, "#F472B6")) for k in range(2)]))
-        reg.add("hours_bars", M(_bar((-1.6, 0.0, 0.5), 0.6, "#22C55E", 0.25), _bar((0.0, 0.0, 0.5), 0.3, "#FACC15", 0.25), _bar((1.5, 0.0, 0.5), 0.15, "#EF4444", 0.25)))
-        return (0.0, 1.4, 5.0), (0.0, 1.2, 0.0), 44.0
-
     if scene == "safe_15":
         reg.add("lab_floor", M(ground(LAB), ring_xz((0, 0.02, 0), 2.4, 0.03, "#EF4444", emit=1.0)))
         reg.add("clock_15_min", _clock((-0.6, 1.4, 0.0), 0.25 * (0.3 + 0.7 * u), 0.7, "#EF4444"))
@@ -733,7 +715,6 @@ def _build_k2(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
 
 SCENE_META["KT-K2"] = {
     "horeg_hook": _m("hook_danger", ["speaker_tower", "roof_tiles_shaking", "sound_wave_rings", "house_front"], (0.6, 2.6, -1.0)),
-    "window_buzz": _m("story_detail", ["window_glass_rattle", "vibration_lines", "sound_wave_rings"], (HOUSE_P[0] + 0.55 * HOUSE_S, 0.6 * HOUSE_S, -1.2)),
     "tower_tall": _m("story_wide", ["speaker_tower", "horeg_truck", "height_compare_house", "house_front"], (-0.6, 3.0, 0.9)),
     "versus": _m("rising_threat", ["versus_plinth_pro_k2", "versus_plinth_kontra_k2", "balance_scale_k2", "versus_question_k2"], (0.0, 1.9, 0.3)),
     "crowd_dance": _m("story_wide", ["dancing_crowd", "confetti", "speaker_tower"], (-0.5, 1.4, 1.6)),
@@ -745,7 +726,6 @@ SCENE_META["KT-K2"] = {
     "log_ruler": _m("reveal_cutaway", ["linear_ruler", "log_ruler", "db_mini_meter", "ruler_question"], (0.0, 1.0, 0.1)),
     "energy_x10": _m("reveal_detail", ["energy_cubes_x10", "db_step_stairs", "times_10_label"], (0.5, 1.0, 0.0)),
     "energy_100k": _m("reveal_detail", ["energy_giant_block", "energy_tiny_cube", "number_100000"], (0.3, 2.6, 0.4)),
-    "halving": _m("reveal_detail", ["clock_pies_halving", "plus3_arrows", "hours_bars"], (0.0, 1.3, 0.0)),
     "safe_15": _m("fail_safe_time", ["clock_15_min", "number_100_db", "number_15", "ear_warning_icon"], (-0.6, 1.4, 0.0)),
     "bass_wave": _m("reveal_detail", ["bass_sine_wave", "wavelength_bracket", "house_front", "speaker_tower"], (1.25, 2.7, 0.2)),
     "tile_resonance": _m("fail_resonance", ["roof_tile_rows", "resonance_arcs", "roof_battens", "tile_dust"], (HOUSE_P[0], 2.1, -1.4)),
