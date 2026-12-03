@@ -1,0 +1,11 @@
+{
+  "episode": "KT-K1",
+  "status": "requested",
+  "approved": true,
+  "slot": "PAGI_SHORT",
+  "scheduledFor": "2026-12-05T08:00:00",
+  "timezone": "Asia/Makassar",
+  "visibility": "public",
+  "revision": "v11_prokontra_45s_20plus_shots_50plus_objects_14lufs",
+  "master_sha256": "e64c720c86923803f1459a23cff43e526d9363d2fe1816df69d1a4f4bedb7fc9"
+}

@@ -1,0 +1,37 @@
+{
+  "episode": "KT-K2",
+  "slot_label": "SIANG_SHORT",
+  "video": "KT-K2_1080x1920_v11_master.mp4",
+  "thumbnail": "KT-K2_thumbnail.jpg",
+  "drive_file_id": "1Q2JyURtvVQfTwwDy69kZ3LlqdjOQdRXc",
+  "size_bytes": 18056745,
+  "sha256": "64e71f5b6f575e3a46cdc47119ae862913ebaae6b1f9b59044b9d337e4cc1c9c",
+  "title": "Sound Horeg 135 Desibel di Depan Rumah — Larang Total atau Atur Desibel? #Shorts",
+  "hook": "135 desibel. Gentengmu ikut bergetar.",
+  "description": "135 desibel. Gentengmu ikut bergetar. Menara speaker setinggi rumah. Warga terbelah. Siapa benar? Kubu pro: hiburan rakyat murah. Pedagang ikut cari makan. Kubu kontra: telinga punya batas. Aman: 85 desibel, delapan jam. Agustus lalu, tiga nyawa melayang. Malang melarang, Batu membatasi. Desibel bukan skala biasa. Naik 10 desibel, energi sepuluh kali. 135 lawan 85? Seratus ribu kali. 100 desibel? Aman cuma 15 menit. Gelombang bass tiga sampai tujuh meter, seukuran rumah. Genteng beresonansi.\n\nBatas akurasi: Jarak menentukan. Di 40 meter, turun ke sekitar 85.\n\nIntinya: berapa desibel, seberapa dekat?\n\nReferensi: NIOSH/WHO — batas paparan bising 85 dBA selama 8 jam, laju tukar 3 dB; pengukuran MUI Jember (>100 dB di 10 m, 80-90 dB di 40 m); SE Bersama Jatim 6 Agustus 2025 (batas karnaval 85 dBA); SE Wali Kota Malang 22/2026; kebijakan Kota Batu (toleransi 100 dB); pemberitaan Agustus 2026.\n\nPertanyaan diskusi: Sound horeg sebaiknya bagaimana? (LARANG TOTAL vs ATUR DESIBEL)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "tags": [
+    "Knot Theory",
+    "sound horeg",
+    "desibel",
+    "kebisingan",
+    "karnaval",
+    "pro kontra",
+    "fisika bunyi",
+    "edukasi sains",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Sound horeg sebaiknya bagaimana? (LARANG TOTAL vs ATUR DESIBEL) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
+  "scheduledFor": "2026-12-05T12:30:00",
+  "timezone": "Asia/Makassar",
+  "render_provenance": {
+    "engine": "ai-kids-studio-3d-cpp",
+    "entrypoint": "src/knot_v11_director.py",
+    "manifest": "upload/provenance/KT-K2.json"
+  }
+}

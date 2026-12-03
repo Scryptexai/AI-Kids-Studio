@@ -1,0 +1,37 @@
+{
+  "episode": "KT-K3",
+  "slot_label": "MALAM_SHORT",
+  "video": "KT-K3_1080x1920_v11_master.mp4",
+  "thumbnail": "KT-K3_thumbnail.jpg",
+  "drive_file_id": "15day2W3tHYYzBzpgpmjrhuQcBCWvWKxI",
+  "size_bytes": 15621812,
+  "sha256": "bebce5c955e594ceb661ecfab642d0a72fa638eaf38451c18d83d5d970401e31",
+  "title": "Reaktor Nuklir di Negeri Gempa — Yang Gagal di Fukushima Bukan Reaktornya #Shorts",
+  "hook": "Reaktor nuklir di negeri gempa. Setuju?",
+  "description": "Reaktor nuklir di negeri gempa. Setuju? PLTN pertama ditarget 2032. Solusi, atau bom waktu? Kubu pro: ganti batu bara. Nyaris tanpa emisi karbon. Satu pelet setara satu ton batu bara. Kubu kontra: kita di cincin api. Fukushima 2011: gempa, lalu tsunami. Limbahnya radioaktif ribuan tahun. Mahal dan molor. Apa yang sebenarnya gagal? Saat gempa, reaktor mati otomatis. Tapi bahan bakar tetap panas. Pompanya butuh generator cadangan. Tsunami merendam generatornya. Pompa berhenti, inti kepanasan. Desain baru: dingin tanpa pompa. Babel juga zona gempa rendah.\n\nBatas akurasi: Lokasi dan teknologi belum final. Perpresnya pun belum terbit.\n\nKuncinya: pendingin saat listrik padam.\n\nReferensi: IAEA & laporan NAIIC — kronologi Fukushima Daiichi 2011 (reaktor shutdown otomatis, tsunami merendam generator diesel cadangan); NEI — satu pelet uranium ≈ satu ton batu bara; Kompas 2 Des 2026 — rencana SMR 2x250 MW mulai 2032, kandidat Babel & Kalbar, perpres NEPIO belum terbit.\n\nPertanyaan diskusi: PLTN pertama di Indonesia, kamu? (SETUJU vs TOLAK)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "tags": [
+    "Knot Theory",
+    "PLTN",
+    "nuklir",
+    "reaktor nuklir",
+    "Fukushima",
+    "pro kontra",
+    "energi",
+    "edukasi sains",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "PLTN pertama di Indonesia, kamu? (SETUJU vs TOLAK) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
+  "scheduledFor": "2026-12-05T20:30:00",
+  "timezone": "Asia/Makassar",
+  "render_provenance": {
+    "engine": "ai-kids-studio-3d-cpp",
+    "entrypoint": "src/knot_v11_director.py",
+    "manifest": "upload/provenance/KT-K3.json"
+  }
+}

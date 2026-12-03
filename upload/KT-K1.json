@@ -1,0 +1,37 @@
+{
+  "episode": "KT-K1",
+  "slot_label": "PAGI_SHORT",
+  "video": "KT-K1_1080x1920_v11_master.mp4",
+  "thumbnail": "KT-K1_thumbnail.jpg",
+  "drive_file_id": "1lHcJQPUV6DVMBFpjNtD_KnePZDuwBTJT",
+  "size_bytes": 15163868,
+  "sha256": "e64c720c86923803f1459a23cff43e526d9363d2fe1816df69d1a4f4bedb7fc9",
+  "title": "Truk ODOL: Muatan 2x Lipat, Jalan Rusak 16x — Kamu Dukung Zero ODOL? #Shorts",
+  "hook": "Muatan dua kali lipat. Jalan rusak 16 kali.",
+  "description": "Muatan dua kali lipat. Jalan rusak 16 kali. Sebulan: 47 ribu truk kelebihan muatan. Mulai 2027, tanpa toleransi. Sopir protes. Siapa benar? Kubu pro: jalan cepat hancur. Perbaikannya 41 triliun setahun. Sepersepuluh kecelakaan terkait ODOL. Kubu kontra: sopir ditilang, pemilik aman. Upah sopir cuma dua ratus ribu. Muatan dikurangi, truk ditambah. Harga barang bisa naik. Kita belah jalannya. Perusaknya: beban tiap sumbu. Beban dua kali, rusak enam belas kali. Lebih 10 persen? Rusak naik 46 persen. Tambah sumbu, jalan lebih awet. Fisika menghukum sumbu, bukan sopir.\n\nBatas akurasi: Itu data uji tahun lima puluhan. Studi baru: pangkatnya dua sampai empat.\n\nIntinya: siapa menanggung biayanya?\n\nReferensi: AASHO Road Test 1958-1960 (hukum pangkat empat beban gandar); Korlantas ETLE HUB 11 Sep-8 Okt 2026 (47.361 truk kelebihan muatan); Kemenhub — kebijakan Zero ODOL 1 Januari 2027; Bappenas — kontribusi ODOL pada kecelakaan; estimasi biaya perbaikan jalan ±Rp41 triliun/tahun.\n\nPertanyaan diskusi: Zero ODOL berlaku 1 Januari 2027, kamu pilih mana? (DUKUNG ZERO ODOL vs TUNDA DULU)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "tags": [
+    "Knot Theory",
+    "ODOL",
+    "zero ODOL",
+    "truk ODOL",
+    "jalan rusak",
+    "pro kontra",
+    "teknik sipil",
+    "edukasi sains",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Zero ODOL berlaku 1 Januari 2027, kamu pilih mana? (DUKUNG ZERO ODOL vs TUNDA DULU) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
+  "scheduledFor": "2026-12-05T08:00:00",
+  "timezone": "Asia/Makassar",
+  "render_provenance": {
+    "engine": "ai-kids-studio-3d-cpp",
+    "entrypoint": "src/knot_v11_director.py",
+    "manifest": "upload/provenance/KT-K1.json"
+  }
+}

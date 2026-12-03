@@ -1,0 +1,11 @@
+{
+  "episode": "KT-K2",
+  "status": "requested",
+  "approved": true,
+  "slot": "SIANG_SHORT",
+  "scheduledFor": "2026-12-05T12:30:00",
+  "timezone": "Asia/Makassar",
+  "visibility": "public",
+  "revision": "v11_prokontra_45s_20plus_shots_50plus_objects_14lufs",
+  "master_sha256": "64e71f5b6f575e3a46cdc47119ae862913ebaae6b1f9b59044b9d337e4cc1c9c"
+}

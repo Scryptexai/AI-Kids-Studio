@@ -1,0 +1,25 @@
+{
+  "episode": "KT-K2",
+  "engine": "ai-kids-studio-3d-cpp",
+  "entrypoint": "src/knot_v11_director.py",
+  "scene_builders": "src/knot_v11_scenes.py",
+  "script": "src/knot_v11_scripts.py",
+  "skill_pipeline": [
+    "cartoon-3d-short",
+    "captions"
+  ],
+  "video_filename": "KT-K2_1080x1920_v11_master.mp4",
+  "master_sha256": "64e71f5b6f575e3a46cdc47119ae862913ebaae6b1f9b59044b9d337e4cc1c9c",
+  "size_bytes": 18056745,
+  "duration_seconds": 44.64,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14.0,
+  "voice_id": "voice-00",
+  "shots": 20,
+  "unique_3d_objects": 71,
+  "density_qa": "tools/v9_density_qa.py:qa_episode",
+  "camera_grammar": "src/knot_camera_grammar.py",
+  "drive_file_id": "1Q2JyURtvVQfTwwDy69kZ3LlqdjOQdRXc",
+  "director_version": "v11_prokontra_45s_20plus_shots_50plus_objects_14lufs"
+}
