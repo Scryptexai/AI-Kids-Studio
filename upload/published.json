@@ -71,13 +71,13 @@
     "scheduled_for": "2026-12-01T12:30:00",
     "sha256": "235906079786efdffc480201f94c23384cd7ca7b1e7907210eeeff0d61bedd34",
     "slot": "SIANG_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": null,
     "timezone": "Asia/Makassar",
     "title": "Mobilmu Mogok di Banjir? Jangan Distarter — Ini yang Terjadi di Dalam Mesin #Shorts",
     "uploaded_at": "2026-11-29T16:31:07Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1795969863623_f0ea4e2fce0507c3_KT-H05_1080x1920_v8_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=zqTyrq_zn_E"
   },
   "KT-H06": {
     "drive_file_id": "15yeWUEku5WvpC589EajdTQohH6D7nlLg",
@@ -87,13 +87,13 @@
     "scheduled_for": "2026-12-01T20:30:00",
     "sha256": "9772d369e4dc845d423bfbbc38bf0bf7d2e166cbc83d0cf7582db3fb063cbe01",
     "slot": "MALAM_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": null,
     "timezone": "Asia/Makassar",
     "title": "Hujan Semalam, Lereng di Atas Rumahmu Retak — Ini yang Terjadi di Dalam Tanah #Shorts",
     "uploaded_at": "2026-11-30T08:36:09Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1796027764594_2dd1a1dcd30cd1d3_KT-H06_1080x1920_v9_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=q7nnSnkurs0"
   },
   "KT-H07": {
     "drive_file_id": "1eoj1-FVLKBYQRn46HBBAXekGdfGzQAtU",
@@ -103,13 +103,13 @@
     "scheduled_for": "2026-12-02T08:00:00",
     "sha256": "56409d70cf2e712b4b03cc8dc305e7d92ac7f3c2abe6e42a1c91de56ef7c4ffb",
     "slot": "PAGI_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": null,
     "timezone": "Asia/Makassar",
     "title": "HP-mu Dicas di Bawah Bantal, Kamu Tertidur — Ini yang Terjadi di Dalam Baterainya #Shorts",
     "uploaded_at": "2026-11-30T08:36:13Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1796027769564_62ae59016634c260_KT-H07_1080x1920_v9_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=-N_S5_-dCiU"
   },
   "KT-H08": {
     "drive_file_id": "1zeffR4rrNzIrlteKoiYuFFQVZ4iC4za5",
@@ -119,12 +119,60 @@
     "scheduled_for": "2026-12-02T12:30:00",
     "sha256": "9536e7a33eea1136ece45222badc24456bb9f6e1aa225d3f38a9a512048909e3",
     "slot": "SIANG_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": null,
     "timezone": "Asia/Makassar",
     "title": "Mobilmu Tercebur, Jangan Pecahkan Kaca Depan — Ini Jalan Keluar yang Benar #Shorts",
     "uploaded_at": "2026-11-30T08:36:18Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1796027773659_8fc70c4df7cdbb51_KT-H08_1080x1920_v9_master.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=PmNPcq5oDnU"
+  },
+  "KT-K1": {
+    "drive_file_id": "1lHcJQPUV6DVMBFpjNtD_KnePZDuwBTJT",
+    "episode": "KT-K1",
+    "idempotency_key": "aiks-kt-k1-110e131f80733d65375e6f48218a27bd",
+    "post_id": "6b110f181c3ee856b4fc9f80",
+    "scheduled_for": "2026-12-05T08:00:00",
+    "sha256": "e64c720c86923803f1459a23cff43e526d9363d2fe1816df69d1a4f4bedb7fc9",
+    "slot": "PAGI_SHORT",
+    "status": "scheduled",
+    "superseded_post_id": null,
+    "timezone": "Asia/Makassar",
+    "title": "Truk ODOL: Muatan 2x Lipat, Jalan Rusak 16x — Kamu Dukung Zero ODOL? #Shorts",
+    "uploaded_at": "2026-12-03T06:41:30Z",
+    "video_url_in_zernio": "https://media.zernio.com/temp/1796280086461_c9618ff34138c2e6_KT-K1_1080x1920_v11_master.mp4",
+    "youtube_url": null
+  },
+  "KT-K2": {
+    "drive_file_id": "1Q2JyURtvVQfTwwDy69kZ3LlqdjOQdRXc",
+    "episode": "KT-K2",
+    "idempotency_key": "aiks-kt-k2-640302e9cb9d59acad6e8953eebf5ab8",
+    "post_id": "6b110f1c1346c7f912b26d80",
+    "scheduled_for": "2026-12-05T12:30:00",
+    "sha256": "64e71f5b6f575e3a46cdc47119ae862913ebaae6b1f9b59044b9d337e4cc1c9c",
+    "slot": "SIANG_SHORT",
+    "status": "scheduled",
+    "superseded_post_id": null,
+    "timezone": "Asia/Makassar",
+    "title": "Sound Horeg 135 Desibel di Depan Rumah — Larang Total atau Atur Desibel? #Shorts",
+    "uploaded_at": "2026-12-03T06:41:34Z",
+    "video_url_in_zernio": "https://media.zernio.com/temp/1796280090744_adcc60e0b3fec8d6_KT-K2_1080x1920_v11_master.mp4",
+    "youtube_url": null
+  },
+  "KT-K3": {
+    "drive_file_id": "15day2W3tHYYzBzpgpmjrhuQcBCWvWKxI",
+    "episode": "KT-K3",
+    "idempotency_key": "aiks-kt-k3-f8b22687d598219e26cc563f13094fa8",
+    "post_id": "6b110f201c3ee856b4fc9fad",
+    "scheduled_for": "2026-12-05T20:30:00",
+    "sha256": "bebce5c955e594ceb661ecfab642d0a72fa638eaf38451c18d83d5d970401e31",
+    "slot": "MALAM_SHORT",
+    "status": "scheduled",
+    "superseded_post_id": null,
+    "timezone": "Asia/Makassar",
+    "title": "Reaktor Nuklir di Negeri Gempa — Yang Gagal di Fukushima Bukan Reaktornya #Shorts",
+    "uploaded_at": "2026-12-03T06:41:37Z",
+    "video_url_in_zernio": "https://media.zernio.com/temp/1796280094392_402bd9db1edfbb72_KT-K3_1080x1920_v11_master.mp4",
     "youtube_url": null
   },
   "KT-L01": {
@@ -291,13 +339,13 @@
     "scheduled_for": "2026-12-02T20:30:00",
     "sha256": "53839b5a2d0ce66ad3bd8ddf81c3854933f0f1f3b19c690dcc81a95ecd438461",
     "slot": "MALAM_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": "6b0949ef62e948fae3588a9d",
     "timezone": "Asia/Makassar",
     "title": "Jalan Tol yang Kamu Lewati Bergerak Setiap Hari — Ini yang Menahannya #Shorts",
     "uploaded_at": "2026-11-27T13:03:21Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1795784595373_faf19f8398002644_KT-R07_1080x1920_v7_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=XMzjj9XWDH4"
   },
   "KT-R08": {
     "drive_file_id": "14Y-JbhNhl72MKGVWBCjiIBzLOZ4gRvVN",
@@ -307,13 +355,13 @@
     "scheduled_for": "2026-12-03T08:00:00",
     "sha256": "32d12e4cbd6a1186158a7f21df6ac68ed7482b957cef2c076d25abe5aead055a",
     "slot": "PAGI_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": "6b0949f362e948fae3588ab2",
     "timezone": "Asia/Makassar",
     "title": "Pipa Air Gedung 500 Meter Bisa Jebol oleh Airnya Sendiri — Ini Cara Mencegahnya #Shorts",
     "uploaded_at": "2026-11-27T13:03:28Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1795784604084_41b709afc267b6fc_KT-R08_1080x1920_v7_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=OJd-mpES_P0"
   },
   "KT-S01": {
     "drive_file_id": "1NsYrWF7VOEWTHlVs-DzeQfahtlqrcKC5",
@@ -551,13 +599,13 @@
     "scheduled_for": "2026-12-03T12:30:00",
     "sha256": "c026774631a919ba5fc21aa064f441554b5449f20a8449c0d395e16050527874",
     "slot": "SIANG_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": "6b0949f74041e7bf7bdda99a",
     "timezone": "Asia/Makassar",
     "title": "Rem Truk 30 Ton Blong di Turunan Gunung — Kenapa Jalur Penyelamatnya Diisi Kerikil Bulat? #Shorts",
     "uploaded_at": "2026-11-27T13:03:34Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1795784609511_f6f5e992767a02fd_KT-S15_1080x1920_v7_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=LmuXILzpF5g"
   },
   "KT-S16": {
     "drive_file_id": "1Bv26U39lC9bXcxf_04QtTHAJehOTyc7X",
