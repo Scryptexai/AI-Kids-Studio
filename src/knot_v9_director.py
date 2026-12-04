@@ -79,7 +79,12 @@ class V9ShotStateCache(ShotStateCache):
             self.episode_ids |= reg.ids
             raw.append((mesh, eye, tgt, fov, reg))
         mid_reg = raw[n // 2][4]
-        fb = mid_reg.focus_bounds(list(st["objects"]))
+        meta = SCENE_META[self.ep_id][st["scene"]]
+        fb = mid_reg.focus_bounds(list(meta.get("frame") or st["objects"]))   # V12: optional framing subset
+        if fb is not None and meta.get("frame_shrink"):                        # V12: crop wide sets (x/z only)
+            c_ = 0.5 * (np.asarray(fb[0]) + np.asarray(fb[1]))
+            k_ = np.array([meta["frame_shrink"], 1.0, meta["frame_shrink"]])
+            fb = (c_ + (np.asarray(fb[0]) - c_) * k_, c_ + (np.asarray(fb[1]) - c_) * k_)
         move = st["cam"]
         stage = st["recipe"] in ("ab_poll_stage", "comment_wave", "cta_white_stage") or move == "stage"
         fy, fill_y = (0.34, 0.30) if st["recipe"] in ("ab_poll_stage", "comment_wave") else (FOCUS_Y, FILL_Y)
