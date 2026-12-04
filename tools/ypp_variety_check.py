@@ -17,6 +17,8 @@ Exit code 1 on FAIL.
 
 from __future__ import annotations
 
+import importlib
+import importlib.util
 import json
 import pathlib
 import re
@@ -70,8 +72,7 @@ def load_candidate(ep: str) -> Dict:
     lines: List[str] = []
     title = desc = ""
     try:
-        import src.knot_v11_scripts  # noqa: F401  (registers V11)
-        import importlib.util
+        importlib.import_module("src.knot_v11_scripts")  # registers V11
         if importlib.util.find_spec("src.knot_v12_scripts"):
             importlib.import_module("src.knot_v12_scripts")  # registers V12, overrides same ids
         from src.knot_v9_scripts import V9_EPISODES
