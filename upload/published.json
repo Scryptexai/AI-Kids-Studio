@@ -128,14 +128,16 @@
     "youtube_url": "https://www.youtube.com/watch?v=PmNPcq5oDnU"
   },
   "KT-K1": {
+    "cancelled_at": "2026-12-04T10:43:35Z",
     "drive_file_id": "1lHcJQPUV6DVMBFpjNtD_KnePZDuwBTJT",
     "episode": "KT-K1",
     "idempotency_key": "aiks-kt-k1-110e131f80733d65375e6f48218a27bd",
     "post_id": "6b110f181c3ee856b4fc9f80",
+    "replaced_by": "KT-K1 (remake V12-YPP, jadwal baru menyusul)",
     "scheduled_for": "2026-12-05T08:00:00",
     "sha256": "e64c720c86923803f1459a23cff43e526d9363d2fe1816df69d1a4f4bedb7fc9",
     "slot": "PAGI_SHORT",
-    "status": "scheduled",
+    "status": "cancelled",
     "superseded_post_id": null,
     "timezone": "Asia/Makassar",
     "title": "Truk ODOL: Muatan 2x Lipat, Jalan Rusak 16x — Kamu Dukung Zero ODOL? #Shorts",
@@ -144,14 +146,16 @@
     "youtube_url": null
   },
   "KT-K2": {
+    "cancelled_at": "2026-12-04T10:43:35Z",
     "drive_file_id": "1Q2JyURtvVQfTwwDy69kZ3LlqdjOQdRXc",
     "episode": "KT-K2",
     "idempotency_key": "aiks-kt-k2-640302e9cb9d59acad6e8953eebf5ab8",
     "post_id": "6b110f1c1346c7f912b26d80",
+    "replaced_by": "KT-K2 (remake V12-YPP, jadwal baru menyusul)",
     "scheduled_for": "2026-12-05T12:30:00",
     "sha256": "64e71f5b6f575e3a46cdc47119ae862913ebaae6b1f9b59044b9d337e4cc1c9c",
     "slot": "SIANG_SHORT",
-    "status": "scheduled",
+    "status": "cancelled",
     "superseded_post_id": null,
     "timezone": "Asia/Makassar",
     "title": "Sound Horeg 135 Desibel di Depan Rumah — Larang Total atau Atur Desibel? #Shorts",
@@ -160,14 +164,16 @@
     "youtube_url": null
   },
   "KT-K3": {
+    "cancelled_at": "2026-12-04T10:43:36Z",
     "drive_file_id": "15day2W3tHYYzBzpgpmjrhuQcBCWvWKxI",
     "episode": "KT-K3",
     "idempotency_key": "aiks-kt-k3-f8b22687d598219e26cc563f13094fa8",
     "post_id": "6b110f201c3ee856b4fc9fad",
+    "replaced_by": "KT-K3 (remake V12-YPP, jadwal baru menyusul)",
     "scheduled_for": "2026-12-05T20:30:00",
     "sha256": "bebce5c955e594ceb661ecfab642d0a72fa638eaf38451c18d83d5d970401e31",
     "slot": "MALAM_SHORT",
-    "status": "scheduled",
+    "status": "cancelled",
     "superseded_post_id": null,
     "timezone": "Asia/Makassar",
     "title": "Reaktor Nuklir di Negeri Gempa — Yang Gagal di Fukushima Bukan Reaktornya #Shorts",
@@ -615,13 +621,13 @@
     "scheduled_for": "2026-12-03T20:30:00",
     "sha256": "8d1fb97acb724bb0ded1c8e463aff4b8903e68e16068ab2ec37693edcba6c4f6",
     "slot": "MALAM_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": "6b0949fb4041e7bf7bdda9b2",
     "timezone": "Asia/Makassar",
     "title": "Ada Lubang Kecil di Jendela Pesawatmu — dan Itu yang Menjaga Nyawamu #Shorts",
     "uploaded_at": "2026-11-27T13:03:39Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1795784615463_0aaf9af4f1f3041f_KT-S16_1080x1920_v7_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=8L9XTJg4b7s"
   },
   "KT-W1": {
     "drive_file_id": "1UjcAThTtaRoj2-MBw9Hj599P3j-m0Ykn",
@@ -631,13 +637,13 @@
     "scheduled_for": "2026-12-04T08:00:00",
     "sha256": "64593dbd4407729b0edaa6dff1cf2c9ebe939cca587ab0141779c22b1075756c",
     "slot": "PAGI_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": null,
     "timezone": "Asia/Makassar",
     "title": "Hujan Petir, Kamu Berteduh di Bawah Pohon — Ini Kenapa Itu Tempat Terburuk #Shorts",
     "uploaded_at": "2026-12-01T03:34:06Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1796096042337_215ac5b467764cb8_KT-W1_1080x1920_v10_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=K2nacxl0gRA"
   },
   "KT-W2": {
     "drive_file_id": "1bL90IXzVrJ7oid1dQERa-HdMb0PhkUdQ",
@@ -647,13 +653,13 @@
     "scheduled_for": "2026-12-04T12:30:00",
     "sha256": "90e75a409c756b114c630bf10b0a2f6ba5fe4aa61ad3cae9863d9405c6f6fcdc",
     "slot": "SIANG_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": null,
     "timezone": "Asia/Makassar",
     "title": "Genangan Biasa, Ada Kabel Putus di Dalamnya — Jangan Melangkah Lebar #Shorts",
     "uploaded_at": "2026-12-01T03:34:11Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1796096046531_9c4c2b6595e073e1_KT-W2_1080x1920_v10_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=B6iFhMKxwlw"
   },
   "KT-W3": {
     "drive_file_id": "1G2UmU-Nvdlfe02DdDwTUF8msBcH3fXCa",

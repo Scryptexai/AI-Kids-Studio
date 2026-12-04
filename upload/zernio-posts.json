@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T06:41:37Z",
+  "fetched_at": "2026-12-04T10:43:34Z",
   "posts": [
     {
       "id": "6b110f201c3ee856b4fc9fad",
@@ -35,27 +35,27 @@
     },
     {
       "id": "6b0e40319071bf3eec9094d6",
-      "status": "scheduled",
+      "status": "published",
       "scheduledFor": "2026-12-04T04:30:00.000Z",
       "createdAt": "2026-12-01T03:34:10.995Z",
       "title": "Genangan Biasa, Ada Kabel Putus di Dalamnya — Jangan Melangkah Lebar #Shorts",
-      "url": null
+      "url": "https://www.youtube.com/watch?v=B6iFhMKxwlw"
     },
     {
       "id": "6b0e402c78500e0196294456",
-      "status": "scheduled",
+      "status": "published",
       "scheduledFor": "2026-12-04T00:00:00.000Z",
       "createdAt": "2026-12-01T03:34:06.016Z",
       "title": "Hujan Petir, Kamu Berteduh di Bawah Pohon — Ini Kenapa Itu Tempat Terburuk #Shorts",
-      "url": null
+      "url": "https://www.youtube.com/watch?v=K2nacxl0gRA"
     },
     {
       "id": "6b097faafe2ebaf9ba5a8dc7",
-      "status": "scheduled",
+      "status": "published",
       "scheduledFor": "2026-12-03T12:30:00.000Z",
       "createdAt": "2026-11-27T13:03:39.352Z",
       "title": "Ada Lubang Kecil di Jendela Pesawatmu — dan Itu yang Menjaga Nyawamu #Shorts",
-      "url": null
+      "url": "https://www.youtube.com/watch?v=8L9XTJg4b7s"
     },
     {
       "id": "6b097fa5fe2ebaf9ba5a8da7",
