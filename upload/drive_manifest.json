@@ -504,43 +504,43 @@
       "quality_revision": "v10_weather_set_b_45s_20plus_shots_50plus_objects_14lufs"
     },
     "KT-K1": {
-      "video": "KT-K1_1080x1920_v11_master.mp4",
+      "video": "KT-K1_1080x1920_v12_master.mp4",
       "thumbnail": "KT-K1_thumbnail.jpg",
-      "drive_file_id": "1lHcJQPUV6DVMBFpjNtD_KnePZDuwBTJT",
-      "size_bytes": 15163868,
-      "sha256": "e64c720c86923803f1459a23cff43e526d9363d2fe1816df69d1a4f4bedb7fc9",
-      "duration_seconds": 44.66,
+      "drive_file_id": "1cb-TvagycdslLHOK2IspYkSNGJOBYtSz",
+      "size_bytes": 16747240,
+      "sha256": "8c17e5c8a29681d1cbbb6a17da69993448d9b8e1f933867e4c4929d93846776a",
+      "duration_seconds": 45.3,
       "resolution": "1080x1920",
       "slot": "PAGI_SHORT",
-      "scheduledFor": "2026-12-05T08:00:00",
+      "scheduledFor": "2026-12-06T08:00:00",
       "timezone": "Asia/Makassar",
-      "quality_revision": "v11_prokontra_45s_20plus_shots_50plus_objects_14lufs"
+      "quality_revision": "v12_ypp_bentuk_jelas_jeda_sfx_45s_14lufs"
     },
     "KT-K2": {
-      "video": "KT-K2_1080x1920_v11_master.mp4",
+      "video": "KT-K2_1080x1920_v12_master.mp4",
       "thumbnail": "KT-K2_thumbnail.jpg",
-      "drive_file_id": "1Q2JyURtvVQfTwwDy69kZ3LlqdjOQdRXc",
-      "size_bytes": 18056745,
-      "sha256": "64e71f5b6f575e3a46cdc47119ae862913ebaae6b1f9b59044b9d337e4cc1c9c",
-      "duration_seconds": 44.64,
-      "resolution": "1080x1920",
-      "slot": "SIANG_SHORT",
-      "scheduledFor": "2026-12-05T12:30:00",
-      "timezone": "Asia/Makassar",
-      "quality_revision": "v11_prokontra_45s_20plus_shots_50plus_objects_14lufs"
-    },
-    "KT-K3": {
-      "video": "KT-K3_1080x1920_v11_master.mp4",
-      "thumbnail": "KT-K3_thumbnail.jpg",
-      "drive_file_id": "15day2W3tHYYzBzpgpmjrhuQcBCWvWKxI",
-      "size_bytes": 15621812,
-      "sha256": "bebce5c955e594ceb661ecfab642d0a72fa638eaf38451c18d83d5d970401e31",
-      "duration_seconds": 45.23,
+      "drive_file_id": "1FZUIHA_Deq4biljXRcjLyiWgPzgL951h",
+      "size_bytes": 21815113,
+      "sha256": "3d79a22e29e68ad0c764c96f553fabe098aec3c64764f02fdbc5f27b8358b92f",
+      "duration_seconds": 45.27,
       "resolution": "1080x1920",
       "slot": "MALAM_SHORT",
-      "scheduledFor": "2026-12-05T20:30:00",
+      "scheduledFor": "2026-12-06T20:30:00",
       "timezone": "Asia/Makassar",
-      "quality_revision": "v11_prokontra_45s_20plus_shots_50plus_objects_14lufs"
+      "quality_revision": "v12_ypp_bentuk_jelas_jeda_sfx_45s_14lufs"
+    },
+    "KT-K3": {
+      "video": "KT-K3_1080x1920_v12_master.mp4",
+      "thumbnail": "KT-K3_thumbnail.jpg",
+      "drive_file_id": "1YQWENIyqAV3Z0FPuwTXnSVZBfgbvwsc-",
+      "size_bytes": 20649034,
+      "sha256": "e82a00261a84047170d836c3d056a7a5ce089197ef3d80b21c970397783c4585",
+      "duration_seconds": 45.44,
+      "resolution": "1080x1920",
+      "slot": "PAGI_SHORT",
+      "scheduledFor": "2026-12-07T08:00:00",
+      "timezone": "Asia/Makassar",
+      "quality_revision": "v12_ypp_bentuk_jelas_jeda_sfx_45s_14lufs"
     }
   }
 }

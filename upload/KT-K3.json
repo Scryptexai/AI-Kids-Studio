@@ -1,21 +1,21 @@
 {
   "episode": "KT-K3",
-  "slot_label": "MALAM_SHORT",
-  "video": "KT-K3_1080x1920_v11_master.mp4",
+  "slot_label": "PAGI_SHORT",
+  "video": "KT-K3_1080x1920_v12_master.mp4",
   "thumbnail": "KT-K3_thumbnail.jpg",
-  "drive_file_id": "15day2W3tHYYzBzpgpmjrhuQcBCWvWKxI",
-  "size_bytes": 15621812,
-  "sha256": "bebce5c955e594ceb661ecfab642d0a72fa638eaf38451c18d83d5d970401e31",
-  "title": "Reaktor Nuklir di Negeri Gempa — Yang Gagal di Fukushima Bukan Reaktornya #Shorts",
-  "hook": "Reaktor nuklir di negeri gempa. Setuju?",
-  "description": "Reaktor nuklir di negeri gempa. Setuju? PLTN pertama ditarget 2032. Solusi, atau bom waktu? Kubu pro: ganti batu bara. Nyaris tanpa emisi karbon. Satu pelet setara satu ton batu bara. Kubu kontra: kita di cincin api. Fukushima 2011: gempa, lalu tsunami. Limbahnya radioaktif ribuan tahun. Mahal dan molor. Apa yang sebenarnya gagal? Saat gempa, reaktor mati otomatis. Tapi bahan bakar tetap panas. Pompanya butuh generator cadangan. Tsunami merendam generatornya. Pompa berhenti, inti kepanasan. Desain baru: dingin tanpa pompa. Babel juga zona gempa rendah.\n\nBatas akurasi: Lokasi dan teknologi belum final. Perpresnya pun belum terbit.\n\nKuncinya: pendingin saat listrik padam.\n\nReferensi: IAEA & laporan NAIIC — kronologi Fukushima Daiichi 2011 (reaktor shutdown otomatis, tsunami merendam generator diesel cadangan); NEI — satu pelet uranium ≈ satu ton batu bara; Kompas 2 Des 2026 — rencana SMR 2x250 MW mulai 2032, kandidat Babel & Kalbar, perpres NEPIO belum terbit.\n\nPertanyaan diskusi: PLTN pertama di Indonesia, kamu? (SETUJU vs TOLAK)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "drive_file_id": "1YQWENIyqAV3Z0FPuwTXnSVZBfgbvwsc-",
+  "size_bytes": 20649034,
+  "sha256": "e82a00261a84047170d836c3d056a7a5ce089197ef3d80b21c970397783c4585",
+  "title": "PLTN Pertama Indonesia 2032: Apa yang Sebenarnya Gagal di Fukushima? #Shorts",
+  "hook": "Reaktor nuklir di negeri gempa?",
+  "description": "Reaktor nuklir di negeri gempa? PLTN pertama: 2032. Solusi, atau bom waktu? Pendukung: ganti batu bara. Satu pelet: satu ton batu bara. Penolak: cincin api. Fukushima: gempa, lalu tsunami. Limbahnya radioaktif ribuan tahun. Apa yang gagal? Reaktor mati otomatis. Tapi panasnya tersisa. Hitungan kami: puluhan megawatt. Pompanya butuh generator. Tsunami merendam generatornya. Pompa mati, inti kepanasan. Desain baru: tanpa pompa.\n\nKenapa harus terus didinginkan? Sejam setelah reaktor padam, panas peluruhan masih ~1-1,5 % daya termal. Untuk unit Fukushima 2.381 MWt itu berarti ~25-35 MW — setara ~10 ribu pemanas air 3 kW yang menyala bersamaan, dan semuanya harus dibuang lewat air pendingin.\n\nBatas pengetahuan kami: Lokasi PLTN belum final dan perpresnya masih ditunggu. Angka panas peluruhan di atas adalah perkiraan orde besaran untuk reaktor Fukushima, bukan data SMR yang akan dibangun.\n\nReferensi teknis: IAEA & laporan NAIIC — kronologi Fukushima Daiichi 2011 (reaktor shutdown otomatis, tsunami merendam generator diesel cadangan); kurva panas peluruhan (±1-1,5 % daya termal sejam setelah padam), daya termal unit 2-3 Fukushima Daiichi 2.381 MWt; NEI — satu pelet uranium ≈ satu ton batu bara; Kompas 2 Des 2026 — rencana SMR 2x250 MW mulai 2032, kandidat Babel & Kalbar, perpres NEPIO belum terbit.\n\nDiskusi: PLTN pertama di Indonesia, pilihanmu? (SETUJU vs TOLAK)\n\nEpisode ini menjelaskan teknik reaktornya saja, bukan rekomendasi politik. Kalau kamu tinggal dekat lokasi kandidat, pilih SETUJU atau TOLAK dan sebutkan syaratmu.\n\n#Shorts #PLTN #nuklir #Fukushima #panaspeluruhan #SMR",
   "tags": [
     "Knot Theory",
     "PLTN",
     "nuklir",
-    "reaktor nuklir",
     "Fukushima",
-    "pro kontra",
+    "panas peluruhan",
+    "SMR",
     "energi",
     "edukasi sains",
     "shorts indonesia"
@@ -26,12 +26,12 @@
   "containsSyntheticMedia": false,
   "defaultLanguage": "id",
   "defaultAudioLanguage": "id",
-  "first_comment": "PLTN pertama di Indonesia, kamu? (SETUJU vs TOLAK) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
-  "scheduledFor": "2026-12-05T20:30:00",
+  "first_comment": "PLTN pertama di Indonesia, pilihanmu? (SETUJU vs TOLAK) Jawab di komentar, alasanmu yang paling masuk akal kami sematkan.",
+  "scheduledFor": "2026-12-07T08:00:00",
   "timezone": "Asia/Makassar",
   "render_provenance": {
     "engine": "ai-kids-studio-3d-cpp",
-    "entrypoint": "src/knot_v11_director.py",
+    "entrypoint": "src/knot_v12_director.py",
     "manifest": "upload/provenance/KT-K3.json"
   }
 }

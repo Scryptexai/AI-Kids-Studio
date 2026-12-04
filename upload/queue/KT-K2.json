@@ -1,12 +1,12 @@
 {
   "episode": "KT-K2",
-  "status": "on_hold",
+  "status": "requested",
   "approved": true,
-  "slot": "SIANG_SHORT",
-  "scheduledFor": "2026-12-05T12:30:00",
+  "slot": "MALAM_SHORT",
+  "scheduledFor": "2026-12-06T20:30:00",
   "timezone": "Asia/Makassar",
   "visibility": "public",
-  "revision": "v11_prokontra_45s_20plus_shots_50plus_objects_14lufs",
-  "master_sha256": "64e71f5b6f575e3a46cdc47119ae862913ebaae6b1f9b59044b9d337e4cc1c9c",
-  "hold_reason": "menunggu remake V12-YPP; jangan kirim ulang versi V11"
+  "revision": "v12_ypp_bentuk_jelas_jeda_sfx_45s_14lufs",
+  "master_sha256": "3d79a22e29e68ad0c764c96f553fabe098aec3c64764f02fdbc5f27b8358b92f",
+  "note": "Remake V12-YPP; versi V11 (slot 12-05) sudah dibatalkan."
 }

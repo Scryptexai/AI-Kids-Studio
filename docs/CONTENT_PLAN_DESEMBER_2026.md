@@ -17,6 +17,24 @@ Disusun 1 Des 2026.
    - Setiap video Obby wajib `madeForKids: true` per video. Video Knot Theory lain tetap `madeForKids: false`.
    - Pemisahan dilakukan lewat playlist "Obby Sains" dan thumbnail/judul yang jelas untuk anak.
 
+## Pembaruan 4 Des 2026 — ritme 2 Short/hari + remake V12-YPP
+
+- **Ritme baru (keputusan user 12-04): 2 Short/hari, 08:00 + 20:30 WITA.** Slot 12:30 dihapus mulai 12-06.
+  - Alasannya: aturan monetisasi Jul–Nov 2026 menilai di level channel. Unggahan massal dengan kerangka sama berisiko
+    dicap "generic/repetitive". Lihat `docs/KEPATUHAN_YPP_FACELESS_2026.md`.
+- **V11 KT-K1..K3 (slot 12-05) dibatalkan** lewat run `47318570182`. Slot 12-05 sengaja kosong.
+- **Remake V12-YPP** (model mudah dikenali, 6–8 jeda SFX, satu hitungan orisinal per episode, judul & deskripsi unik,
+  lolos `tools/ypp_variety_check.py`):
+
+| ID | Slot WITA | Topik | Hitungan orisinal |
+| :--- | :--- | :--- | :--- |
+| KT-K1 | 12-06 08:00 | Zero ODOL 2027 | 3 sumbu vs 2 sumbu, muatan sama → kerusakan turun ±70% |
+| KT-K2 | 12-06 20:30 | Sound horeg 135 dB | 100 dB di 10 m → 85 dB baru di ±55 m (lapangan terbuka) |
+| KT-K3 | 12-07 08:00 | PLTN pertama 2032 | Panas peluruhan sejam setelah padam ±25–35 MW |
+
+- Mulai 12-07 20:30 slot dipakai sesuai keputusan pivot (Jalur A atau B di bawah). Setiap batch wajib lolos gerbang
+  variasi YPP sebelum masuk antrean.
+
 ## Fase 1 — V10 Set B (format V9: camera grammar, 30–45 detik, bahaya di frame 1, loop, pemicu komentar)
 
 Latar berita:
@@ -33,8 +51,9 @@ Latar berita:
 
 ### Jalur A: tidak pivot
 
-- **12-06 → 12-17:** 3 Short/hari, diproduksi 6 per batch.
-  - Komposisi: 2 hook panas + 1 dari topik dengan retensi terbaik di H01–W3.
+- **12-07 → 12-17:** 2 Short/hari (08:00 + 20:30), diproduksi 4 per batch.
+  - Komposisi per hari: 1 hook panas + 1 dari topik dengan retensi terbaik di H01–K3.
+  - Kerangka naskah, formula hook, dan pola judul wajib berbeda antar episode berurutan.
 - **Seri Nataru, 12-18 → 01-03:**
   - rem blong di turunan (brake fade);
   - kapal miring (efek permukaan bebas);

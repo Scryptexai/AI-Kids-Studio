@@ -1,22 +1,22 @@
 {
   "episode": "KT-K2",
-  "slot_label": "SIANG_SHORT",
-  "video": "KT-K2_1080x1920_v11_master.mp4",
+  "slot_label": "MALAM_SHORT",
+  "video": "KT-K2_1080x1920_v12_master.mp4",
   "thumbnail": "KT-K2_thumbnail.jpg",
-  "drive_file_id": "1Q2JyURtvVQfTwwDy69kZ3LlqdjOQdRXc",
-  "size_bytes": 18056745,
-  "sha256": "64e71f5b6f575e3a46cdc47119ae862913ebaae6b1f9b59044b9d337e4cc1c9c",
-  "title": "Sound Horeg 135 Desibel di Depan Rumah — Larang Total atau Atur Desibel? #Shorts",
+  "drive_file_id": "1FZUIHA_Deq4biljXRcjLyiWgPzgL951h",
+  "size_bytes": 21815113,
+  "sha256": "3d79a22e29e68ad0c764c96f553fabe098aec3c64764f02fdbc5f27b8358b92f",
+  "title": "Sound Horeg 135 dB: Kami Hitung Jarak Aman dari Speakernya #Shorts",
   "hook": "135 desibel. Gentengmu ikut bergetar.",
-  "description": "135 desibel. Gentengmu ikut bergetar. Menara speaker setinggi rumah. Warga terbelah. Siapa benar? Kubu pro: hiburan rakyat murah. Pedagang ikut cari makan. Kubu kontra: telinga punya batas. Aman: 85 desibel, delapan jam. Agustus lalu, tiga nyawa melayang. Malang melarang, Batu membatasi. Desibel bukan skala biasa. Naik 10 desibel, energi sepuluh kali. 135 lawan 85? Seratus ribu kali. 100 desibel? Aman cuma 15 menit. Gelombang bass tiga sampai tujuh meter, seukuran rumah. Genteng beresonansi.\n\nBatas akurasi: Jarak menentukan. Di 40 meter, turun ke sekitar 85.\n\nIntinya: berapa desibel, seberapa dekat?\n\nReferensi: NIOSH/WHO — batas paparan bising 85 dBA selama 8 jam, laju tukar 3 dB; pengukuran MUI Jember (>100 dB di 10 m, 80-90 dB di 40 m); SE Bersama Jatim 6 Agustus 2025 (batas karnaval 85 dBA); SE Wali Kota Malang 22/2026; kebijakan Kota Batu (toleransi 100 dB); pemberitaan Agustus 2026.\n\nPertanyaan diskusi: Sound horeg sebaiknya bagaimana? (LARANG TOTAL vs ATUR DESIBEL)\n\nTekan tombol putih di bawah agar mendapatkan hal-hal yang gak disangka setiap hari!\n\n#KnotTheory #Keselamatan #SainsSehariHari #CaraKerja #Shorts",
+  "description": "135 desibel. Gentengmu ikut bergetar. Setinggi rumah. Warga terbelah. Pro: hiburan rakyat. Pedagang ikut untung. Kontra: telinga punya batas. Aman: 85 desibel, 8 jam. Agustus lalu, tiga nyawa melayang. Malang larang, Batu batasi. Desibel bukan skala biasa. Naik 10 desibel, energi 10 kali. 135 lawan 85? 100 ribu kali. 100 desibel? 15 menit. Genteng beresonansi. Hitungan kami: 100 di 10 meter, jadi 85 di 55 meter.\n\nCara kami menghitung jarak aman: di medan terbuka bunyi turun ~6 dB tiap jarak berlipat dua. Dari 100 dB di 10 m: 20 m = 94, 40 m = 88, ~56 m = 85 dB. Angka ini cocok dengan pengukuran lapangan 80-90 dB di 40 m. Di gang sempit, pantulan tembok membuatnya lebih jauh lagi.\n\nYang belum pasti: Angka 55 m berlaku di lapangan terbuka tanpa pantulan. Di permukiman padat hasilnya bisa berbeda, dan 100 dB itu diukur di 10 m, bukan tepat di depan corong speaker.\n\nSumber angka: NIOSH/WHO — batas paparan 85 dBA selama 8 jam, laju tukar 3 dB; pengukuran MUI Jember (>100 dB di 10 m, 80-90 dB di 40 m); hukum kuadrat terbalik (-6 dB per jarak dua kali lipat, medan terbuka); SE Bersama Jatim 6 Agustus 2025 (85 dBA); SE Wali Kota Malang 22/2026; kebijakan Kota Batu (100 dB); pemberitaan Agustus 2026.\n\nPertanyaan untukmu: Menurutmu sound horeg sebaiknya bagaimana? (LARANG TOTAL vs ATUR DESIBEL)\n\nKami tidak memihak penyelenggara maupun warga — bunyi tetap fisika. Menurutmu aturan desibel cukup, atau perlu larangan? Ceritakan pengalaman di kampungmu.\n\n#Shorts #soundhoreg #desibel #kebisingan #jarakaman #fisikabunyi",
   "tags": [
     "Knot Theory",
     "sound horeg",
     "desibel",
     "kebisingan",
-    "karnaval",
-    "pro kontra",
+    "jarak aman",
     "fisika bunyi",
+    "karnaval",
     "edukasi sains",
     "shorts indonesia"
   ],
@@ -26,12 +26,12 @@
   "containsSyntheticMedia": false,
   "defaultLanguage": "id",
   "defaultAudioLanguage": "id",
-  "first_comment": "Sound horeg sebaiknya bagaimana? (LARANG TOTAL vs ATUR DESIBEL) — Tulis jawabanmu di komentar & tekan tombol putih di bawah ya!",
-  "scheduledFor": "2026-12-05T12:30:00",
+  "first_comment": "Menurutmu sound horeg sebaiknya bagaimana? (LARANG TOTAL vs ATUR DESIBEL) Jawab di komentar, alasanmu yang paling masuk akal kami sematkan.",
+  "scheduledFor": "2026-12-06T20:30:00",
   "timezone": "Asia/Makassar",
   "render_provenance": {
     "engine": "ai-kids-studio-3d-cpp",
-    "entrypoint": "src/knot_v11_director.py",
+    "entrypoint": "src/knot_v12_director.py",
     "manifest": "upload/provenance/KT-K2.json"
   }
 }

@@ -399,7 +399,7 @@ def _build_k3(scene: str, p: float, reg: SceneObjectRegistry) -> Cam:
         _map(reg, t)
         sites = [map_xz(*BABEL), map_xz(*KALBAR)]
         reg.add("site_markers", M(*[V.location_pin(pos=(x, 0.06 + 0.05 * math.sin(t * 5 + i), z), s=2.2) for i, (x, z) in enumerate(sites)]))
-        reg.add("year_2032", seg("2032", 0.4, "#22D3EE", (0.9, 1.3, -1.6)))
+        reg.add("year_2032", seg("2032", 0.4, "#22D3EE", (sites[0][0] + 1.1, 1.0, sites[0][1] - 0.5)))
         reg.add("mini_smr_icon", V.nuclear_plant(pos=(sites[0][0] - 0.5, 0.06, sites[0][1] + 0.9), s=0.25 + 0.15 * u))
         cx_, cz_ = (sites[0][0] + sites[1][0]) / 2, (sites[0][1] + sites[1][1]) / 2
         return (cx_ - 0.2, 2.6, cz_ + 2.2), (cx_, 0.1, cz_ - 0.1), 50.0
@@ -511,7 +511,7 @@ SCENE_META["KT-K2"]["distance"] = _m("boundary_check", ["distance_rings", "numbe
 SCENE_META["KT-K2"]["energy_100k"] = _m("reveal_detail", ["energy_giant_block", "energy_tiny_cube", "number_100000"], (0.35, 3.25, 0.4))
 SCENE_META["KT-K2"]["db_meter"] = _m("reveal_detail", ["db_meter_dial", "number_85", "clock_8h", "number_135"], (-0.9, 1.5, 0.3))
 SCENE_META["KT-K3"]["fuel_pellet"] = _m("reveal_detail", ["fuel_pellet", "fingertip_hand", "equals_sign", "coal_ton_pile"], (-0.9, 0.85, 0.5))
-SCENE_META["KT-K3"]["plan_map"] = _m("story_wide", ["indonesia_islands", "babel_island", "site_markers", "year_2032"], (map_xz(*BABEL)[0], 0.6, map_xz(*BABEL)[1]))
+SCENE_META["KT-K3"]["plan_map"] = _m("story_wide", ["babel_island", "site_markers", "year_2032", "mini_smr_icon"], (map_xz(*BABEL)[0], 0.6, map_xz(*BABEL)[1]))
 SCENE_META["KT-K3"]["babel_low"] = _m("fix_step", ["babel_island", "low_seismic_rings", "java_quake_rings", "babel_check"], (map_xz(*BABEL)[0], 0.3, map_xz(*BABEL)[1]))
 SCENE_META["KT-K3"]["ring_of_fire"] = _m("rising_threat", ["ring_of_fire_line", "volcano_cones", "indonesia_islands", "quake_epicenters"], (map_xz(110.4, -8.3)[0], 0.2, map_xz(110.4, -8.3)[1]))
 
@@ -523,9 +523,9 @@ _FRAME = {
               "boundary": (["year_1958", "exponent_range", "old_test_trucks"], 0.6)},
     "KT-K2": {"horeg_hook": (["speaker_tower", "roof_tiles_shaking", "house_front"], None), "economy": (None, 0.75),
               "city_rules": (["rule_board_ban", "rule_board_limit_100", "rule_divider"], None), "distance": (None, 0.8)},
-    "KT-K3": {"reactor_quake": (None, 0.55), "fuel_pellet": (["fuel_pellet", "coal_ton_pile"], None), "plan_map": (["babel_island", "site_markers", "mini_smr_icon"], None),
-              "coal_plant": (None, 0.75), "ring_of_fire": (None, 0.7), "tsunami": (["reactor_dome", "diesel_generators"], None),
-              "gen_flood": (["diesel_generators", "short_sparks"], None), "boundary": (None, 0.8)},
+    "KT-K3": {"reactor_quake": (None, 0.55), "fuel_pellet": (["fuel_pellet", "coal_ton_pile"], None), 
+              "coal_plant": (None, 0.75), "ring_of_fire": (None, 0.7), "tsunami": (None, 0.6),
+              "gen_flood": (None, 0.85), "boundary": (None, 0.8)},
 }
 for _ep, _d in _FRAME.items():
     for _sc, (_ids, _k) in _d.items():
