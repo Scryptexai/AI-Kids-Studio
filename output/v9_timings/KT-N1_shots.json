@@ -1,0 +1,144 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "t01_lidi_story",
+      "a": 0,
+      "b": 118,
+      "note": "4 DETIK"
+    },
+    {
+      "id": 2,
+      "name": "t02_lidi_story",
+      "a": 118,
+      "b": 193,
+      "note": "100 KM/JAM"
+    },
+    {
+      "id": 3,
+      "name": "t03_lidi_story",
+      "a": 193,
+      "b": 233,
+      "note": "MERASA KUAT"
+    },
+    {
+      "id": 4,
+      "name": "t04_lidi_story",
+      "a": 233,
+      "b": 282,
+      "note": "TERSENTAK"
+    },
+    {
+      "id": 5,
+      "name": "t05_lidi_story",
+      "a": 282,
+      "b": 349,
+      "note": "MICROSLEEP"
+    },
+    {
+      "id": 6,
+      "name": "t06_lidi_story",
+      "a": 349,
+      "b": 401,
+      "note": "1-10 DETIK"
+    },
+    {
+      "id": 7,
+      "name": "t07_lidi_story",
+      "a": 401,
+      "b": 454,
+      "note": "TIDAK SADAR"
+    },
+    {
+      "id": 8,
+      "name": "t08_lidi_story",
+      "a": 454,
+      "b": 565,
+      "note": "HITUNGAN KAMI"
+    },
+    {
+      "id": 9,
+      "name": "t09_lidi_story",
+      "a": 565,
+      "b": 642,
+      "note": "28 METER/DETIK"
+    },
+    {
+      "id": 10,
+      "name": "t10_lidi_story",
+      "a": 642,
+      "b": 754,
+      "note": "111 METER"
+    },
+    {
+      "id": 11,
+      "name": "t11_lidi_story",
+      "a": 754,
+      "b": 803,
+      "note": "> LAPANGAN BOLA"
+    },
+    {
+      "id": 12,
+      "name": "t12_lidi_story",
+      "a": 803,
+      "b": 858,
+      "note": "TANPA KENDALI"
+    },
+    {
+      "id": 13,
+      "name": "t13_lidi_story",
+      "a": 858,
+      "b": 935,
+      "note": "KOPI: ±20 MENIT"
+    },
+    {
+      "id": 14,
+      "name": "t14_lidi_story",
+      "a": 935,
+      "b": 1003,
+      "note": "SEGAR SEBENTAR"
+    },
+    {
+      "id": 15,
+      "name": "t15_lidi_story",
+      "a": 1003,
+      "b": 1095,
+      "note": "TIDUR 15-20 MENIT"
+    },
+    {
+      "id": 16,
+      "name": "t16_lidi_story",
+      "a": 1095,
+      "b": 1139,
+      "note": "ISTIRAHAT TIAP 2 JAM"
+    },
+    {
+      "id": 17,
+      "name": "t17_lidi_story",
+      "a": 1139,
+      "b": 1199,
+      "note": "KECEPATAN TETAP"
+    },
+    {
+      "id": 18,
+      "name": "t18_lidi_story",
+      "a": 1199,
+      "b": 1249,
+      "note": "TIDURKAN KANTUKNYA"
+    },
+    {
+      "id": 19,
+      "name": "t19_ab_poll_stage",
+      "a": 1249,
+      "b": 1293,
+      "note": "KAMU PILIH MANA?"
+    },
+    {
+      "id": 20,
+      "name": "t20_cta_white_stage",
+      "a": 1293,
+      "b": 1364,
+      "note": "IKUTI CHANNEL INI"
+    }
+  ]
+}

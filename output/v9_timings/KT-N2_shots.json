@@ -1,0 +1,144 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "t01_lidi_story",
+      "a": 0,
+      "b": 136,
+      "note": "TANPA SABUK"
+    },
+    {
+      "id": 2,
+      "name": "t02_lidi_story",
+      "a": 136,
+      "b": 196,
+      "note": "MERASA AMAN"
+    },
+    {
+      "id": 3,
+      "name": "t03_lidi_story",
+      "a": 196,
+      "b": 294,
+      "note": "ATURAN: YANG DEPAN"
+    },
+    {
+      "id": 4,
+      "name": "t04_lidi_story",
+      "a": 294,
+      "b": 356,
+      "note": "PASAL 106 AYAT 6"
+    },
+    {
+      "id": 5,
+      "name": "t05_lidi_story",
+      "a": 356,
+      "b": 410,
+      "note": "FISIKA"
+    },
+    {
+      "id": 6,
+      "name": "t06_lidi_story",
+      "a": 410,
+      "b": 499,
+      "note": "60 KM/JAM"
+    },
+    {
+      "id": 7,
+      "name": "t07_lidi_story",
+      "a": 499,
+      "b": 564,
+      "note": "MOBIL BERHENTI"
+    },
+    {
+      "id": 8,
+      "name": "t08_lidi_story",
+      "a": 564,
+      "b": 631,
+      "note": "17 METER/DETIK"
+    },
+    {
+      "id": 9,
+      "name": "t09_lidi_story",
+      "a": 631,
+      "b": 721,
+      "note": "HITUNGAN KAMI"
+    },
+    {
+      "id": 10,
+      "name": "t10_lidi_story",
+      "a": 721,
+      "b": 826,
+      "note": "±5 TON"
+    },
+    {
+      "id": 11,
+      "name": "t11_lidi_story",
+      "a": 826,
+      "b": 862,
+      "note": "SEBERAT GAJAH"
+    },
+    {
+      "id": 12,
+      "name": "t12_lidi_story",
+      "a": 862,
+      "b": 918,
+      "note": "DITAHAN TANGAN?"
+    },
+    {
+      "id": 13,
+      "name": "t13_lidi_story",
+      "a": 918,
+      "b": 976,
+      "note": "KURSI DEPAN"
+    },
+    {
+      "id": 14,
+      "name": "t14_lidi_story",
+      "a": 976,
+      "b": 1026,
+      "note": "IKUT TERLUKA"
+    },
+    {
+      "id": 15,
+      "name": "t15_lidi_story",
+      "a": 1026,
+      "b": 1088,
+      "note": "DENGAN SABUK"
+    },
+    {
+      "id": 16,
+      "name": "t16_lidi_story",
+      "a": 1088,
+      "b": 1146,
+      "note": "GAYA ±1/4"
+    },
+    {
+      "id": 17,
+      "name": "t17_lidi_story",
+      "a": 1146,
+      "b": 1205,
+      "note": "PERKIRAAN"
+    },
+    {
+      "id": 18,
+      "name": "t18_lidi_story",
+      "a": 1205,
+      "b": 1266,
+      "note": "KLIK!"
+    },
+    {
+      "id": 19,
+      "name": "t19_ab_poll_stage",
+      "a": 1266,
+      "b": 1304,
+      "note": "KAMU YANG MANA?"
+    },
+    {
+      "id": 20,
+      "name": "t20_cta_white_stage",
+      "a": 1304,
+      "b": 1357,
+      "note": "KIRIM KE TEMANMU"
+    }
+  ]
+}

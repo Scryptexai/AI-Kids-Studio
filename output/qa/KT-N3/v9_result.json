@@ -1,0 +1,11 @@
+{
+  "episode_id": "KT-N3",
+  "master_mp4": "/home/user/AI-Kids-Studio/output/KT-N3_master.mp4",
+  "thumbnail_jpg": "/home/user/AI-Kids-Studio/upload/thumbs/KT-N3_thumbnail.jpg",
+  "duration_s": 45.226,
+  "total_frames": 1357,
+  "fps": 30,
+  "bytes": 9611600,
+  "sha256": "98333a07511ce770f4fed6c1b3bdaadfd2ae115592a05e15978acee92a12f27d",
+  "qa_headline": "SPECS 1080x1920 30/1 fps, 1356 frames, 45.226 s; audio: aac 48000 Hz 2ch | LOUDNESS I:         -14.0 LUFS | LRA:         1.6 LU | Peak:       -1.4 dBFS | SILENCES none | FRAMES 1356; black []; unplanned white []; frozen spans >=12f []"
+}

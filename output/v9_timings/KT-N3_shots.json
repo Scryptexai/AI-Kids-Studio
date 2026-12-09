@@ -1,0 +1,144 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "t01_lidi_story",
+      "a": 0,
+      "b": 108,
+      "note": "API DI POMPA"
+    },
+    {
+      "id": 2,
+      "name": "t02_lidi_story",
+      "a": 108,
+      "b": 173,
+      "note": "DILARANG MAIN HP"
+    },
+    {
+      "id": 3,
+      "name": "t03_lidi_story",
+      "a": 173,
+      "b": 211,
+      "note": "KAMI CARI KASUSNYA"
+    },
+    {
+      "id": 4,
+      "name": "t04_lidi_story",
+      "a": 211,
+      "b": 274,
+      "note": "±200 KEBAKARAN"
+    },
+    {
+      "id": 5,
+      "name": "t05_lidi_story",
+      "a": 274,
+      "b": 329,
+      "note": "DARI HP: 0"
+    },
+    {
+      "id": 6,
+      "name": "t06_lidi_story",
+      "a": 329,
+      "b": 437,
+      "note": "LISTRIK STATIS"
+    },
+    {
+      "id": 7,
+      "name": "t07_lidi_story",
+      "a": 437,
+      "b": 518,
+      "note": "MASUK MOBIL"
+    },
+    {
+      "id": 8,
+      "name": "t08_lidi_story",
+      "a": 518,
+      "b": 578,
+      "note": "GESEKAN"
+    },
+    {
+      "id": 9,
+      "name": "t09_lidi_story",
+      "a": 578,
+      "b": 659,
+      "note": "±15.000 VOLT"
+    },
+    {
+      "id": 10,
+      "name": "t10_lidi_story",
+      "a": 659,
+      "b": 720,
+      "note": "PEGANG NOSEL"
+    },
+    {
+      "id": 11,
+      "name": "t11_lidi_story",
+      "a": 720,
+      "b": 802,
+      "note": "UAP MENYALA"
+    },
+    {
+      "id": 12,
+      "name": "t12_lidi_story",
+      "a": 802,
+      "b": 899,
+      "note": "HITUNGAN KAMI"
+    },
+    {
+      "id": 13,
+      "name": "t13_lidi_story",
+      "a": 899,
+      "b": 963,
+      "note": "CUKUP 0,2 mJ"
+    },
+    {
+      "id": 14,
+      "name": "t14_lidi_story",
+      "a": 963,
+      "b": 1029,
+      "note": "80 KALI"
+    },
+    {
+      "id": 15,
+      "name": "t15_lidi_story",
+      "a": 1029,
+      "b": 1085,
+      "note": "SENTUH LOGAM DULU"
+    },
+    {
+      "id": 16,
+      "name": "t16_lidi_story",
+      "a": 1085,
+      "b": 1139,
+      "note": "JANGAN MASUK"
+    },
+    {
+      "id": 17,
+      "name": "t17_lidi_story",
+      "a": 1139,
+      "b": 1203,
+      "note": "HP TETAP DILARANG"
+    },
+    {
+      "id": 18,
+      "name": "t18_lidi_story",
+      "a": 1203,
+      "b": 1248,
+      "note": "BAHAYA DI TUBUHMU"
+    },
+    {
+      "id": 19,
+      "name": "t19_ab_poll_stage",
+      "a": 1248,
+      "b": 1280,
+      "note": "MENURUTMU?"
+    },
+    {
+      "id": 20,
+      "name": "t20_cta_white_stage",
+      "a": 1280,
+      "b": 1357,
+      "note": "SIMPAN VIDEO INI"
+    }
+  ]
+}

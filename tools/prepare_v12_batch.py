@@ -20,6 +20,7 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))
 
 import src.knot_v12_scripts as v12  # noqa: E402  (registers KT-K1..K3 V12 into the V9 tables)
+import src.knot_v13_scripts  # noqa: E402,F401  (registers KT-N1..N3 V13 lidi episodes too)
 from tools import prepare_v9_audio as v9  # noqa: E402
 from tools import prepare_v12_audio as pa  # noqa: E402
 

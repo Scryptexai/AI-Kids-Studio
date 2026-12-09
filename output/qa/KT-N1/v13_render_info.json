@@ -1,0 +1,33 @@
+{
+  "episode_id": "KT-N1",
+  "story_version": "v13_lidi_sains_survival",
+  "master_mp4": "/home/user/AI-Kids-Studio/output/KT-N1_master.mp4",
+  "thumbnail_jpg": "/home/user/AI-Kids-Studio/upload/thumbs/KT-N1_thumbnail.jpg",
+  "duration_s": 45.459,
+  "total_frames": 1364,
+  "fps": 30,
+  "shots": 20,
+  "unique_objects": 51,
+  "camera_plan": [
+    "crash_zoom",
+    "track",
+    "hero_low",
+    "dutch",
+    "macro",
+    "push_in",
+    "crane_down",
+    "top_down",
+    "orbit",
+    "hero_low",
+    "crane_up",
+    "pov",
+    "push_in",
+    "track",
+    "crane_down",
+    "orbit",
+    "top_down",
+    "dutch",
+    "stage",
+    "stage"
+  ]
+}

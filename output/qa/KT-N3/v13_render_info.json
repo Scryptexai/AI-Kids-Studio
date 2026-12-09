@@ -1,0 +1,33 @@
+{
+  "episode_id": "KT-N3",
+  "story_version": "v13_lidi_sains_survival",
+  "master_mp4": "/home/user/AI-Kids-Studio/output/KT-N3_master.mp4",
+  "thumbnail_jpg": "/home/user/AI-Kids-Studio/upload/thumbs/KT-N3_thumbnail.jpg",
+  "duration_s": 45.226,
+  "total_frames": 1357,
+  "fps": 30,
+  "shots": 20,
+  "unique_objects": 51,
+  "camera_plan": [
+    "push_in",
+    "track",
+    "crane_down",
+    "orbit",
+    "push_in",
+    "dutch",
+    "pov",
+    "push_in",
+    "hero_low",
+    "crane_up",
+    "crash_zoom",
+    "top_down",
+    "orbit",
+    "hero_low",
+    "track",
+    "crane_down",
+    "track",
+    "pull_reveal",
+    "stage",
+    "stage"
+  ]
+}

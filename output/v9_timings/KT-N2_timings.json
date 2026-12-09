@@ -1,0 +1,747 @@
+{
+  "episode_id": "KT-N2",
+  "duration_s": 45.239,
+  "fps": 30,
+  "total_frames": 1357,
+  "shot_count": 20,
+  "shots": [
+    {
+      "index": 0,
+      "id": "t01",
+      "recipe": "lidi_story",
+      "badge": "TANPA SABUK",
+      "text": "Jok belakang tanpa sabuk. Mobil menabrak.",
+      "ptr": [
+        [
+          480,
+          900
+        ],
+        ""
+      ],
+      "objects": [
+        "mobil",
+        "kamu",
+        "tembok_beton",
+        "jok_depan"
+      ],
+      "scene": "crash_hook",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 0.122,
+      "speech_end_s": 3.807,
+      "start_s": 0.0,
+      "end_s": 4.547,
+      "frame_a": 0,
+      "frame_b": 136,
+      "sfx": [
+        "impact",
+        0.6
+      ]
+    },
+    {
+      "index": 1,
+      "id": "t02",
+      "recipe": "lidi_story",
+      "badge": "MERASA AMAN",
+      "text": "Merasa aman di belakang?",
+      "ptr": [
+        [
+          360,
+          900
+        ],
+        "SABUK TERGANTUNG"
+      ],
+      "objects": [
+        "kamu",
+        "jok_belakang",
+        "sabuk_lepas",
+        "mobil"
+      ],
+      "scene": "rear_relax",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 4.647,
+      "speech_end_s": 6.404,
+      "start_s": 4.547,
+      "end_s": 6.544,
+      "frame_a": 136,
+      "frame_b": 196,
+      "sfx": null
+    },
+    {
+      "index": 2,
+      "id": "t03",
+      "recipe": "lidi_story",
+      "badge": "ATURAN: YANG DEPAN",
+      "text": "Aturan cuma wajibkan yang depan.",
+      "ptr": [
+        [
+          360,
+          720
+        ],
+        "UU LLAJ"
+      ],
+      "objects": [
+        "buku_uu",
+        "ikon_depan",
+        "ikon_belakang"
+      ],
+      "scene": "law_book",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 6.644,
+      "speech_end_s": 9.273,
+      "start_s": 6.544,
+      "end_s": 9.813,
+      "frame_a": 196,
+      "frame_b": 294,
+      "sfx": [
+        "stamp",
+        0.4
+      ]
+    },
+    {
+      "index": 3,
+      "id": "t04",
+      "recipe": "lidi_story",
+      "badge": "PASAL 106 AYAT 6",
+      "text": "Pasal 106: sopir dan sebelahnya.",
+      "ptr": [
+        [
+          360,
+          720
+        ],
+        "PASAL 106"
+      ],
+      "objects": [
+        "buku_uu",
+        "ikon_depan",
+        "ikon_belakang"
+      ],
+      "scene": "law_book",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 9.913,
+      "speech_end_s": 11.738,
+      "start_s": 9.813,
+      "end_s": 11.878,
+      "frame_a": 294,
+      "frame_b": 356,
+      "sfx": null
+    },
+    {
+      "index": 4,
+      "id": "t05",
+      "recipe": "lidi_story",
+      "badge": "FISIKA",
+      "text": "Fisika tak membaca pasal.",
+      "ptr": [
+        [
+          420,
+          640
+        ],
+        "HUKUM GERAK"
+      ],
+      "objects": [
+        "papan_rumus",
+        "kamu",
+        "buku_uu"
+      ],
+      "scene": "physics_card",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 11.978,
+      "speech_end_s": 13.042,
+      "start_s": 11.878,
+      "end_s": 13.682,
+      "frame_a": 356,
+      "frame_b": 410,
+      "sfx": [
+        "riser",
+        0.5
+      ]
+    },
+    {
+      "index": 5,
+      "id": "t06",
+      "recipe": "lidi_story",
+      "badge": "60 KM/JAM",
+      "text": "Bisakah kamu selamat? 60 km per jam.",
+      "ptr": [
+        [
+          800,
+          1030
+        ],
+        "TABRAKAN"
+      ],
+      "objects": [
+        "mobil",
+        "tembok_beton",
+        "spidometer"
+      ],
+      "scene": "crash_60",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 13.782,
+      "speech_end_s": 15.757,
+      "start_s": 13.682,
+      "end_s": 16.647,
+      "frame_a": 410,
+      "frame_b": 499,
+      "sfx": [
+        "crash",
+        0.75
+      ]
+    },
+    {
+      "index": 6,
+      "id": "t07",
+      "recipe": "lidi_story",
+      "badge": "MOBIL BERHENTI",
+      "text": "Mobil berhenti. Tubuhmu tidak.",
+      "ptr": [
+        [
+          420,
+          900
+        ],
+        "TUBUHMU"
+      ],
+      "objects": [
+        "mobil",
+        "kamu",
+        "panah_gerak"
+      ],
+      "scene": "car_stops",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 16.747,
+      "speech_end_s": 18.656,
+      "start_s": 16.647,
+      "end_s": 18.796,
+      "frame_a": 499,
+      "frame_b": 564,
+      "sfx": null
+    },
+    {
+      "index": 7,
+      "id": "t08",
+      "recipe": "lidi_story",
+      "badge": "17 METER/DETIK",
+      "text": "Meluncur 17 meter per detik.",
+      "ptr": [
+        [
+          540,
+          820
+        ],
+        "TERUS MELUNCUR"
+      ],
+      "objects": [
+        "kamu",
+        "angka_17",
+        "garis_laju"
+      ],
+      "scene": "body_flies",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 18.896,
+      "speech_end_s": 20.881,
+      "start_s": 18.796,
+      "end_s": 21.036,
+      "frame_a": 564,
+      "frame_b": 631,
+      "sfx": null
+    },
+    {
+      "index": 8,
+      "id": "t09",
+      "recipe": "lidi_story",
+      "badge": "HITUNGAN KAMI",
+      "text": "Hitungan kami: henti dalam 15 senti,",
+      "ptr": [
+        [
+          540,
+          760
+        ],
+        "JARAK HENTI"
+      ],
+      "objects": [
+        "beban_60kg",
+        "beban_5ton",
+        "penggaris_15cm"
+      ],
+      "scene": "calc_force",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 21.136,
+      "speech_end_s": 23.906,
+      "start_s": 21.036,
+      "end_s": 24.046,
+      "frame_a": 631,
+      "frame_b": 721,
+      "sfx": null
+    },
+    {
+      "index": 9,
+      "id": "t10",
+      "recipe": "lidi_story",
+      "badge": "±5 TON",
+      "text": "60 kilo menghantam seperti lima ton.",
+      "ptr": [
+        [
+          540,
+          760
+        ],
+        "GAYA BENTURAN"
+      ],
+      "objects": [
+        "beban_60kg",
+        "beban_5ton",
+        "penggaris_15cm"
+      ],
+      "scene": "calc_force",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 24.146,
+      "speech_end_s": 26.8,
+      "start_s": 24.046,
+      "end_s": 27.54,
+      "frame_a": 721,
+      "frame_b": 826,
+      "sfx": [
+        "thud",
+        0.6
+      ]
+    },
+    {
+      "index": 10,
+      "id": "t11",
+      "recipe": "lidi_story",
+      "badge": "SEBERAT GAJAH",
+      "text": "Seberat gajah.",
+      "ptr": [
+        [
+          520,
+          960
+        ],
+        "GAJAH"
+      ],
+      "objects": [
+        "gajah",
+        "kamu",
+        "label_5ton"
+      ],
+      "scene": "elephant",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 27.64,
+      "speech_end_s": 28.603,
+      "start_s": 27.54,
+      "end_s": 28.743,
+      "frame_a": 826,
+      "frame_b": 862,
+      "sfx": null
+    },
+    {
+      "index": 11,
+      "id": "t12",
+      "recipe": "lidi_story",
+      "badge": "DITAHAN TANGAN?",
+      "text": "Ditahan tangan? Tak sanggup.",
+      "ptr": [
+        [
+          640,
+          880
+        ],
+        "LENGANMU"
+      ],
+      "objects": [
+        "kamu",
+        "jok_depan",
+        "panah_gaya",
+        "lengan"
+      ],
+      "scene": "arms_hold",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 28.843,
+      "speech_end_s": 30.464,
+      "start_s": 28.743,
+      "end_s": 30.604,
+      "frame_a": 862,
+      "frame_b": 918,
+      "sfx": null
+    },
+    {
+      "index": 12,
+      "id": "t13",
+      "recipe": "lidi_story",
+      "badge": "KURSI DEPAN",
+      "text": "Kamu menghantam kursi depan.",
+      "ptr": [
+        [
+          700,
+          880
+        ],
+        "BENTURAN"
+      ],
+      "objects": [
+        "kamu",
+        "jok_depan",
+        "benturan"
+      ],
+      "scene": "front_seat",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 30.704,
+      "speech_end_s": 32.379,
+      "start_s": 30.604,
+      "end_s": 32.519,
+      "frame_a": 918,
+      "frame_b": 976,
+      "sfx": null
+    },
+    {
+      "index": 13,
+      "id": "t14",
+      "recipe": "lidi_story",
+      "badge": "IKUT TERLUKA",
+      "text": "Orang di depan ikut terluka.",
+      "ptr": [
+        [
+          720,
+          860
+        ],
+        "PENGEMUDI"
+      ],
+      "objects": [
+        "pengemudi",
+        "setir",
+        "jok_depan",
+        "kamu"
+      ],
+      "scene": "front_hurt",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 32.619,
+      "speech_end_s": 34.051,
+      "start_s": 32.519,
+      "end_s": 34.191,
+      "frame_a": 976,
+      "frame_b": 1026,
+      "sfx": null
+    },
+    {
+      "index": 14,
+      "id": "t15",
+      "recipe": "lidi_story",
+      "badge": "DENGAN SABUK",
+      "text": "Pakai sabuk, tubuhmu ikut melambat.",
+      "ptr": [
+        [
+          380,
+          860
+        ],
+        "SABUK"
+      ],
+      "objects": [
+        "kamu",
+        "sabuk",
+        "mobil",
+        "grafik_gaya"
+      ],
+      "scene": "belt_on",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 34.291,
+      "speech_end_s": 36.135,
+      "start_s": 34.191,
+      "end_s": 36.275,
+      "frame_a": 1026,
+      "frame_b": 1088,
+      "sfx": null
+    },
+    {
+      "index": 15,
+      "id": "t16",
+      "recipe": "lidi_story",
+      "badge": "GAYA ±1/4",
+      "text": "Gayanya tinggal seperempat.",
+      "ptr": [
+        [
+          380,
+          860
+        ],
+        "GAYA TURUN"
+      ],
+      "objects": [
+        "kamu",
+        "sabuk",
+        "mobil",
+        "grafik_gaya"
+      ],
+      "scene": "belt_on",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 36.375,
+      "speech_end_s": 37.626,
+      "start_s": 36.275,
+      "end_s": 38.216,
+      "frame_a": 1088,
+      "frame_b": 1146,
+      "sfx": [
+        "click",
+        0.45
+      ]
+    },
+    {
+      "index": 16,
+      "id": "t17",
+      "recipe": "lidi_story",
+      "badge": "PERKIRAAN",
+      "text": "Catatan: perkiraan kasar.",
+      "ptr": [
+        [
+          540,
+          700
+        ],
+        "ASUMSI"
+      ],
+      "objects": [
+        "catatan",
+        "kamu",
+        "penggaris"
+      ],
+      "scene": "boundary",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 38.316,
+      "speech_end_s": 40.019,
+      "start_s": 38.216,
+      "end_s": 40.159,
+      "frame_a": 1146,
+      "frame_b": 1205,
+      "sfx": null
+    },
+    {
+      "index": 17,
+      "id": "t18",
+      "recipe": "lidi_story",
+      "badge": "KLIK!",
+      "text": "Klik dua detik, tubuhmu tertahan.",
+      "ptr": [
+        [
+          430,
+          840
+        ],
+        "SABUK"
+      ],
+      "objects": [
+        "kamu",
+        "sabuk",
+        "jok_belakang"
+      ],
+      "scene": "closing",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": true,
+      "speech_start_s": 40.259,
+      "speech_end_s": 42.065,
+      "start_s": 40.159,
+      "end_s": 42.205,
+      "frame_a": 1205,
+      "frame_b": 1266,
+      "sfx": null
+    },
+    {
+      "index": 18,
+      "id": "t19",
+      "recipe": "ab_poll_stage",
+      "badge": "KAMU YANG MANA?",
+      "text": "Kamu yang mana?",
+      "ptr": [
+        [
+          540,
+          640
+        ],
+        ""
+      ],
+      "objects": [
+        "kamu",
+        "ikon_sabuk",
+        "ikon_lepas"
+      ],
+      "scene": "poll",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 42.305,
+      "speech_end_s": 43.014,
+      "start_s": 42.205,
+      "end_s": 43.454,
+      "frame_a": 1266,
+      "frame_b": 1304,
+      "sfx": [
+        "pop",
+        0.3
+      ]
+    },
+    {
+      "index": 19,
+      "id": "t20",
+      "recipe": "cta_white_stage",
+      "badge": "KIRIM KE TEMANMU",
+      "text": "Kirim ke temanmu. Ingat,",
+      "ptr": [
+        [
+          540,
+          900
+        ],
+        ""
+      ],
+      "objects": [
+        "kamu",
+        "jok_belakang"
+      ],
+      "scene": "cta",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 43.554,
+      "speech_end_s": 44.989,
+      "start_s": 43.454,
+      "end_s": 45.239,
+      "frame_a": 1304,
+      "frame_b": 1357,
+      "sfx": null
+    }
+  ],
+  "sfx_pockets": [
+    {
+      "after_shot": "t01",
+      "key": "impact",
+      "pocket_s": 0.6,
+      "old_t": 3.737,
+      "t": 3.847
+    },
+    {
+      "after_shot": "t03",
+      "key": "stamp",
+      "pocket_s": 0.4,
+      "old_t": 8.419,
+      "t": 9.313
+    },
+    {
+      "after_shot": "t05",
+      "key": "riser",
+      "pocket_s": 0.5,
+      "old_t": 11.383,
+      "t": 13.082
+    },
+    {
+      "after_shot": "t06",
+      "key": "crash",
+      "pocket_s": 0.75,
+      "old_t": 13.292,
+      "t": 15.797
+    },
+    {
+      "after_shot": "t10",
+      "key": "thud",
+      "pocket_s": 0.6,
+      "old_t": 23.153,
+      "t": 26.84
+    },
+    {
+      "after_shot": "t16",
+      "key": "click",
+      "pocket_s": 0.45,
+      "old_t": 32.77,
+      "t": 37.666
+    },
+    {
+      "after_shot": "t19",
+      "key": "pop",
+      "pocket_s": 0.3,
+      "old_t": 37.355,
+      "t": 43.054
+    }
+  ],
+  "speech_share": 0.71
+}

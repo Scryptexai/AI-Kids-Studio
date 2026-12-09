@@ -1,0 +1,754 @@
+{
+  "episode_id": "KT-N3",
+  "duration_s": 45.226,
+  "fps": 30,
+  "total_frames": 1357,
+  "shot_count": 20,
+  "shots": [
+    {
+      "index": 0,
+      "id": "t01",
+      "recipe": "lidi_story",
+      "badge": "API DI POMPA",
+      "text": "Isi bensin, masuk mobil sebentar. Lalu api.",
+      "ptr": [
+        [
+          640,
+          1000
+        ],
+        ""
+      ],
+      "objects": [
+        "pompa_bensin",
+        "nosel",
+        "api",
+        "kamu",
+        "mobil"
+      ],
+      "scene": "spbu_fire",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 0.0,
+      "speech_end_s": 2.672,
+      "start_s": 0.0,
+      "end_s": 3.612,
+      "frame_a": 0,
+      "frame_b": 108,
+      "sfx": [
+        "flame",
+        0.8
+      ]
+    },
+    {
+      "index": 1,
+      "id": "t02",
+      "recipe": "lidi_story",
+      "badge": "DILARANG MAIN HP",
+      "text": "Semua takut main HP di SPBU.",
+      "ptr": [
+        [
+          300,
+          600
+        ],
+        "STIKER"
+      ],
+      "objects": [
+        "stiker_dilarang_hp",
+        "hp",
+        "kamu",
+        "pompa_bensin"
+      ],
+      "scene": "no_phone",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 3.712,
+      "speech_end_s": 5.643,
+      "start_s": 3.612,
+      "end_s": 5.783,
+      "frame_a": 108,
+      "frame_b": 173,
+      "sfx": null
+    },
+    {
+      "index": 2,
+      "id": "t03",
+      "recipe": "lidi_story",
+      "badge": "KAMI CARI KASUSNYA",
+      "text": "Kami cari kasusnya.",
+      "ptr": [
+        [
+          520,
+          780
+        ],
+        "ARSIP BERITA"
+      ],
+      "objects": [
+        "kamu",
+        "kaca_pembesar",
+        "tumpukan_berita"
+      ],
+      "scene": "search_cases",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 5.883,
+      "speech_end_s": 6.892,
+      "start_s": 5.783,
+      "end_s": 7.032,
+      "frame_a": 173,
+      "frame_b": 211,
+      "sfx": null
+    },
+    {
+      "index": 3,
+      "id": "t04",
+      "recipe": "lidi_story",
+      "badge": "±200 KEBAKARAN",
+      "text": "PEI mencatat hampir 200 kebakaran.",
+      "ptr": [
+        [
+          420,
+          760
+        ],
+        "LAPORAN PEI"
+      ],
+      "objects": [
+        "laporan",
+        "angka_200",
+        "ikon_api"
+      ],
+      "scene": "pei_report",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 7.132,
+      "speech_end_s": 9.229,
+      "start_s": 7.032,
+      "end_s": 9.129,
+      "frame_a": 211,
+      "frame_b": 274,
+      "sfx": null
+    },
+    {
+      "index": 4,
+      "id": "t05",
+      "recipe": "lidi_story",
+      "badge": "DARI HP: 0",
+      "text": "Dari HP? Nol kasus.",
+      "ptr": [
+        [
+          420,
+          760
+        ],
+        "HP"
+      ],
+      "objects": [
+        "hp",
+        "angka_0",
+        "silang"
+      ],
+      "scene": "phone_zero",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 9.229,
+      "speech_end_s": 10.441,
+      "start_s": 9.129,
+      "end_s": 10.981,
+      "frame_a": 274,
+      "frame_b": 329,
+      "sfx": [
+        "ding",
+        0.4
+      ]
+    },
+    {
+      "index": 5,
+      "id": "t06",
+      "recipe": "lidi_story",
+      "badge": "LISTRIK STATIS",
+      "text": "Pelakunya: listrik statis tubuhmu.",
+      "ptr": [
+        [
+          540,
+          800
+        ],
+        "TUBUHMU"
+      ],
+      "objects": [
+        "kamu",
+        "muatan_statis",
+        "petir_listrik"
+      ],
+      "scene": "static_reveal",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 11.081,
+      "speech_end_s": 14.018,
+      "start_s": 10.981,
+      "end_s": 14.558,
+      "frame_a": 329,
+      "frame_b": 437,
+      "sfx": [
+        "zap",
+        0.4
+      ]
+    },
+    {
+      "index": 6,
+      "id": "t07",
+      "recipe": "lidi_story",
+      "badge": "MASUK MOBIL",
+      "text": "Saat menunggu, kamu masuk mobil.",
+      "ptr": [
+        [
+          620,
+          1060
+        ],
+        "PINTU"
+      ],
+      "objects": [
+        "mobil",
+        "pintu",
+        "kamu",
+        "nosel",
+        "pompa_bensin"
+      ],
+      "scene": "enter_car",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 14.658,
+      "speech_end_s": 17.117,
+      "start_s": 14.558,
+      "end_s": 17.257,
+      "frame_a": 437,
+      "frame_b": 518,
+      "sfx": null
+    },
+    {
+      "index": 7,
+      "id": "t08",
+      "recipe": "lidi_story",
+      "badge": "GESEKAN",
+      "text": "Jaketmu bergesekan dengan jok.",
+      "ptr": [
+        [
+          540,
+          900
+        ],
+        "JOK"
+      ],
+      "objects": [
+        "jok",
+        "kamu",
+        "muatan_statis",
+        "gesekan"
+      ],
+      "scene": "rub_seat",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 17.357,
+      "speech_end_s": 19.12,
+      "start_s": 17.257,
+      "end_s": 19.26,
+      "frame_a": 518,
+      "frame_b": 578,
+      "sfx": null
+    },
+    {
+      "index": 8,
+      "id": "t09",
+      "recipe": "lidi_story",
+      "badge": "±15.000 VOLT",
+      "text": "Tubuhmu menyimpan belasan ribu volt.",
+      "ptr": [
+        [
+          480,
+          800
+        ],
+        "TEGANGAN"
+      ],
+      "objects": [
+        "kamu",
+        "angka_volt",
+        "voltmeter"
+      ],
+      "scene": "volts",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 19.36,
+      "speech_end_s": 21.317,
+      "start_s": 19.26,
+      "end_s": 21.957,
+      "frame_a": 578,
+      "frame_b": 659,
+      "sfx": [
+        "riser",
+        0.5
+      ]
+    },
+    {
+      "index": 9,
+      "id": "t10",
+      "recipe": "lidi_story",
+      "badge": "PEGANG NOSEL",
+      "text": "Kamu keluar, memegang nosel,",
+      "ptr": [
+        [
+          520,
+          1080
+        ],
+        "NOSEL"
+      ],
+      "objects": [
+        "kamu",
+        "nosel",
+        "mobil",
+        "tangan"
+      ],
+      "scene": "touch_nozzle",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 22.057,
+      "speech_end_s": 23.875,
+      "start_s": 21.957,
+      "end_s": 24.015,
+      "frame_a": 659,
+      "frame_b": 720,
+      "sfx": null
+    },
+    {
+      "index": 10,
+      "id": "t11",
+      "recipe": "lidi_story",
+      "badge": "UAP MENYALA",
+      "text": "zap. Uap bensin menyala.",
+      "ptr": [
+        [
+          560,
+          1080
+        ],
+        "PERCIKAN"
+      ],
+      "objects": [
+        "percikan",
+        "uap_bensin",
+        "api",
+        "nosel"
+      ],
+      "scene": "zap_fire",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 24.115,
+      "speech_end_s": 25.901,
+      "start_s": 24.015,
+      "end_s": 26.741,
+      "frame_a": 720,
+      "frame_b": 802,
+      "sfx": [
+        "impact",
+        0.7
+      ]
+    },
+    {
+      "index": 11,
+      "id": "t12",
+      "recipe": "lidi_story",
+      "badge": "HITUNGAN KAMI",
+      "text": "Bisakah dicegah? Percikanmu 17 milijoule.",
+      "ptr": [
+        [
+          540,
+          760
+        ],
+        "PERCIKANMU"
+      ],
+      "objects": [
+        "bar_percikan",
+        "bar_uap",
+        "percikan_ikon",
+        "uap_ikon"
+      ],
+      "scene": "calc_energy",
+      "p_range": [
+        0.0,
+        0.5
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 26.841,
+      "speech_end_s": 29.825,
+      "start_s": 26.741,
+      "end_s": 29.965,
+      "frame_a": 802,
+      "frame_b": 899,
+      "sfx": null
+    },
+    {
+      "index": 12,
+      "id": "t13",
+      "recipe": "lidi_story",
+      "badge": "CUKUP 0,2 mJ",
+      "text": "Uap bensin cukup 0,2.",
+      "ptr": [
+        [
+          540,
+          760
+        ],
+        "UAP BENSIN"
+      ],
+      "objects": [
+        "bar_percikan",
+        "bar_uap",
+        "percikan_ikon",
+        "uap_ikon"
+      ],
+      "scene": "calc_energy",
+      "p_range": [
+        0.5,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 30.065,
+      "speech_end_s": 31.945,
+      "start_s": 29.965,
+      "end_s": 32.085,
+      "frame_a": 899,
+      "frame_b": 963,
+      "sfx": null
+    },
+    {
+      "index": 13,
+      "id": "t14",
+      "recipe": "lidi_story",
+      "badge": "80 KALI",
+      "text": "Itu 80 kali lebih dari cukup.",
+      "ptr": [
+        [
+          540,
+          700
+        ],
+        "80x"
+      ],
+      "objects": [
+        "angka_80",
+        "bar_percikan",
+        "bar_uap",
+        "kamu"
+      ],
+      "scene": "ratio_80",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 32.185,
+      "speech_end_s": 34.172,
+      "start_s": 32.085,
+      "end_s": 34.312,
+      "frame_a": 963,
+      "frame_b": 1029,
+      "sfx": null
+    },
+    {
+      "index": 14,
+      "id": "t15",
+      "recipe": "lidi_story",
+      "badge": "SENTUH LOGAM DULU",
+      "text": "Sentuh logam mobil dulu.",
+      "ptr": [
+        [
+          560,
+          1000
+        ],
+        "BODI MOBIL"
+      ],
+      "objects": [
+        "kamu",
+        "bodi_logam",
+        "mobil",
+        "centang"
+      ],
+      "scene": "touch_metal",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 34.412,
+      "speech_end_s": 35.576,
+      "start_s": 34.312,
+      "end_s": 36.166,
+      "frame_a": 1029,
+      "frame_b": 1085,
+      "sfx": [
+        "click",
+        0.45
+      ]
+    },
+    {
+      "index": 15,
+      "id": "t16",
+      "recipe": "lidi_story",
+      "badge": "JANGAN MASUK",
+      "text": "Jangan masuk mobil saat mengisi.",
+      "ptr": [
+        [
+          640,
+          1000
+        ],
+        "PINTU"
+      ],
+      "objects": [
+        "kamu",
+        "pintu_tertutup",
+        "nosel",
+        "silang_pintu"
+      ],
+      "scene": "stay_out",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 36.266,
+      "speech_end_s": 37.813,
+      "start_s": 36.166,
+      "end_s": 37.953,
+      "frame_a": 1085,
+      "frame_b": 1139,
+      "sfx": null
+    },
+    {
+      "index": 16,
+      "id": "t17",
+      "recipe": "lidi_story",
+      "badge": "HP TETAP DILARANG",
+      "text": "HP tetap dilarang: bikin lengah.",
+      "ptr": [
+        [
+          520,
+          760
+        ],
+        "LENGAH"
+      ],
+      "objects": [
+        "hp",
+        "stiker_dilarang_hp",
+        "kamu"
+      ],
+      "scene": "boundary",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": true,
+      "closing": false,
+      "speech_start_s": 38.053,
+      "speech_end_s": 39.954,
+      "start_s": 37.953,
+      "end_s": 40.094,
+      "frame_a": 1139,
+      "frame_b": 1203,
+      "sfx": null
+    },
+    {
+      "index": 17,
+      "id": "t18",
+      "recipe": "lidi_story",
+      "badge": "BAHAYA DI TUBUHMU",
+      "text": "Bahayanya ada di tubuhmu.",
+      "ptr": [
+        [
+          540,
+          900
+        ],
+        "MUATAN"
+      ],
+      "objects": [
+        "kamu",
+        "muatan_statis",
+        "pompa_bensin"
+      ],
+      "scene": "closing",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": true,
+      "speech_start_s": 40.194,
+      "speech_end_s": 41.453,
+      "start_s": 40.094,
+      "end_s": 41.593,
+      "frame_a": 1203,
+      "frame_b": 1248,
+      "sfx": null
+    },
+    {
+      "index": 18,
+      "id": "t19",
+      "recipe": "ab_poll_stage",
+      "badge": "MENURUTMU?",
+      "text": "Menurutmu?",
+      "ptr": [
+        [
+          540,
+          640
+        ],
+        ""
+      ],
+      "objects": [
+        "kamu",
+        "hp",
+        "mobil_ikon"
+      ],
+      "scene": "poll",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 41.693,
+      "speech_end_s": 42.225,
+      "start_s": 41.593,
+      "end_s": 42.665,
+      "frame_a": 1248,
+      "frame_b": 1280,
+      "sfx": [
+        "pop",
+        0.3
+      ]
+    },
+    {
+      "index": 19,
+      "id": "t20",
+      "recipe": "cta_white_stage",
+      "badge": "SIMPAN VIDEO INI",
+      "text": "Simpan video ini. Karena di SPBU,",
+      "ptr": [
+        [
+          540,
+          900
+        ],
+        ""
+      ],
+      "objects": [
+        "kamu",
+        "pompa_bensin"
+      ],
+      "scene": "cta",
+      "p_range": [
+        0.0,
+        1.0
+      ],
+      "boundary": false,
+      "closing": false,
+      "speech_start_s": 42.765,
+      "speech_end_s": 44.976,
+      "start_s": 42.665,
+      "end_s": 45.226,
+      "frame_a": 1280,
+      "frame_b": 1357,
+      "sfx": null
+    }
+  ],
+  "sfx_pockets": [
+    {
+      "after_shot": "t01",
+      "key": "flame",
+      "pocket_s": 0.8,
+      "old_t": 2.599,
+      "t": 2.712
+    },
+    {
+      "after_shot": "t05",
+      "key": "ding",
+      "pocket_s": 0.4,
+      "old_t": 8.971,
+      "t": 10.481
+    },
+    {
+      "after_shot": "t06",
+      "key": "zap",
+      "pocket_s": 0.4,
+      "old_t": 11.981,
+      "t": 14.058
+    },
+    {
+      "after_shot": "t09",
+      "key": "riser",
+      "pocket_s": 0.5,
+      "old_t": 18.607,
+      "t": 21.357
+    },
+    {
+      "after_shot": "t11",
+      "key": "impact",
+      "pocket_s": 0.7,
+      "old_t": 22.449,
+      "t": 25.941
+    },
+    {
+      "after_shot": "t15",
+      "key": "click",
+      "pocket_s": 0.45,
+      "old_t": 30.987,
+      "t": 35.616
+    },
+    {
+      "after_shot": "t19",
+      "key": "pop",
+      "pocket_s": 0.3,
+      "old_t": 36.751,
+      "t": 42.265
+    }
+  ],
+  "speech_share": 0.726
+}

@@ -266,6 +266,73 @@ SFX_KEYS = {
 }
 
 
+# ----------------------------------------------------------------------------- V13 Sains & Survival (lidi)
+def rumble_strip(r):    # tyres over the rumble strip: fast low brrrt that wakes the driver
+    t = _t(0.75)
+    car = np.sign(np.sin(TAU * 34 * t)) * 0.5 + np.sin(TAU * 68 * t) * 0.5
+    x = dsp.lp(car + 0.3 * _noise(len(t), r), 900) * _env(t, 0.02, 0.5)
+    return _norm(x, 0.6)
+
+
+def heartbeat(r):       # two dull thumps (lub-dub)
+    t = _t(0.55)
+    out = np.zeros_like(t)
+    for st, a in ((0.0, 1.0), (0.2, 0.7)):
+        tt = np.clip(t - st, 0, None)
+        out += a * np.sin(TAU * (42 + 30 * np.exp(-tt * 30)) * tt) * _env(tt, 0.004, 0.07) * (t >= st)
+    return _norm(out, 0.75)
+
+
+def crash(r):           # car crash: impact + glass + metal scrape
+    t = _t(0.9)
+    hit = np.sin(TAU * (55 + 90 * np.exp(-t * 12)) * t) * _env(t, 0.002, 0.2)
+    glass = dsp.bp(_noise(len(t), r), 3000, 9000) * _env(t, 0.004, 0.18) * (0.6 + 0.4 * np.sin(TAU * 31 * t))
+    metal = dsp.bp(_noise(len(t), r), 600, 2400) * _env(t, 0.01, 0.35) * 0.5
+    return _norm(hit + 0.5 * glass + metal, 0.85)
+
+
+def thud(r):            # body slams into the seat back
+    t = _t(0.6)
+    x = np.sin(TAU * (70 + 60 * np.exp(-t * 25)) * t) * _env(t, 0.002, 0.12)
+    x += dsp.lp(_noise(len(t), r), 300) * _env(t, 0.002, 0.08) * 0.6
+    return _norm(x, 0.8)
+
+
+def click(r):           # seat-belt buckle: two sharp metallic clicks
+    t = _t(0.45)
+    out = np.zeros_like(t)
+    for st in (0.0, 0.07):
+        tt = np.clip(t - st, 0, None)
+        out += dsp.bp(_noise(len(t), r), 2500, 8000) * _env(tt, 0.0005, 0.012) * (t >= st)
+        out += np.sin(TAU * 3200 * tt) * _env(tt, 0.0005, 0.02) * (t >= st) * 0.5
+    return _norm(out, 0.7)
+
+
+def flame(r):           # fuel vapour ignites: whoomp + crackle
+    t = _t(0.85)
+    whoomp = dsp.lp(_noise(len(t), r), 500) * _env(t, 0.05, 0.3)
+    crackle = dsp.bp(_noise(len(t), r), 1500, 6000) * (r.random(len(t)) > 0.995) * 3.0 * _env(t, 0.05, 0.5)
+    return _norm(whoomp + crackle, 0.8)
+
+
+def zap(r):             # static discharge: short buzzy snap
+    t = _t(0.4)
+    x = np.sign(np.sin(TAU * (900 - 600 * t / t[-1]) * t)) * _env(t, 0.001, 0.05)
+    x += dsp.bp(_noise(len(t), r), 2000, 9000) * _env(t, 0.0005, 0.02)
+    return _norm(x, 0.6)
+
+
+SFX_KEYS.update({
+    "rumble_strip": (rumble_strip, "ban melindas pita penggaduh (pengemudi tersentak)"),
+    "heartbeat": (heartbeat, "detak jantung"),
+    "crash": (crash, "tabrakan mobil"),
+    "thud": (thud, "tubuh menghantam jok"),
+    "click": (click, "klik gesper sabuk"),
+    "flame": (flame, "uap bensin menyala"),
+    "zap": (zap, "percikan listrik statis"),
+})
+
+
 def make(key: str, seed: int = 7) -> np.ndarray:
     fn, _ = SFX_KEYS[key]
     x = fn(np.random.default_rng(seed)).astype(np.float64)

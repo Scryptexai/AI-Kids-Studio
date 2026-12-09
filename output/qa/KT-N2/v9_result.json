@@ -1,0 +1,11 @@
+{
+  "episode_id": "KT-N2",
+  "master_mp4": "/home/user/AI-Kids-Studio/output/KT-N2_master.mp4",
+  "thumbnail_jpg": "/home/user/AI-Kids-Studio/upload/thumbs/KT-N2_thumbnail.jpg",
+  "duration_s": 45.239,
+  "total_frames": 1357,
+  "fps": 30,
+  "bytes": 8144464,
+  "sha256": "7ff3641bde8d5838cbe97a5144df72bc2a744b37c35f0e2dc225b169549db68d",
+  "qa_headline": "SPECS 1080x1920 30/1 fps, 1357 frames, 45.233 s; audio: aac 48000 Hz 2ch | LOUDNESS I:         -14.0 LUFS | LRA:         2.0 LU | Peak:       -1.4 dBFS | SILENCES none | FRAMES 1357; black []; unplanned white []; frozen spans >=12f []"
+}
