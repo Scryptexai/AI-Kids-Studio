@@ -1,9 +1,12 @@
 {
   "episode": "KT-K3",
   "post_id": "6b12a8492a9a657b7ced0244",
-  "status": "requested",
+  "status": "error",
   "approved": true,
   "scheduled_for": "2026-12-07T08:00:00",
   "replaced_by": "KT-K3 (remake gaya orang lidi sinematik V13, jadwal baru menyusul)",
-  "reason": "Pivot visual ke gaya orang lidi (stickman) sinematik atas keputusan kreator; versi V12 3D ditarik sebelum tayang."
+  "reason": "Pivot visual ke gaya orang lidi (stickman) sinematik atas keputusan kreator; versi V12 3D ditarik sebelum tayang.",
+  "http_status": 400,
+  "response": "{\"error\":\"Published posts cannot be deleted. To delete it from the platforms, use POST /v1/posts/6b12a8492a9a657b7ced0244/unpublish (not supported on Instagram, TikTok or Snapchat).\",\"type\":\"invalid_request_error\",\"code\":\"invalid_resource_state\"}",
+  "processed_at": "2026-12-09T10:48:30Z"
 }

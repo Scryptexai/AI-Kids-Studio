@@ -135,13 +135,13 @@
     "scheduled_for": "2026-12-06T08:00:00",
     "sha256": "8c17e5c8a29681d1cbbb6a17da69993448d9b8e1f933867e4c4929d93846776a",
     "slot": "PAGI_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": "6b110f181c3ee856b4fc9f80",
     "timezone": "Asia/Makassar",
     "title": "Zero ODOL 2027: Sopir Protes, Jalan Rusak 16x Lebih Cepat. Kamu Pihak Mana? #Shorts",
     "uploaded_at": "2026-12-04T11:47:13Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1796384829503_b10652534e3cfd4f_KT-K1_1080x1920_v12_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=9iebYTxYck0"
   },
   "KT-K2": {
     "drive_file_id": "1FZUIHA_Deq4biljXRcjLyiWgPzgL951h",
@@ -151,13 +151,13 @@
     "scheduled_for": "2026-12-06T20:30:00",
     "sha256": "3d79a22e29e68ad0c764c96f553fabe098aec3c64764f02fdbc5f27b8358b92f",
     "slot": "MALAM_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": "6b110f1c1346c7f912b26d80",
     "timezone": "Asia/Makassar",
     "title": "Sound Horeg 135 dB: Kami Hitung Jarak Aman dari Speakernya #Shorts",
     "uploaded_at": "2026-12-04T11:47:18Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1796384834215_905d4ee1137060de_KT-K2_1080x1920_v12_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=Q_JSCljGvv8"
   },
   "KT-K3": {
     "drive_file_id": "1YQWENIyqAV3Z0FPuwTXnSVZBfgbvwsc-",
@@ -167,13 +167,13 @@
     "scheduled_for": "2026-12-07T08:00:00",
     "sha256": "e82a00261a84047170d836c3d056a7a5ce089197ef3d80b21c970397783c4585",
     "slot": "PAGI_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": "6b110f201c3ee856b4fc9fad",
     "timezone": "Asia/Makassar",
     "title": "PLTN Pertama Indonesia 2032: Apa yang Sebenarnya Gagal di Fukushima? #Shorts",
     "uploaded_at": "2026-12-04T11:47:23Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1796384838782_a4b222ab73e3a14b_KT-K3_1080x1920_v12_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=LmzUzQ5_slk"
   },
   "KT-L01": {
     "drive_file_id": "16Ect-mGTI4gkUpOQbuU8-5hK2M1CKUJs",
@@ -663,12 +663,12 @@
     "scheduled_for": "2026-12-04T20:30:00",
     "sha256": "8218356d94765be2c1aa2c6fc0a462170b787ce8a3935e1ee62f2cf98c600c25",
     "slot": "MALAM_SHORT",
-    "status": "scheduled",
+    "status": "published",
     "superseded_post_id": null,
     "timezone": "Asia/Makassar",
     "title": "Pohon Besar Ini Roboh Tanpa Ditebang — Kenali 4 Tanda Pohon Rawan Tumbang #Shorts",
     "uploaded_at": "2026-12-01T03:34:15Z",
     "video_url_in_zernio": "https://media.zernio.com/temp/1796096051827_da044ce2bb4000f2_KT-W3_1080x1920_v10_master.mp4",
-    "youtube_url": null
+    "youtube_url": "https://www.youtube.com/watch?v=GyWKJbRgSuI"
   }
 }
