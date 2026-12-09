@@ -396,13 +396,16 @@ def sha256_path(path: pathlib.Path) -> str:
     return h.hexdigest()
 
 
+STUDIO_ENGINES = {"ai-kids-studio-3d-cpp", "ai-kids-studio-lidi-2d"}   # 3D (V6-V12) + 2D lidi sinematik (V13)
+
+
 def validate_studio_provenance(meta: dict) -> list:
     errs = []
     prov = meta.get("render_provenance")
     if not isinstance(prov, dict):
         return ["render_provenance wajib ada pada metadata upload"]
-    if prov.get("engine") != "ai-kids-studio-3d-cpp":
-        errs.append("engine render wajib 'ai-kids-studio-3d-cpp'")
+    if prov.get("engine") not in STUDIO_ENGINES:
+        errs.append(f"engine render wajib salah satu dari {sorted(STUDIO_ENGINES)}")
     ep_entrypoint = prov.get("entrypoint", "")
     if not ep_entrypoint or not (ROOT / ep_entrypoint).is_file():
         errs.append(f"entrypoint render tidak ditemukan di repo: {ep_entrypoint}")

@@ -1,0 +1,37 @@
+{
+  "episode": "KT-N3",
+  "slot_label": "PAGI_SHORT",
+  "video": "KT-N3_1080x1920_v13_master.mp4",
+  "thumbnail": "KT-N3_thumbnail.jpg",
+  "drive_file_id": "1Am-6ETMd07JdU4wrCJyEjFScjoOgHSD0",
+  "size_bytes": 9611600,
+  "sha256": "98333a07511ce770f4fed6c1b3bdaadfd2ae115592a05e15978acee92a12f27d",
+  "title": "Larangan HP di SPBU: Hampir 200 Kebakaran, Pelakunya Listrik Statis dari Tubuhmu #Shorts",
+  "hook": "Isi bensin, masuk mobil sebentar. Lalu api.",
+  "description": "Isi bensin, masuk mobil sebentar. Lalu api. Semua takut main HP di SPBU. Kami cari kasusnya. PEI mencatat hampir 200 kebakaran. Dari HP? Nol kasus. Pelakunya: listrik statis tubuhmu. Saat menunggu, kamu masuk mobil. Jaketmu bergesekan dengan jok. Tubuhmu menyimpan belasan ribu volt. Kamu keluar, memegang nosel, zap. Uap bensin menyala. Bisakah dicegah? Percikanmu 17 milijoule. Uap bensin cukup 0,2. Itu 80 kali lebih dari cukup. Sentuh logam mobil dulu. Jangan masuk mobil saat mengisi.\n\nHitungan energi percikan: tubuh manusia menyimpan muatan seperti kapasitor sekitar 150 pF. Pada ±15.000 volt, E = ½·C·V² ≈ 17 milijoule. Uap bensin bisa menyala dengan energi minimum sekitar 0,2 mJ — percikan dari tubuhmu kira-kira 80 kali lebih besar dari yang dibutuhkan.\n\nKonteks penting: Tegangan statis tubuh bervariasi (bergantung kelembapan, bahan baju, dan jok). Data kebakaran berasal dari catatan Petroleum Equipment Institute di AS; HP tetap sebaiknya tidak dipakai di SPBU karena membuat lengah.\n\nSumber data: Petroleum Equipment Institute (PEI) — Stop Static: hampir 200 insiden kebakaran saat isi BBM terkait listrik statis, tidak satu pun terdokumentasi akibat ponsel; aturan: matikan mesin, jangan merokok, jangan masuk kembali ke kendaraan saat mengisi. FCC: tidak ada insiden terdokumentasi akibat ponsel. Perhitungan kami: kapasitansi tubuh ±150 pF, ±15 kV, energi nyala minimum uap bensin ±0,2 mJ.\n\nTebak dulu: Menurutmu, mana yang lebih berbahaya di SPBU? (MAIN HP vs MASUK MOBIL)\n\nMitos HP di SPBU sudah beredar puluhan tahun, padahal kebiasaan masuk-keluar mobil saat mengisi jauh lebih jarang dibahas. Tulis jawabanmu dan kebiasaanmu saat isi bensin.\n\n#Shorts #SPBU #listrikstatis #HPdiSPBU #isibensin #mitos",
+  "tags": [
+    "Knot Theory",
+    "SPBU",
+    "listrik statis",
+    "HP di SPBU",
+    "isi bensin",
+    "mitos",
+    "sains",
+    "survival",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Menurutmu, mana yang lebih berbahaya di SPBU? (MAIN HP vs MASUK MOBIL) Pilih A atau B di komentar — alasan paling masuk akal kami sematkan.",
+  "scheduledFor": "2026-12-11T08:00:00",
+  "timezone": "Asia/Makassar",
+  "render_provenance": {
+    "engine": "ai-kids-studio-lidi-2d",
+    "entrypoint": "src/knot_v13_director.py",
+    "manifest": "upload/provenance/KT-N3.json"
+  }
+}

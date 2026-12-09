@@ -1,0 +1,29 @@
+{
+  "episode": "KT-N3",
+  "engine": "ai-kids-studio-lidi-2d",
+  "entrypoint": "src/knot_v13_director.py",
+  "scene_builders": "src/knot_v13_scenes.py",
+  "drawing_lib": "src/lidi/",
+  "script": "src/knot_v13_scripts.py",
+  "skill_pipeline": [
+    "captions"
+  ],
+  "video_filename": "KT-N3_1080x1920_v13_master.mp4",
+  "master_sha256": "98333a07511ce770f4fed6c1b3bdaadfd2ae115592a05e15978acee92a12f27d",
+  "size_bytes": 9611600,
+  "duration_seconds": 45.23,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14.0,
+  "voice_id": "voice-00",
+  "shots": 20,
+  "unique_objects": 50,
+  "density_qa": "src/knot_v13_director.py:qa_density",
+  "camera_grammar": "src/knot_v13_director.py:cam2d",
+  "sfx_pockets": "src/knot_sfx_v12.py",
+  "hook_formula": "Skenario-Mitos",
+  "original_analysis": "Kapasitansi tubuh ~150 pF x 15 kV: E = 1/2 C V^2 ~ 17 mJ vs energi nyala minimum uap bensin ~0,2 mJ -> ~80x.",
+  "ypp_variety_gate": "tools/ypp_variety_check.py",
+  "drive_file_id": "1Am-6ETMd07JdU4wrCJyEjFScjoOgHSD0",
+  "director_version": "v13_lidi_sinematik_sains_survival_45s_14lufs"
+}

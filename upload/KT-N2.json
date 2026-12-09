@@ -1,0 +1,37 @@
+{
+  "episode": "KT-N2",
+  "slot_label": "MALAM_SHORT",
+  "video": "KT-N2_1080x1920_v13_master.mp4",
+  "thumbnail": "KT-N2_thumbnail.jpg",
+  "drive_file_id": "17DKDDTBffDNMUK0ZbZFqZvCS02QAe5L3",
+  "size_bytes": 8144464,
+  "sha256": "7ff3641bde8d5838cbe97a5144df72bc2a744b37c35f0e2dc225b169549db68d",
+  "title": "Jok Belakang Tanpa Sabuk: Tubuh 60 Kg Menghantam Seberat 5 Ton #Shorts",
+  "hook": "Jok belakang tanpa sabuk. Mobil menabrak.",
+  "description": "Jok belakang tanpa sabuk. Mobil menabrak. Merasa aman di belakang? Aturan cuma wajibkan yang depan. Pasal 106: sopir dan sebelahnya. Fisika tak membaca pasal. Bisakah kamu selamat? 60 km per jam. Mobil berhenti. Tubuhmu tidak. Meluncur 17 meter per detik. Hitungan kami: henti dalam 15 senti, 60 kilo menghantam seperti lima ton. Seberat gajah. Ditahan tangan? Tak sanggup. Kamu menghantam kursi depan. Orang di depan ikut terluka. Pakai sabuk, tubuhmu ikut melambat. Gayanya tinggal seperempat.\n\nPerkiraan kami (orde besaran): penumpang 60 kg melaju 60 km/jam = 16,7 m/s. Tanpa sabuk ia baru berhenti saat menghantam sandaran depan, kira-kira dalam 15 cm. Perlambatan a = v²/2d ≈ 930 m/s² (~95 g), gaya ≈ 56 kN ≈ 5,7 ton-gaya. Dengan sabuk, tubuh ikut melambat bersama mobil dalam ±65 cm, sehingga gayanya kira-kira tinggal seperempat.\n\nPerlu dicatat: Ini perhitungan sederhana, bukan hasil uji tabrak. Jarak henti sebenarnya bergantung pada jok, posisi duduk, dan arah benturan; angka 5 ton menunjukkan skala, bukan nilai pasti.\n\nDasar hukum & fisika: UU 22/2009 LLAJ Pasal 106 ayat (6): sabuk wajib bagi pengemudi dan penumpang di sampingnya; Pasal 289 (denda maks. Rp250 ribu). Perhitungan kami: 60 kg, 60 km/jam (16,7 m/s), jarak henti ±15 cm tanpa sabuk vs ±65 cm dengan sabuk + zona remuk — perkiraan orde besaran, bukan data uji tabrak.\n\nJujur saja: Di jok belakang, kamu biasanya? (SELALU PAKAI SABUK vs JARANG)\n\nSabuk belakang memang belum diwajibkan undang-undang, tapi hukum gerak berlaku untuk semua kursi. Jawab jujur di komentar, lalu tag teman yang paling sering duduk di belakang.\n\n#Shorts #sabukpengaman #jokbelakang #mudik #nataru #fisikatabrakan",
+  "tags": [
+    "Knot Theory",
+    "sabuk pengaman",
+    "jok belakang",
+    "mudik",
+    "nataru",
+    "fisika tabrakan",
+    "sains",
+    "survival",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Di jok belakang, kamu biasanya? (SELALU PAKAI SABUK vs JARANG) Pilih A atau B di komentar — alasan paling masuk akal kami sematkan.",
+  "scheduledFor": "2026-12-10T20:30:00",
+  "timezone": "Asia/Makassar",
+  "render_provenance": {
+    "engine": "ai-kids-studio-lidi-2d",
+    "entrypoint": "src/knot_v13_director.py",
+    "manifest": "upload/provenance/KT-N2.json"
+  }
+}

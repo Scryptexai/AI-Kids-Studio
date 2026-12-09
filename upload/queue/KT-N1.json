@@ -1,0 +1,12 @@
+{
+  "episode": "KT-N1",
+  "status": "requested",
+  "approved": true,
+  "slot": "PAGI_SHORT",
+  "scheduledFor": "2026-12-10T08:00:00",
+  "timezone": "Asia/Makassar",
+  "visibility": "public",
+  "revision": "v13_lidi_sinematik_sains_survival_45s_14lufs",
+  "master_sha256": "11c1f0f9e85a5fa0a930a9ab9973299682e480fac40d9145c26199f5714d185c",
+  "note": "V13 Sains & Survival (lidi sinematik) — disetujui kreator 12-09 setelah preview Drive."
+}

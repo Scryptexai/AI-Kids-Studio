@@ -1,0 +1,37 @@
+{
+  "episode": "KT-N1",
+  "slot_label": "PAGI_SHORT",
+  "video": "KT-N1_1080x1920_v13_master.mp4",
+  "thumbnail": "KT-N1_thumbnail.jpg",
+  "drive_file_id": "13KPKUHx3wRCDzvBnKX526-UJTs03gAAq",
+  "size_bytes": 10486611,
+  "sha256": "11c1f0f9e85a5fa0a930a9ab9973299682e480fac40d9145c26199f5714d185c",
+  "title": "Microsleep 4 Detik di Tol: Mobilmu Melaju 111 Meter Tanpa Pengemudi #Shorts",
+  "hook": "Jam dua pagi di tol. Matamu terpejam 4 detik.",
+  "description": "Jam dua pagi di tol. Matamu terpejam 4 detik. Mobil tetap melaju 100 km per jam. Tadi kamu merasa kuat. Kepalamu jatuh. Itu microsleep: otakmu tidur. Satu sampai sepuluh detik, dan kamu tak sadar. Bisakah selamat? Hitungan kami: 100 km per jam, 28 meter tiap detik. Empat detik: 111 meter tanpa sopir. Lebih dari lapangan bola. Tanpa setir. Tanpa rem. Kopi? Bekerja 20 menit lagi. Buka jendela? Segar sebentar. Terbukti: tidur 15 sampai 20 menit. Istirahat tiap dua jam.\n\nHitungan kami: 100 km/jam = 100.000 m / 3.600 s = 27,8 m per detik. Terpejam 4 detik = 111 meter tanpa ada yang memegang setir — lebih panjang dari lapangan sepak bola standar (105 m). Korlantas memakai contoh serupa: 3 detik di 96 km/jam = keluar jalur sekitar 100 m.\n\nBatas hitungan: Angka 111 m mengasumsikan kecepatan tetap dan jalan lurus. Di dunia nyata mobil bisa melambat, berbelok, atau menabrak lebih cepat; durasi microsleep pun berbeda-beda tiap orang.\n\nRujukan keselamatan: Korlantas Polri (2024): microsleep — mata terpejam 3 detik di 96 km/jam = keluar jalur ±100 m; microsleep berlangsung sepersekian detik sampai <30 detik dan sering tidak disadari; anjuran istirahat tiap ±2 jam dan tidur singkat 15-20 menit (Toyota-Astra, CNBC Indonesia 2026); kafein butuh sekitar 20-30 menit untuk mulai bekerja.\n\nKamu yang memutuskan: Ngantuk di tol, 30 km lagi sampai rumah. Kamu pilih? (KOPI & LANJUT vs TIDUR 15 MENIT)\n\nKantuk bukan soal niat, tapi soal otak yang butuh tidur. Pilih jawabanmu di komentar dan ceritakan trik paling ampuh yang pernah menyelamatkanmu saat perjalanan malam.\n\n#Shorts #microsleep #mudik #nataru #jalantol #keselamatanberkendara",
+  "tags": [
+    "Knot Theory",
+    "microsleep",
+    "mudik",
+    "nataru",
+    "jalan tol",
+    "keselamatan berkendara",
+    "sains",
+    "survival",
+    "shorts indonesia"
+  ],
+  "categoryId": "28",
+  "visibility": "public",
+  "madeForKids": false,
+  "containsSyntheticMedia": false,
+  "defaultLanguage": "id",
+  "defaultAudioLanguage": "id",
+  "first_comment": "Ngantuk di tol, 30 km lagi sampai rumah. Kamu pilih? (KOPI & LANJUT vs TIDUR 15 MENIT) Pilih A atau B di komentar — alasan paling masuk akal kami sematkan.",
+  "scheduledFor": "2026-12-10T08:00:00",
+  "timezone": "Asia/Makassar",
+  "render_provenance": {
+    "engine": "ai-kids-studio-lidi-2d",
+    "entrypoint": "src/knot_v13_director.py",
+    "manifest": "upload/provenance/KT-N1.json"
+  }
+}

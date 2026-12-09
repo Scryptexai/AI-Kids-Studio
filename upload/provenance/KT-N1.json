@@ -1,0 +1,29 @@
+{
+  "episode": "KT-N1",
+  "engine": "ai-kids-studio-lidi-2d",
+  "entrypoint": "src/knot_v13_director.py",
+  "scene_builders": "src/knot_v13_scenes.py",
+  "drawing_lib": "src/lidi/",
+  "script": "src/knot_v13_scripts.py",
+  "skill_pipeline": [
+    "captions"
+  ],
+  "video_filename": "KT-N1_1080x1920_v13_master.mp4",
+  "master_sha256": "11c1f0f9e85a5fa0a930a9ab9973299682e480fac40d9145c26199f5714d185c",
+  "size_bytes": 10486611,
+  "duration_seconds": 45.46,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness_lufs": -14.0,
+  "voice_id": "voice-00",
+  "shots": 20,
+  "unique_objects": 51,
+  "density_qa": "src/knot_v13_director.py:qa_density",
+  "camera_grammar": "src/knot_v13_director.py:cam2d",
+  "sfx_pockets": "src/knot_sfx_v12.py",
+  "hook_formula": "Skenario-Waktu",
+  "original_analysis": "100 km/jam = 27,8 m/detik -> terpejam 4 detik = 111 m tanpa kendali (lebih panjang dari lapangan bola 105 m).",
+  "ypp_variety_gate": "tools/ypp_variety_check.py",
+  "drive_file_id": "13KPKUHx3wRCDzvBnKX526-UJTs03gAAq",
+  "director_version": "v13_lidi_sinematik_sains_survival_45s_14lufs"
+}
