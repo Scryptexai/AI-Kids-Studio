@@ -1,12 +1,13 @@
 {
   "episode": "KT-K2",
   "post_id": "6b12a844a455a70ca83972bb",
-  "status": "error",
+  "status": "not_applicable_published",
   "approved": true,
   "scheduled_for": "2026-12-06T20:30:00",
   "replaced_by": "KT-K2 (remake gaya orang lidi sinematik V13, jadwal baru menyusul)",
   "reason": "Pivot visual ke gaya orang lidi (stickman) sinematik atas keputusan kreator; versi V12 3D ditarik sebelum tayang.",
   "http_status": 400,
   "response": "{\"error\":\"Published posts cannot be deleted. To delete it from the platforms, use POST /v1/posts/6b12a844a455a70ca83972bb/unpublish (not supported on Instagram, TikTok or Snapchat).\",\"type\":\"invalid_request_error\",\"code\":\"invalid_resource_state\"}",
-  "processed_at": "2026-12-09T10:48:30Z"
+  "processed_at": "2026-12-09T10:48:30Z",
+  "resolution": "Post sudah tayang 6-7 Des sebelum permintaan diproses; kreator memutuskan video tetap tayang, gaya orang lidi dipakai untuk topik baru."
 }
