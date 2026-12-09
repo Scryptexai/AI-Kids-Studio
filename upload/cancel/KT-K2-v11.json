@@ -1,0 +1,12 @@
+{
+  "episode": "KT-K2",
+  "post_id": "6b110f1c1346c7f912b26d80",
+  "status": "cancelled",
+  "approved": true,
+  "scheduled_for": "2026-12-05T12:30:00",
+  "replaced_by": "KT-K2 (remake V12-YPP, jadwal baru menyusul)",
+  "reason": "Versi V11 ditarik: bentuk objek kurang jelas, narasi tanpa jeda, dan kerangka naskah K1-K3 identik (risiko 'generic/repetitive' YPP). Diganti remake V12 + aturan variasi YPP; slot 12-05 dikosongkan.",
+  "http_status": 200,
+  "response": "{\"message\":\"Post deleted successfully\"}",
+  "processed_at": "2026-12-04T10:43:35Z"
+}
