@@ -701,7 +701,7 @@ def i07(P, c):        # "Mandiri itu tahu kapan minta tolong."
 def n11(P, c):        # Rendangnya agak keasinan.
     _floor_meal(P, c, 0.5)
     k = 0.5 + 0.5 * math.sin(c.t * 9)
-    cu(P, c, "bima", 540, 860, 4.0, "eat", "tired" if k > 0.5 else "embarrassed", 1, look=(0, 0))
+    cu(P, c, "bima", 540, 860, 4.0, SILA_BITE, "tired" if k > 0.5 else "embarrassed", 1, look=(0, 0))
     V.garam(P, 860, 1180, 0.9)
     S.onomatopoeia(P, 820, 420, "ASIN!", 100, pop(c.lt, 0.3 * c.dur), col=(250, 250, 250), t=c.t)
 
