@@ -1,0 +1,123 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "s01",
+      "a": 0,
+      "b": 62,
+      "note": "\"Mas, saya udah di depan"
+    },
+    {
+      "id": 2,
+      "name": "s02",
+      "a": 62,
+      "b": 115,
+      "note": "Gue keluar... kosong."
+    },
+    {
+      "id": 3,
+      "name": "s03",
+      "a": 115,
+      "b": 169,
+      "note": "Nggak ada siapa-siapa."
+    },
+    {
+      "id": 4,
+      "name": "s04",
+      "a": 169,
+      "b": 201,
+      "note": "Gue telepon balik."
+    },
+    {
+      "id": 5,
+      "name": "s05",
+      "a": 201,
+      "b": 289,
+      "note": "\"Pak, rumahnya pager ijo"
+    },
+    {
+      "id": 6,
+      "name": "s06",
+      "a": 289,
+      "b": 334,
+      "note": "Dia diem bentar."
+    },
+    {
+      "id": 7,
+      "name": "s07",
+      "a": 334,
+      "b": 411,
+      "note": "\"Mas... di sini pager ij"
+    },
+    {
+      "id": 8,
+      "name": "s08",
+      "a": 411,
+      "b": 462,
+      "note": "Gue liat kiri, kanan."
+    },
+    {
+      "id": 9,
+      "name": "s09",
+      "a": 462,
+      "b": 528,
+      "note": "Bener. Satu gang pager i"
+    },
+    {
+      "id": 10,
+      "name": "s10",
+      "a": 528,
+      "b": 579,
+      "note": "Pohon mangga semua."
+    },
+    {
+      "id": 11,
+      "name": "s11",
+      "a": 579,
+      "b": 677,
+      "note": "Gue lambai-lambai di ten"
+    },
+    {
+      "id": 12,
+      "name": "s12",
+      "a": 677,
+      "b": 720,
+      "note": "Sepuluh menit."
+    },
+    {
+      "id": 13,
+      "name": "s13",
+      "a": 720,
+      "b": 781,
+      "note": "Nasi padang gue makin di"
+    },
+    {
+      "id": 14,
+      "name": "s14",
+      "a": 781,
+      "b": 851,
+      "note": "Terus ada yang nepuk pun"
+    },
+    {
+      "id": 15,
+      "name": "s15",
+      "a": 851,
+      "b": 908,
+      "note": "\"Mas... saya dari tadi d"
+    },
+    {
+      "id": 16,
+      "name": "s16",
+      "a": 908,
+      "b": 995,
+      "note": "Kalian tim share lokasi,"
+    },
+    {
+      "id": 17,
+      "name": "s17",
+      "a": 995,
+      "b": 1087,
+      "note": "Soalnya besoknya, HP gue"
+    }
+  ]
+}

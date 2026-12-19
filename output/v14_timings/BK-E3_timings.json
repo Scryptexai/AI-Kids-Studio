@@ -1,0 +1,320 @@
+{
+  "episode_id": "BK-E3",
+  "duration_s": 34.963,
+  "fps": 30,
+  "total_frames": 1049,
+  "shot_count": 19,
+  "shots": [
+    {
+      "index": 0,
+      "id": "s01",
+      "text": "Ibu video call.",
+      "cam": "crash",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 0.0,
+      "speech_end_s": 0.989,
+      "sfx": null,
+      "start_s": 0.0,
+      "end_s": 1.144
+    },
+    {
+      "index": 1,
+      "id": "s02",
+      "text": "Gue langsung pasang muka capek.",
+      "cam": "push",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 1.244,
+      "speech_end_s": 2.936,
+      "sfx": [
+        "sparkle",
+        0.3
+      ],
+      "start_s": 1.144,
+      "end_s": 3.394
+    },
+    {
+      "index": 2,
+      "id": "s03",
+      "text": "\"Kapan pulang, Nak?\"",
+      "cam": "stage",
+      "whip": false,
+      "talker": "ibu",
+      "speech_start_s": 3.494,
+      "speech_end_s": 4.893,
+      "sfx": null,
+      "start_s": 3.394,
+      "end_s": 4.793
+    },
+    {
+      "index": 3,
+      "id": "s04",
+      "text": "\"Aduh, Bu... kerjaan numpuk banget.\"",
+      "cam": "push",
+      "whip": false,
+      "talker": "bima",
+      "speech_start_s": 4.893,
+      "speech_end_s": 6.744,
+      "sfx": null,
+      "start_s": 4.793,
+      "end_s": 6.884
+    },
+    {
+      "index": 4,
+      "id": "s05",
+      "text": "Padahal?",
+      "cam": "pull",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 6.984,
+      "speech_end_s": 7.48,
+      "sfx": [
+        "scratch",
+        0.4
+      ],
+      "start_s": 6.884,
+      "end_s": 8.02
+    },
+    {
+      "index": 5,
+      "id": "s06",
+      "text": "Gue rebahan.",
+      "cam": "stage",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 8.12,
+      "speech_end_s": 8.925,
+      "sfx": null,
+      "start_s": 8.02,
+      "end_s": 9.065
+    },
+    {
+      "index": 6,
+      "id": "s07",
+      "text": "Kipas nyala.",
+      "cam": "push",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 9.165,
+      "speech_end_s": 9.848,
+      "sfx": null,
+      "start_s": 9.065,
+      "end_s": 9.988
+    },
+    {
+      "index": 7,
+      "id": "s08",
+      "text": "Keripik di perut.",
+      "cam": "push",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 10.088,
+      "speech_end_s": 11.647,
+      "sfx": [
+        "crunch",
+        0.35
+      ],
+      "start_s": 9.988,
+      "end_s": 12.162
+    },
+    {
+      "index": 8,
+      "id": "s09",
+      "text": "\"Oh, sibuk ya...\" kata Ibu.",
+      "cam": "push",
+      "whip": false,
+      "talker": "ibu",
+      "speech_start_s": 12.262,
+      "speech_end_s": 13.88,
+      "sfx": null,
+      "start_s": 12.162,
+      "end_s": 14.037
+    },
+    {
+      "index": 9,
+      "id": "s10",
+      "text": "\"Ya udah, Ibu tutup ya.\"",
+      "cam": "stage",
+      "whip": false,
+      "talker": "ibu",
+      "speech_start_s": 14.137,
+      "speech_end_s": 15.942,
+      "sfx": null,
+      "start_s": 14.037,
+      "end_s": 16.082
+    },
+    {
+      "index": 10,
+      "id": "s11",
+      "text": "Gue lega. Aman.",
+      "cam": "pull",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 16.182,
+      "speech_end_s": 17.651,
+      "sfx": null,
+      "start_s": 16.082,
+      "end_s": 17.791
+    },
+    {
+      "index": 11,
+      "id": "s12",
+      "text": "Terus... tok, tok, tok.",
+      "cam": "push",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 17.891,
+      "speech_end_s": 19.491,
+      "sfx": [
+        "knock",
+        0.5
+      ],
+      "start_s": 17.791,
+      "end_s": 20.131
+    },
+    {
+      "index": 12,
+      "id": "s13",
+      "text": "Ada yang ketok jendela.",
+      "cam": "push",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 20.231,
+      "speech_end_s": 21.246,
+      "sfx": null,
+      "start_s": 20.131,
+      "end_s": 21.386
+    },
+    {
+      "index": 13,
+      "id": "s14",
+      "text": "Gue nengok.",
+      "cam": "dutch",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 21.486,
+      "speech_end_s": 21.961,
+      "sfx": [
+        "heartbeat",
+        0.4
+      ],
+      "start_s": 21.386,
+      "end_s": 22.507
+    },
+    {
+      "index": 14,
+      "id": "s15",
+      "text": "Ibu. Bawa rendang.",
+      "cam": "crash",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 22.607,
+      "speech_end_s": 23.69,
+      "sfx": [
+        "impact",
+        0.3
+      ],
+      "start_s": 22.507,
+      "end_s": 24.131
+    },
+    {
+      "index": 15,
+      "id": "s16",
+      "text": "Ngeliatin gue... sama keripiknya.",
+      "cam": "track",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 24.231,
+      "speech_end_s": 26.719,
+      "sfx": null,
+      "start_s": 24.131,
+      "end_s": 26.939
+    },
+    {
+      "index": 16,
+      "id": "s17",
+      "text": "\"Katanya sibuk?\"",
+      "cam": "push",
+      "whip": false,
+      "talker": "ibu",
+      "speech_start_s": 27.039,
+      "speech_end_s": 28.076,
+      "sfx": null,
+      "start_s": 26.939,
+      "end_s": 28.296
+    },
+    {
+      "index": 17,
+      "id": "s18",
+      "text": "Kalian tim ngaku, atau tim ngeles?",
+      "cam": "stage",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 28.396,
+      "speech_end_s": 31.174,
+      "sfx": null,
+      "start_s": 28.296,
+      "end_s": 31.394
+    },
+    {
+      "index": 18,
+      "id": "s19",
+      "text": "Soalnya minggu depan, Ibu video call lagi,",
+      "cam": "crash",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 31.494,
+      "speech_end_s": 34.663,
+      "sfx": null,
+      "start_s": 31.394,
+      "end_s": 34.963
+    }
+  ],
+  "sfx_pockets": [
+    {
+      "after_shot": "s02",
+      "key": "sparkle",
+      "pocket_s": 0.3,
+      "old_t": 2.936,
+      "t": 2.976
+    },
+    {
+      "after_shot": "s05",
+      "key": "scratch",
+      "pocket_s": 0.4,
+      "old_t": 6.709,
+      "t": 7.52
+    },
+    {
+      "after_shot": "s08",
+      "key": "crunch",
+      "pocket_s": 0.35,
+      "old_t": 10.376,
+      "t": 11.687
+    },
+    {
+      "after_shot": "s12",
+      "key": "knock",
+      "pocket_s": 0.5,
+      "old_t": 17.85,
+      "t": 19.531
+    },
+    {
+      "after_shot": "s14",
+      "key": "heartbeat",
+      "pocket_s": 0.4,
+      "old_t": 19.776,
+      "t": 22.001
+    },
+    {
+      "after_shot": "s15",
+      "key": "impact",
+      "pocket_s": 0.3,
+      "old_t": 21.105,
+      "t": 23.73
+    }
+  ],
+  "speech_share": 0.648,
+  "atempo": 1.0
+}

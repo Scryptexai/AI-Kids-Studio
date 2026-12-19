@@ -1,0 +1,34 @@
+{
+  "folder_id": "1-tF3T3jrNNGXl7EVgbJ4f2sJMno4Dr4D",
+  "series": "BIMA ANAK KOS",
+  "revision": "v14_cerita_relate_pilot",
+  "files": {
+    "BK-E1": {
+      "drive_file_id": "1w5qGCXi4ZTqawVy4g7UNDJY2YjCt9cpX",
+      "view": "https://drive.google.com/file/d/1w5qGCXi4ZTqawVy4g7UNDJY2YjCt9cpX/view",
+      "sha256": "0e7096e5387d4fb23504543673e3e9218f2654bd5f11e7098ee5a233e9f2457e",
+      "bytes": 17760497,
+      "duration_s": 36.1,
+      "qa_pass": true,
+      "status": "preview_awaiting_creator_review"
+    },
+    "BK-E2": {
+      "drive_file_id": "1XwZ6f3eRlmIjVms10j46XAFapv6EOXKX",
+      "view": "https://drive.google.com/file/d/1XwZ6f3eRlmIjVms10j46XAFapv6EOXKX/view",
+      "sha256": "f9d079dfabd5e5a397e9e5d6892a2ba52bd8cb20a1866d9ff2ad390b806e85ad",
+      "bytes": 16833635,
+      "duration_s": 36.233,
+      "qa_pass": true,
+      "status": "preview_awaiting_creator_review"
+    },
+    "BK-E3": {
+      "drive_file_id": "1AmbLiJ_SyD1IkRd6XgBD33nkogR2babB",
+      "view": "https://drive.google.com/file/d/1AmbLiJ_SyD1IkRd6XgBD33nkogR2babB/view",
+      "sha256": "38db162b268bddd786492f854e15e3504dd4410f81d14688f43ca998e2d2deaf",
+      "bytes": 12370685,
+      "duration_s": 34.963,
+      "qa_pass": true,
+      "status": "preview_awaiting_creator_review"
+    }
+  }
+}

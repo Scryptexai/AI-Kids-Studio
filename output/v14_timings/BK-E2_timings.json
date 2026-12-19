@@ -1,0 +1,284 @@
+{
+  "episode_id": "BK-E2",
+  "duration_s": 36.233,
+  "fps": 30,
+  "total_frames": 1087,
+  "shot_count": 17,
+  "shots": [
+    {
+      "index": 0,
+      "id": "s01",
+      "text": "\"Mas, saya udah di depan.\"",
+      "cam": "crash",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 0.0,
+      "speech_end_s": 1.844,
+      "sfx": null,
+      "start_s": 0.0,
+      "end_s": 2.064
+    },
+    {
+      "index": 1,
+      "id": "s02",
+      "text": "Gue keluar... kosong.",
+      "cam": "track",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 2.164,
+      "speech_end_s": 3.653,
+      "sfx": null,
+      "start_s": 2.064,
+      "end_s": 3.829
+    },
+    {
+      "index": 2,
+      "id": "s03",
+      "text": "Nggak ada siapa-siapa.",
+      "cam": "pull",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 3.929,
+      "speech_end_s": 5.079,
+      "sfx": [
+        "wind",
+        0.4
+      ],
+      "start_s": 3.829,
+      "end_s": 5.619
+    },
+    {
+      "index": 3,
+      "id": "s04",
+      "text": "Gue telepon balik.",
+      "cam": "push",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 5.719,
+      "speech_end_s": 6.547,
+      "sfx": null,
+      "start_s": 5.619,
+      "end_s": 6.687
+    },
+    {
+      "index": 4,
+      "id": "s05",
+      "text": "\"Pak, rumahnya pager ijo, ada pohon mangga.\"",
+      "cam": "pull",
+      "whip": false,
+      "talker": "bima",
+      "speech_start_s": 6.787,
+      "speech_end_s": 9.458,
+      "sfx": null,
+      "start_s": 6.687,
+      "end_s": 9.622
+    },
+    {
+      "index": 5,
+      "id": "s06",
+      "text": "Dia diem bentar.",
+      "cam": "push",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 9.722,
+      "speech_end_s": 11.22,
+      "sfx": [
+        "cricket",
+        0.5
+      ],
+      "start_s": 9.622,
+      "end_s": 11.12
+    },
+    {
+      "index": 6,
+      "id": "s07",
+      "text": "\"Mas... di sini pager ijo semua.\"",
+      "cam": "track",
+      "whip": false,
+      "talker": "ojol",
+      "speech_start_s": 11.22,
+      "speech_end_s": 13.527,
+      "sfx": null,
+      "start_s": 11.12,
+      "end_s": 13.7
+    },
+    {
+      "index": 7,
+      "id": "s08",
+      "text": "Gue liat kiri, kanan.",
+      "cam": "stage",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 13.8,
+      "speech_end_s": 15.253,
+      "sfx": null,
+      "start_s": 13.7,
+      "end_s": 15.393
+    },
+    {
+      "index": 8,
+      "id": "s09",
+      "text": "Bener. Satu gang pager ijo.",
+      "cam": "pull",
+      "whip": true,
+      "talker": "",
+      "speech_start_s": 15.493,
+      "speech_end_s": 17.46,
+      "sfx": null,
+      "start_s": 15.393,
+      "end_s": 17.6
+    },
+    {
+      "index": 9,
+      "id": "s10",
+      "text": "Pohon mangga semua.",
+      "cam": "tilt",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 17.7,
+      "speech_end_s": 18.825,
+      "sfx": [
+        "bonk",
+        0.35
+      ],
+      "start_s": 17.6,
+      "end_s": 19.315
+    },
+    {
+      "index": 10,
+      "id": "s11",
+      "text": "Gue lambai-lambai di tengah jalan, kayak orang ilang.",
+      "cam": "stage",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 19.415,
+      "speech_end_s": 22.411,
+      "sfx": null,
+      "start_s": 19.315,
+      "end_s": 22.576
+    },
+    {
+      "index": 11,
+      "id": "s12",
+      "text": "Sepuluh menit.",
+      "cam": "push",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 22.676,
+      "speech_end_s": 23.42,
+      "sfx": [
+        "tick_tock",
+        0.4
+      ],
+      "start_s": 22.576,
+      "end_s": 23.987
+    },
+    {
+      "index": 12,
+      "id": "s13",
+      "text": "Nasi padang gue makin dingin.",
+      "cam": "push",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 24.087,
+      "speech_end_s": 25.879,
+      "sfx": null,
+      "start_s": 23.987,
+      "end_s": 26.019
+    },
+    {
+      "index": 13,
+      "id": "s14",
+      "text": "Terus ada yang nepuk pundak.",
+      "cam": "shake",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 26.119,
+      "speech_end_s": 27.878,
+      "sfx": [
+        "tap",
+        0.35
+      ],
+      "start_s": 26.019,
+      "end_s": 28.368
+    },
+    {
+      "index": 14,
+      "id": "s15",
+      "text": "\"Mas... saya dari tadi di belakang Mas.\"",
+      "cam": "pull",
+      "whip": false,
+      "talker": "ojol",
+      "speech_start_s": 28.468,
+      "speech_end_s": 30.112,
+      "sfx": null,
+      "start_s": 28.368,
+      "end_s": 30.252
+    },
+    {
+      "index": 15,
+      "id": "s16",
+      "text": "Kalian tim share lokasi, atau tim jelasin patokan?",
+      "cam": "stage",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 30.352,
+      "speech_end_s": 33.025,
+      "sfx": null,
+      "start_s": 30.252,
+      "end_s": 33.165
+    },
+    {
+      "index": 16,
+      "id": "s17",
+      "text": "Soalnya besoknya, HP gue bunyi lagi,",
+      "cam": "crash",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 33.265,
+      "speech_end_s": 35.933,
+      "sfx": null,
+      "start_s": 33.165,
+      "end_s": 36.233
+    }
+  ],
+  "sfx_pockets": [
+    {
+      "after_shot": "s03",
+      "key": "wind",
+      "pocket_s": 0.4,
+      "old_t": 5.079,
+      "t": 5.119
+    },
+    {
+      "after_shot": "s06",
+      "key": "cricket",
+      "pocket_s": 0.5,
+      "old_t": 10.028,
+      "t": 11.26
+    },
+    {
+      "after_shot": "s10",
+      "key": "bonk",
+      "pocket_s": 0.35,
+      "old_t": 17.565,
+      "t": 18.865
+    },
+    {
+      "after_shot": "s12",
+      "key": "tick_tock",
+      "pocket_s": 0.4,
+      "old_t": 21.789,
+      "t": 23.46
+    },
+    {
+      "after_shot": "s14",
+      "key": "tap",
+      "pocket_s": 0.35,
+      "old_t": 25.834,
+      "t": 27.918
+    }
+  ],
+  "speech_share": 0.711,
+  "atempo": 1.0254
+}

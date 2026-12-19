@@ -1,0 +1,123 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "s01",
+      "a": 0,
+      "b": 53,
+      "note": "Tanggal dua puluh delapa"
+    },
+    {
+      "id": 2,
+      "name": "s02",
+      "a": 53,
+      "b": 138,
+      "note": "dan di kosan, cuma sisa "
+    },
+    {
+      "id": 3,
+      "name": "s03",
+      "a": 138,
+      "b": 219,
+      "note": "Masalahnya, yang laper a"
+    },
+    {
+      "id": 4,
+      "name": "s04",
+      "a": 219,
+      "b": 269,
+      "note": "Gue... sama Dodi."
+    },
+    {
+      "id": 5,
+      "name": "s05",
+      "a": 269,
+      "b": 336,
+      "note": "Kita saling liat. Hening"
+    },
+    {
+      "id": 6,
+      "name": "s06",
+      "a": 336,
+      "b": 387,
+      "note": "\"Suit aja,\" kata Dodi."
+    },
+    {
+      "id": 7,
+      "name": "s07",
+      "a": 387,
+      "b": 466,
+      "note": "Oke. Batu, gunting, kert"
+    },
+    {
+      "id": 8,
+      "name": "s08",
+      "a": 466,
+      "b": 508,
+      "note": "Gue kalah."
+    },
+    {
+      "id": 9,
+      "name": "s09",
+      "a": 508,
+      "b": 582,
+      "note": "Ya udah, ikhlas. Gue mas"
+    },
+    {
+      "id": 10,
+      "name": "s10",
+      "a": 582,
+      "b": 650,
+      "note": "Pas mi-nya mateng... HP "
+    },
+    {
+      "id": 11,
+      "name": "s11",
+      "a": 650,
+      "b": 701,
+      "note": "\"Bro, gue gajian!\""
+    },
+    {
+      "id": 12,
+      "name": "s12",
+      "a": 701,
+      "b": 758,
+      "note": "Dia langsung pesen ayam "
+    },
+    {
+      "id": 13,
+      "name": "s13",
+      "a": 758,
+      "b": 814,
+      "note": "Satu. Buat dia sendiri."
+    },
+    {
+      "id": 14,
+      "name": "s14",
+      "a": 814,
+      "b": 866,
+      "note": "Mi-nya? Dikasih ke gue.."
+    },
+    {
+      "id": 15,
+      "name": "s15",
+      "a": 866,
+      "b": 905,
+      "note": "udah kembang."
+    },
+    {
+      "id": 16,
+      "name": "s16",
+      "a": 905,
+      "b": 986,
+      "note": "Kalian tim mi kembang, a"
+    },
+    {
+      "id": 17,
+      "name": "s17",
+      "a": 986,
+      "b": 1083,
+      "note": "Soalnya bulan depan... t"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "episode_id": "BK-E3",
+  "master_mp4": "/home/user/AI-Kids-Studio/output/BK-E3_master.mp4",
+  "bytes": 12370685,
+  "sha256": "38db162b268bddd786492f854e15e3504dd4410f81d14688f43ca998e2d2deaf",
+  "duration_s": 34.963,
+  "lufs": -14.0,
+  "shots": 19,
+  "unique_objects": 26,
+  "gates": {
+    "black_frames": true,
+    "frozen_spans": true,
+    "1080x1920@30": true,
+    "48k_stereo": true,
+    "loudness_-14": true,
+    "duration_20_37": true,
+    "shots_>=15": true,
+    "objects_>=25": true,
+    "loop_line": true,
+    "poll_line": true
+  },
+  "pass": true,
+  "short_qa": [
+    "SPECS 1080x1920 30/1 fps, 1048 frames, 34.963 s; audio: aac 48000 Hz 2ch",
+    "LOUDNESS I:         -14.0 LUFS | LRA:         3.2 LU | Peak:       -1.2 dBFS",
+    "SILENCES none",
+    "FRAMES 1048; black []; unplanned white []; frozen spans >=12f []",
+    "POPS (unplanned frame-diff spikes > 3x local median): [35, 422, 472, 473, 474, 483, 676, 677, 809]",
+    "MOTION mean diff 3.32; frames with diff<0.3 (held): 33 (3%)"
+  ],
+  "phone_check": "/home/user/AI-Kids-Studio/output/qa/BK-E3/v14_phone_check.jpg"
+}

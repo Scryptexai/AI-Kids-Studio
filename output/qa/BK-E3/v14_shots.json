@@ -1,0 +1,137 @@
+{
+  "shots": [
+    {
+      "id": 1,
+      "name": "s01",
+      "a": 0,
+      "b": 34,
+      "note": "Ibu video call."
+    },
+    {
+      "id": 2,
+      "name": "s02",
+      "a": 34,
+      "b": 102,
+      "note": "Gue langsung pasang muka"
+    },
+    {
+      "id": 3,
+      "name": "s03",
+      "a": 102,
+      "b": 144,
+      "note": "\"Kapan pulang, Nak?\""
+    },
+    {
+      "id": 4,
+      "name": "s04",
+      "a": 144,
+      "b": 207,
+      "note": "\"Aduh, Bu... kerjaan num"
+    },
+    {
+      "id": 5,
+      "name": "s05",
+      "a": 207,
+      "b": 241,
+      "note": "Padahal?"
+    },
+    {
+      "id": 6,
+      "name": "s06",
+      "a": 241,
+      "b": 272,
+      "note": "Gue rebahan."
+    },
+    {
+      "id": 7,
+      "name": "s07",
+      "a": 272,
+      "b": 300,
+      "note": "Kipas nyala."
+    },
+    {
+      "id": 8,
+      "name": "s08",
+      "a": 300,
+      "b": 365,
+      "note": "Keripik di perut."
+    },
+    {
+      "id": 9,
+      "name": "s09",
+      "a": 365,
+      "b": 421,
+      "note": "\"Oh, sibuk ya...\" kata I"
+    },
+    {
+      "id": 10,
+      "name": "s10",
+      "a": 421,
+      "b": 482,
+      "note": "\"Ya udah, Ibu tutup ya.\""
+    },
+    {
+      "id": 11,
+      "name": "s11",
+      "a": 482,
+      "b": 534,
+      "note": "Gue lega. Aman."
+    },
+    {
+      "id": 12,
+      "name": "s12",
+      "a": 534,
+      "b": 604,
+      "note": "Terus... tok, tok, tok."
+    },
+    {
+      "id": 13,
+      "name": "s13",
+      "a": 604,
+      "b": 642,
+      "note": "Ada yang ketok jendela."
+    },
+    {
+      "id": 14,
+      "name": "s14",
+      "a": 642,
+      "b": 675,
+      "note": "Gue nengok."
+    },
+    {
+      "id": 15,
+      "name": "s15",
+      "a": 675,
+      "b": 724,
+      "note": "Ibu. Bawa rendang."
+    },
+    {
+      "id": 16,
+      "name": "s16",
+      "a": 724,
+      "b": 808,
+      "note": "Ngeliatin gue... sama ke"
+    },
+    {
+      "id": 17,
+      "name": "s17",
+      "a": 808,
+      "b": 849,
+      "note": "\"Katanya sibuk?\""
+    },
+    {
+      "id": 18,
+      "name": "s18",
+      "a": 849,
+      "b": 942,
+      "note": "Kalian tim ngaku, atau t"
+    },
+    {
+      "id": 19,
+      "name": "s19",
+      "a": 942,
+      "b": 1049,
+      "note": "Soalnya minggu depan, Ib"
+    }
+  ]
+}

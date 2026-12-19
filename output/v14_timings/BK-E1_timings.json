@@ -1,0 +1,304 @@
+{
+  "episode_id": "BK-E1",
+  "duration_s": 36.111,
+  "fps": 30,
+  "total_frames": 1083,
+  "shot_count": 17,
+  "shots": [
+    {
+      "index": 0,
+      "id": "s01",
+      "text": "Tanggal dua puluh delapan...",
+      "cam": "crash",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 0.0,
+      "speech_end_s": 1.575,
+      "sfx": null,
+      "start_s": 0.0,
+      "end_s": 1.758
+    },
+    {
+      "index": 1,
+      "id": "s02",
+      "text": "dan di kosan, cuma sisa satu bungkus mi.",
+      "cam": "push",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 1.858,
+      "speech_end_s": 4.426,
+      "sfx": null,
+      "start_s": 1.758,
+      "end_s": 4.588
+    },
+    {
+      "index": 2,
+      "id": "s03",
+      "text": "Masalahnya, yang laper ada dua.",
+      "cam": "dutch",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 4.688,
+      "speech_end_s": 6.778,
+      "sfx": [
+        "growl",
+        0.35
+      ],
+      "start_s": 4.588,
+      "end_s": 7.299
+    },
+    {
+      "index": 3,
+      "id": "s04",
+      "text": "Gue... sama Dodi.",
+      "cam": "track",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 7.399,
+      "speech_end_s": 8.788,
+      "sfx": null,
+      "start_s": 7.299,
+      "end_s": 8.968
+    },
+    {
+      "index": 4,
+      "id": "s05",
+      "text": "Kita saling liat. Hening.",
+      "cam": "push",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 9.068,
+      "speech_end_s": 10.446,
+      "sfx": [
+        "cricket",
+        0.55
+      ],
+      "start_s": 8.968,
+      "end_s": 11.191
+    },
+    {
+      "index": 5,
+      "id": "s06",
+      "text": "\"Suit aja,\" kata Dodi.",
+      "cam": "push",
+      "whip": false,
+      "talker": "dodi",
+      "speech_start_s": 11.291,
+      "speech_end_s": 12.709,
+      "sfx": null,
+      "start_s": 11.191,
+      "end_s": 12.909
+    },
+    {
+      "index": 6,
+      "id": "s07",
+      "text": "Oke. Batu, gunting, kertas!",
+      "cam": "shake",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 13.009,
+      "speech_end_s": 15.098,
+      "sfx": [
+        "impact",
+        0.3
+      ],
+      "start_s": 12.909,
+      "end_s": 15.538
+    },
+    {
+      "index": 7,
+      "id": "s08",
+      "text": "Gue kalah.",
+      "cam": "pull",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 15.638,
+      "speech_end_s": 16.108,
+      "sfx": [
+        "sad_trombone",
+        0.7
+      ],
+      "start_s": 15.538,
+      "end_s": 16.948
+    },
+    {
+      "index": 8,
+      "id": "s09",
+      "text": "Ya udah, ikhlas. Gue masakin buat dia.",
+      "cam": "push",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 17.048,
+      "speech_end_s": 19.248,
+      "sfx": null,
+      "start_s": 16.948,
+      "end_s": 19.388
+    },
+    {
+      "index": 9,
+      "id": "s10",
+      "text": "Pas mi-nya mateng... HP Dodi bunyi.",
+      "cam": "push",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 19.488,
+      "speech_end_s": 21.185,
+      "sfx": [
+        "vibrate",
+        0.35
+      ],
+      "start_s": 19.388,
+      "end_s": 21.675
+    },
+    {
+      "index": 10,
+      "id": "s11",
+      "text": "\"Bro, gue gajian!\"",
+      "cam": "crash",
+      "whip": false,
+      "talker": "dodi",
+      "speech_start_s": 21.775,
+      "speech_end_s": 22.871,
+      "sfx": [
+        "cash",
+        0.35
+      ],
+      "start_s": 21.675,
+      "end_s": 23.361
+    },
+    {
+      "index": 11,
+      "id": "s12",
+      "text": "Dia langsung pesen ayam geprek.",
+      "cam": "push",
+      "whip": true,
+      "talker": "",
+      "speech_start_s": 23.461,
+      "speech_end_s": 25.112,
+      "sfx": null,
+      "start_s": 23.361,
+      "end_s": 25.253
+    },
+    {
+      "index": 12,
+      "id": "s13",
+      "text": "Satu. Buat dia sendiri.",
+      "cam": "track",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 25.353,
+      "speech_end_s": 26.985,
+      "sfx": null,
+      "start_s": 25.253,
+      "end_s": 27.125
+    },
+    {
+      "index": 13,
+      "id": "s14",
+      "text": "Mi-nya? Dikasih ke gue...",
+      "cam": "pull",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 27.225,
+      "speech_end_s": 28.742,
+      "sfx": null,
+      "start_s": 27.125,
+      "end_s": 28.882
+    },
+    {
+      "index": 14,
+      "id": "s15",
+      "text": "udah kembang.",
+      "cam": "macro",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 28.982,
+      "speech_end_s": 29.62,
+      "sfx": [
+        "boing",
+        0.4
+      ],
+      "start_s": 28.882,
+      "end_s": 30.16
+    },
+    {
+      "index": 15,
+      "id": "s16",
+      "text": "Kalian tim mi kembang, atau tim nahan laper?",
+      "cam": "stage",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 30.26,
+      "speech_end_s": 32.713,
+      "sfx": null,
+      "start_s": 30.16,
+      "end_s": 32.88
+    },
+    {
+      "index": 16,
+      "id": "s17",
+      "text": "Soalnya bulan depan... tanggal dua puluh delapan lagi,",
+      "cam": "crash",
+      "whip": false,
+      "talker": "",
+      "speech_start_s": 32.98,
+      "speech_end_s": 35.811,
+      "sfx": null,
+      "start_s": 32.88,
+      "end_s": 36.111
+    }
+  ],
+  "sfx_pockets": [
+    {
+      "after_shot": "s03",
+      "key": "growl",
+      "pocket_s": 0.35,
+      "old_t": 6.778,
+      "t": 6.818
+    },
+    {
+      "after_shot": "s05",
+      "key": "cricket",
+      "pocket_s": 0.55,
+      "old_t": 10.096,
+      "t": 10.486
+    },
+    {
+      "after_shot": "s07",
+      "key": "impact",
+      "pocket_s": 0.3,
+      "old_t": 14.166,
+      "t": 15.138
+    },
+    {
+      "after_shot": "s08",
+      "key": "sad_trombone",
+      "pocket_s": 0.7,
+      "old_t": 14.84,
+      "t": 16.148
+    },
+    {
+      "after_shot": "s10",
+      "key": "vibrate",
+      "pocket_s": 0.35,
+      "old_t": 18.999,
+      "t": 21.225
+    },
+    {
+      "after_shot": "s11",
+      "key": "cash",
+      "pocket_s": 0.35,
+      "old_t": 20.285,
+      "t": 22.911
+    },
+    {
+      "after_shot": "s15",
+      "key": "boing",
+      "pocket_s": 0.4,
+      "old_t": 26.573,
+      "t": 29.66
+    }
+  ],
+  "speech_share": 0.663,
+  "atempo": 1.08
+}
