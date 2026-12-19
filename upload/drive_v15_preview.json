@@ -11,9 +11,33 @@
       "lufs": -14.0,
       "shots": 58,
       "unique_objects": 86,
-      "voices": {"bima_narrator": "voice-02", "dodi": "voice-03", "sari": "voice-04", "ibu": "voice-05"},
+      "voices": {
+        "bima_narrator": "voice-02",
+        "dodi": "voice-03",
+        "sari": "voice-04",
+        "ibu": "voice-05"
+      },
       "qa": "PASS"
     }
   },
-  "discarded_v14_pilot_folder": "1-tF3T3jrNNGXl7EVgbJ4f2sJMno4Dr4D"
+  "discarded_v14_pilot_folder": "1-tF3T3jrNNGXl7EVgbJ4f2sJMno4Dr4D",
+  "versions": [
+    {
+      "episode_id": "BK-01",
+      "version": "v2",
+      "label": "V15.1 visual upgrade (toon2 characters, acting layer, props)",
+      "date": "2026-12-19",
+      "master_file_id": "1IoZvhbfV1tMud_u-XqhzhdUeojiBfxkV",
+      "master_link": "https://drive.google.com/file/d/1IoZvhbfV1tMud_u-XqhzhdUeojiBfxkV/view",
+      "thumbnail_file_id": "1h3BLct0vbHS1T1gbL_G3y7XMh5Gg8fZY",
+      "duration_s": 175.87,
+      "size_mb": 61.2,
+      "lufs": -14.0,
+      "shots": 58,
+      "objects": 92,
+      "qa": "PASS",
+      "public": false,
+      "queued": false
+    }
+  ]
 }
