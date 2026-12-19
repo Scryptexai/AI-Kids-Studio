@@ -197,6 +197,12 @@ def wajan(P: Pen, x: float, y: float, s: float = 1.0, content: str = "santan", t
     P.rect(x + 175 * s, rim_y - 14 * s, x + 250 * s, rim_y + 10 * s, fill=(120, 76, 40), ink=INK, w=4 * s, r=8 * s)
     bowl = [(x - 190 * s + 380 * s * i / 20, rim_y + 80 * s * math.sin(math.pi * i / 20)) for i in range(21)]
     P.poly(bowl, fill=(44, 44, 50), ink=INK, w=OL * s)
+    P.poly([(x - 150 * s + 300 * s * i / 14, rim_y + 22 * s + 44 * s * math.sin(math.pi * i / 14)) for i in range(15)] +
+           [(x - 150 * s + 300 * s * i / 14, rim_y + 34 * s + 50 * s * math.sin(math.pi * i / 14)) for i in range(14, -1, -1)],
+           fill=(78, 80, 90), alpha=0.8)                                               # cast-iron sheen band
+    P.stroke([(x - 120 * s, rim_y + 40 * s), (x - 70 * s, rim_y + 62 * s)], (150, 154, 166), 5 * s)   # glint
+    for hx in (-182, 182):                                                                 # handle rivets
+        P.circle((x + hx * s, rim_y - 2 * s), 5 * s, fill=(190, 194, 204), ink=INK, w=2 * s)
     col = WAJAN_CONTENT.get(content)
     P.ellipse((x, rim_y), 190 * s, 34 * s, fill=(30, 30, 34), ink=INK, w=OL * s)
     if col:
@@ -412,19 +418,87 @@ def name_card(P: Pen, x: float, y: float, name: str, sub: str, col, k: float) ->
 
 
 # ============================================================================================ sets
+def keranjang(P: Pen, x: float, y: float, w: float, h: float, col=(196, 150, 88)) -> None:
+    """Woven bamboo basket (bakul) — top rim at y."""
+    body = [(x - w / 2, y), (x + w / 2, y), (x + w * 0.4, y + h), (x - w * 0.4, y + h)]
+    P.poly(body, fill=col, ink=INK, w=4)
+    for k in range(1, 4):
+        yy = y + h * k / 4
+        ww = w / 2 - (w * 0.1) * k / 4
+        P.line((x - ww + 4, yy), (x + ww - 4, yy), shade(col, 0.75), 3)
+    for k in range(-3, 4):
+        P.line((x + k * w / 8, y + 3), (x + k * w / 10, y + h - 3), shade(col, 0.8), 2.5)
+    P.rect(x - w / 2 - 6, y - 8, x + w / 2 + 6, y + 8, fill=shade(col, 0.85), ink=INK, w=4, r=6)
+
+
+def _produce(P: Pen, kind: str, x: float, y: float, w: float) -> None:
+    """A heap of one produce kind sitting on a basket rim at y (heap centred at x, width w)."""
+    rows = ((0, 5), (1, 4), (2, 2))
+    if kind == "tomat":
+        for r, n in rows:
+            for i in range(n):
+                cx = x - (n - 1) * w / 10 + i * w / 5
+                cy = y - 14 - r * 24
+                P.circle((cx, cy), 17, fill=(226, 54, 40), ink=INK, w=3)
+                P.circle((cx - 6, cy - 6), 4, fill=(255, 160, 140))
+                P.poly([(cx - 7, cy - 15), (cx, cy - 22), (cx + 7, cy - 15), (cx, cy - 12)], fill=(60, 140, 50))
+    elif kind == "bawang":
+        for r, n in rows:
+            for i in range(n):
+                cx = x - (n - 1) * w / 10 + i * w / 5
+                cy = y - 12 - r * 22
+                P.poly([(cx - 14, cy + 6), (cx - 12, cy - 8), (cx, cy - 22), (cx + 12, cy - 8), (cx + 14, cy + 6), (cx, cy + 12)],
+                       fill=(170, 60, 96), ink=INK, w=3)
+                P.line((cx, cy - 18), (cx, cy + 8), (210, 120, 150), 2)
+    elif kind == "kol":
+        for i, (dx, dy) in enumerate(((-w / 4, -26), (w / 4, -26), (0, -60))):
+            cx, cy = x + dx, y + dy
+            P.circle((cx, cy), 32, fill=(170, 214, 120), ink=INK, w=3.5)
+            P.arc((cx - 10, cy), 24, 200, 330, (110, 170, 80), 3)
+            P.arc((cx + 10, cy + 4), 22, 210, 340, (110, 170, 80), 3)
+    elif kind == "wortel":
+        for i in range(6):
+            a = math.radians(-30 + i * 12)
+            cx, cy = x - w / 3 + i * w / 8, y - 20 - (i % 2) * 10
+            tip = (cx + 60 * math.cos(a), cy + 60 * math.sin(a))
+            P.poly([(cx, cy - 10), (cx, cy + 10), tip], fill=(240, 130, 40), ink=INK, w=3)
+            P.stroke([(cx, cy), (cx - 22, cy - 18)], (70, 150, 60), 6)
+    elif kind == "telur":
+        P.rect(x - w / 2, y - 26, x + w / 2, y, fill=(214, 196, 160), ink=INK, w=3)
+        for r in range(2):
+            for i in range(5):
+                P.ellipse((x - w * 0.4 + i * w / 5, y - 30 - r * 24), 14, 18, fill=(236, 190, 140) if (i + r) % 2 else (246, 220, 186), ink=INK, w=3)
+    elif kind == "jeruk":
+        for r, n in rows:
+            for i in range(n):
+                cx = x - (n - 1) * w / 10 + i * w / 5
+                cy = y - 14 - r * 24
+                P.circle((cx, cy), 17, fill=(250, 160, 40), ink=INK, w=3)
+                P.circle((cx + 2, cy - 15), 3, fill=(80, 140, 50))
+    elif kind == "cabai":
+        cabai(P, x, y - 30, 0.55, n=10, oid=None)
+
+
+STALL_GOODS = (("tomat", "bawang", "kol", "wortel"), ("cabai", "telur", "jeruk", "bawang"), ("kol", "tomat", "telur", "jeruk"))
+
+
 def pasar(P: Pen, t: float, floor: float = 1500.0) -> None:
-    """Traditional market alley: striped tarp awnings, stalls with produce, hanging bananas, crates."""
+    """Traditional market alley: striped tarp awnings, real produce in woven baskets, bulbs, hanging bananas, scale."""
     for i in range(12):
         P.rect(-600, -400 + i * 120, 1700, -280 + i * 120 + 2, fill=(int(lerp(150, 226, i / 11)), int(lerp(206, 240, i / 11)), int(lerp(240, 250, i / 11))))
     for k, (x0, col) in enumerate(((-120, (40, 110, 200)), (330, (236, 120, 40)), (760, (40, 150, 90)))):
-        P.rect(x0, 420, x0 + 420, floor - 300, fill=(150, 104, 66), ink=INK, w=OL)            # stall back
+        P.rect(x0, 420, x0 + 420, floor - 300, fill=(150, 104, 66), ink=INK, w=OL)            # stall back (plank wall)
         P.rect(x0 + 20, 470, x0 + 400, floor - 330, fill=(120, 80, 50))
-        for sh in range(3):                                                                    # shelves of goods
-            yy = 560 + sh * 200
-            P.rect(x0 + 20, yy + 90, x0 + 400, yy + 104, fill=(96, 62, 40))
-            for g in range(5):
-                gc = [(240, 200, 60), (220, 60, 40), (90, 170, 70), (240, 150, 60), (200, 120, 200)][(g + sh + k) % 5]
-                P.ellipse((x0 + 60 + g * 72, yy + 60), 30, 30, fill=gc, ink=INK, w=3)
+        for j in range(1, 6):
+            P.line((x0 + 20 + j * 63, 470), (x0 + 20 + j * 63, floor - 330), (104, 68, 42), 3)
+        for sh in range(2):                                                                    # two tiers of baskets
+            yy = 640 + sh * 300
+            P.rect(x0 + 10, yy + 90, x0 + 410, yy + 108, fill=(96, 62, 40), ink=INK, w=3)
+            for g in range(2):
+                bx = x0 + 110 + g * 200
+                kind = STALL_GOODS[k][sh * 2 + g]
+                keranjang(P, bx, yy + 20, 170, 70)
+                _produce(P, kind, bx, yy + 14, 150)
         for st in range(7):                                                                    # striped awning
             c = col if st % 2 == 0 else WHITE
             P.poly([(x0 - 30 + st * 68, 330), (x0 + 38 + st * 68, 330), (x0 + 38 + st * 68, 440), (x0 - 30 + st * 68, 440)], fill=c, ink=INK, w=3)
@@ -432,22 +506,63 @@ def pasar(P: Pen, t: float, floor: float = 1500.0) -> None:
             P.arc((x0 + 4 + st * 68, 440), 34, 0, 180, INK, 3)
             P.poly([(x0 - 30 + st * 68, 440)] + [(x0 + 4 + st * 68 + 34 * math.cos(math.radians(a)), 440 + 26 * math.sin(math.radians(a))) for a in range(180, -1, -20)][::-1] +
                    [(x0 + 38 + st * 68, 440)], fill=col if st % 2 == 0 else WHITE)
+        bxl = x0 + 300                                                                          # swinging light bulb
+        sw = 6 * math.sin(t * 2.2 + k)
+        P.line((bxl, 470), (bxl + sw, 540), INK, 3)
+        P.glow((bxl + sw, 560), 70, (255, 230, 150), 0.35)
+        P.ellipse((bxl + sw, 562), 16, 20, fill=(255, 244, 190), ink=INK, w=3)
+        P.rect(bxl + sw - 8, 536, bxl + sw + 8, 546, fill=(150, 150, 150), ink=INK, w=2)
         P.reg(f"lapak_{k + 1}", (x0 - 30, 330, x0 + 420, floor - 300))
-    for bx in (150, 600):                                                                      # hanging bananas
-        P.line((bx, 440), (bx, 520), INK, 4)
-        for j in range(6):
-            a = math.radians(-60 + j * 24)
-            P.ellipse((bx + 40 * math.cos(a), 560 + 40 * math.sin(a) + 30), 14, 44, rot=math.degrees(a) + 90, fill=(250, 210, 60), ink=INK, w=3)
-        P.reg("pisang_gantung", (bx - 70, 440, bx + 70, 650))
+    for bx in (150, 600):                                                                      # hanging banana bunch on a hook
+        P.line((bx, 440), (bx, 500), INK, 4)
+        P.rect(bx - 6, 500, bx + 6, 540, fill=(110, 150, 60), ink=INK, w=3)
+        for row in range(2):
+            for j in range(5):
+                a = math.radians(-50 + j * 25)
+                cx, cy = bx + 30 * math.cos(a) * (1 + row * 0.3), 560 + row * 40 + 26 * math.sin(a)
+                P.poly([(cx - 9, cy - 20), (cx + 9, cy - 20), (cx + 14, cy + 30), (cx + 2, cy + 44), (cx - 8, cy + 30)],
+                       fill=(250, 210, 60) if row else (240, 196, 50), ink=INK, w=3)
+                P.circle((cx + 2, cy + 44), 3, fill=(80, 60, 30))
+        P.reg("pisang_gantung", (bx - 70, 440, bx + 70, 680))
     P.rect(-600, floor - 300, 1700, 2200, fill=(150, 146, 140))                                 # wet concrete floor
     for k in range(8):
         P.ellipse((80 + k * 140, floor + 80 + (k % 3) * 60), 60, 10, fill=(176, 186, 196), alpha=0.6)
     P.rect(-40, floor - 330, 1120, floor - 290, fill=(126, 84, 52), ink=INK, w=OL)            # front plank counter
+    for kx, kc in ((90, (220, 60, 50)), (980, (60, 120, 200))):                               # plastic crates on the floor
+        P.rect(kx - 90, floor - 290, kx + 90, floor - 170, fill=kc, ink=INK, w=4, r=6)
+        for j in range(4):
+            P.rect(kx - 72 + j * 40, floor - 270, kx - 46 + j * 40, floor - 236, fill=shade(kc, 0.7), r=4)
+    P.reg("krat_plastik", (0, floor - 290, 1080, floor - 170))
     P.reg("pasar_tradisional", (0, 330, 1080, floor))
     P.rect(380, 230, 700, 320, fill=(220, 50, 40), ink=INK, w=OL, r=14)
     P.text(540, 275, "PASAR PAGI", 46, WHITE, stroke=4)
     P.reg("papan_pasar", (380, 230, 700, 320))
-    del t
+
+
+def timbangan(P: Pen, x: float, y: float, s: float = 1.0, k: float = 0.6, oid: str = "timbangan") -> None:
+    """Hanging market scale (dacin): round dial, hook and pan."""
+    P.line((x, y - 120 * s), (x, y - 70 * s), INK, 5 * s)
+    P.circle((x, y), 70 * s, fill=(230, 60, 50), ink=INK, w=OL * s)
+    P.circle((x, y), 52 * s, fill=WHITE, ink=INK, w=3 * s)
+    for i in range(9):
+        a = math.radians(-210 + i * 30)
+        P.line((x + 44 * s * math.cos(a), y + 44 * s * math.sin(a)), (x + 52 * s * math.cos(a), y + 52 * s * math.sin(a)), INK, 3 * s)
+    a = math.radians(-210 + 240 * k)
+    P.line((x, y), (x + 40 * s * math.cos(a), y + 40 * s * math.sin(a)), RED, 4 * s)
+    for dx in (-60, 60):
+        P.line((x, y + 70 * s), (x + dx * s, y + 150 * s), INK, 3 * s)
+    P.ellipse((x, y + 155 * s), 80 * s, 18 * s, fill=(190, 194, 200), ink=INK, w=4 * s)
+    _reg(P, oid, (x - 80 * s, y - 120 * s, x + 80 * s, y + 175 * s))
+
+
+def tampah(P: Pen, x: float, y: float, s: float = 1.0) -> None:
+    """Round woven bamboo tray the seller lays produce on."""
+    P.ellipse((x, y + 8 * s), 175 * s, 62 * s, fill=(0, 0, 0), alpha=0.18)
+    P.ellipse((x, y), 175 * s, 60 * s, fill=(210, 168, 104), ink=INK, w=OL * s)
+    P.ellipse((x, y), 155 * s, 50 * s, fill=(222, 184, 120), ink=(170, 126, 70), w=3 * s)
+    for k in range(-6, 7):
+        P.line((x + k * 22 * s - 20 * s, y - 46 * s * math.sqrt(max(0, 1 - (k / 7) ** 2))),
+               (x + k * 22 * s + 20 * s, y + 46 * s * math.sqrt(max(0, 1 - (k / 7) ** 2))), (190, 146, 86), 2 * s)
 
 
 def lorong(P: Pen, t: float) -> None:
@@ -523,8 +638,8 @@ def kotak_rendang(P: Pen, x: float, y: float, s: float = 1.0, note: bool = True,
         def R(px, py):
             return (nx + (px * math.cos(a) - py * math.sin(a)) * sz / 230, ny + (px * math.sin(a) + py * math.cos(a)) * sz / 230)
         P.poly([R(-115, -80), R(115, -80), R(115, 80), R(-115, 80)], fill=(255, 236, 110), ink=INK, w=4 * s)
-        P.text(*R(0, -36), "Buat anak-anak", 30 * sz / 230, (40, 60, 150))
-        P.text(*R(0, 6), "kos Ibu", 34 * sz / 230, (40, 60, 150))
+        P.text(*R(0, -36), "Buat anak-anak", 25 * sz / 230, (40, 60, 150))
+        P.text(*R(0, 6), "kos Ibu", 30 * sz / 230, (40, 60, 150))
         S.heart(P, *R(0, 50), 16 * sz / 230)
         P.reg("catatan_ibu", (nx - 120 * s, ny - 90 * s, nx + 120 * s, ny + 90 * s))
     _reg(P, oid, (x - 190 * s, y - 130 * s, x + 190 * s, y + 80 * s))
@@ -582,3 +697,50 @@ def door_frame_open(P: Pen, x: float, yb: float, h: float = 760, w: float = 360,
     P.rect(x0, y0, x1, yb, fill=inside)
     P.poly([(x0, y0), (x0 + 70, y0 + 40), (x0 + 70, yb - 10), (x0, yb)], fill=(150, 96, 60), ink=INK, w=OL)
     P.reg("pintu_terbuka", (x0 - 26, y0 - 26, x1 + 26, yb))
+
+
+def rak_gantung(P: Pen, x0: float, x1: float, y: float, t: float = 0.0, oid: str = "gantungan_alat_dapur") -> None:
+    """Wall rail with hooks: sutil, centong sayur, saringan, parutan kecil."""
+    P.rect(x0, y - 8, x1, y + 8, fill=(190, 194, 204), ink=INK, w=4, r=6)
+    n = 4
+    for i in range(n):
+        hx = lerp(x0 + 40, x1 - 40, i / (n - 1))
+        sw = 3 * math.sin(t * 1.4 + i)
+        P.arc((hx, y + 14), 8, 0, 180, INK, 3)
+        top = (hx, y + 22)
+        if i == 0:                                     # sutil (wooden turner)
+            P.stroke([top, (hx + sw, y + 140)], (150, 100, 60), 12)
+            P.rect(hx + sw - 26, y + 140, hx + sw + 26, y + 200, fill=(170, 116, 70), ink=INK, w=3, r=6)
+        elif i == 1:                                   # centong sayur (ladle)
+            P.stroke([top, (hx + sw, y + 150)], (200, 204, 212), 8)
+            P.ellipse((hx + sw, y + 170), 30, 24, fill=(200, 204, 212), ink=INK, w=3)
+        elif i == 2:                                   # saringan (strainer)
+            P.stroke([top, (hx + sw, y + 110)], (200, 204, 212), 8)
+            P.circle((hx + sw, y + 150), 42, fill=(226, 228, 234), ink=INK, w=3)
+            for k in range(-2, 3):
+                P.line((hx + sw + k * 14, y + 116), (hx + sw + k * 14, y + 184), (170, 174, 184), 2)
+        else:                                          # kain lap (dish towel)
+            P.poly([(hx - 30, y + 20), (hx + 30, y + 20), (hx + 34 + sw, y + 170), (hx - 26 + sw, y + 170)], fill=(230, 90, 80), ink=INK, w=3)
+            for k in range(3):
+                P.line((hx - 28, y + 60 + k * 40), (hx + 32 + sw, y + 60 + k * 40), WHITE, 4)
+    _reg(P, oid, (x0, y - 10, x1, y + 210))
+
+
+def rice_cooker(P: Pen, x: float, yb: float, s: float = 1.0, oid: str = "rice_cooker") -> None:
+    P.ellipse((x, yb), 92 * s, 16 * s, fill=(0, 0, 0), alpha=0.2)
+    P.rect(x - 85 * s, yb - 120 * s, x + 85 * s, yb, fill=(246, 244, 238), ink=INK, w=OL * s, r=26 * s)
+    P.ellipse((x, yb - 120 * s), 85 * s, 30 * s, fill=(236, 232, 224), ink=INK, w=OL * s)
+    P.rect(x - 30 * s, yb - 160 * s, x + 30 * s, yb - 140 * s, fill=(90, 90, 96), ink=INK, w=3 * s, r=8 * s)
+    P.rect(x - 40 * s, yb - 80 * s, x + 40 * s, yb - 40 * s, fill=(70, 160, 210), ink=INK, w=3 * s, r=8 * s)
+    P.circle((x + 22 * s, yb - 60 * s), 6 * s, fill=(255, 120, 60))
+    for k in range(3):
+        P.circle((x - 40 * s + k * 40 * s, yb - 100 * s), 6 * s, fill=(230, 90, 120))     # flower print
+    _reg(P, oid, (x - 90 * s, yb - 160 * s, x + 90 * s, yb))
+
+
+def sabun_cuci(P: Pen, x: float, yb: float, s: float = 1.0, oid: str = "sabun_cuci_piring") -> None:
+    P.poly([(x - 26 * s, yb), (x + 26 * s, yb), (x + 22 * s, yb - 100 * s), (x - 22 * s, yb - 100 * s)], fill=(90, 190, 90), ink=INK, w=4 * s)
+    P.rect(x - 10 * s, yb - 122 * s, x + 10 * s, yb - 100 * s, fill=(240, 200, 60), ink=INK, w=3 * s)
+    P.rect(x - 18 * s, yb - 74 * s, x + 18 * s, yb - 36 * s, fill=WHITE, ink=INK, w=2 * s, r=4 * s)
+    P.circle((x, yb - 55 * s), 8 * s, fill=(250, 210, 60))
+    _reg(P, oid, (x - 26 * s, yb - 122 * s, x + 26 * s, yb))

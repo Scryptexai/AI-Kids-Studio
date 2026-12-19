@@ -426,6 +426,8 @@ POSES.update({
     "fist_up":   dict(lean=4, head=-4, ls=-12, le=10, rs=140, re=-30, lh=-8, lk=0, rh=8, rk=0),
     "sit_floor": dict(lean=-4, head=4, ls=20, le=50, rs=30, re=60, lh=88, lk=28, rh=84, rk=40),
     "sit_eat":   dict(lean=-2, head=6, ls=30, le=70, rs=80, re=110, lh=88, lk=28, rh=84, rk=40),
+    "sila":      dict(lean=-2, head=4, ls=20, le=50, rs=30, re=60, lh=80, lk=170, rh=74, rk=160),
+    "sila_eat":  dict(lean=0, head=6, ls=30, le=70, rs=80, re=110, lh=80, lk=170, rh=74, rk=160),
     "push":      dict(lean=10, head=6, ls=20, le=40, rs=84, re=6, lh=88, lk=28, rh=84, rk=40),
     "arms_cross": dict(lean=-2, head=-4, ls=40, le=-100, rs=30, re=-110, lh=-6, lk=0, rh=6, rk=0),
     "tap_shoulder": dict(lean=6, head=4, ls=-12, le=10, rs=110, re=-20, lh=-6, lk=0, rh=6, rk=0),

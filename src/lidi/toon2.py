@@ -128,7 +128,7 @@ HAND_OF = {
     "open": {"wave_a", "wave_b", "shrug", "celebrate", "worried", "shock", "hold_up", "reach", "push", "tap_shoulder", "touch",
              "hide", "belly"},
     "fist": {"fist_up", "flex", "knock", "run_a", "run_b", "stir", "phone_ear", "phone_look", "phone", "hold_box", "eat",
-             "sit_eat", "drive", "sit_brace", "sit_click"},
+             "sit_eat", "sila_eat", "drive", "sit_brace", "sit_click"},
     "point": {"point", "point_up", "point_dn"},
 }
 _ARMK = ("ls", "le", "rs", "re")
@@ -147,7 +147,7 @@ def hands_for(pose) -> Tuple[str, str]:
         if name in names:
             if kind == "point":
                 return "relax", "point"
-            if name in ("stir", "phone_ear", "phone_look", "phone", "eat", "sit_eat", "knock", "fist_up", "flex"):
+            if name in ("stir", "phone_ear", "phone_look", "phone", "eat", "sit_eat", "sila_eat", "knock", "fist_up", "flex"):
                 return ("fist" if name == "phone_ear" else "relax"), "fist"
             return kind, kind
     return "relax", "relax"
@@ -217,6 +217,31 @@ def shoe(P: Pen, ankle: Pt, knee: Pt, look: Look, s: float, f: int, back: bool, 
 
 
 # =============================================================================================== main
+
+def _seated_skirt(hips, legs, s):
+    """Outline of a long skirt on a seated body: hull(hips+knees) unioned with a fat capsule along each shin."""
+    pts = list(hips)
+    for kn, _ in legs:
+        pts += [(kn[0] + 19 * s * math.cos(math.radians(a)), kn[1] + 19 * s * math.sin(math.radians(a))) for a in range(0, 360, 45)]
+    allp = np.asarray(pts + [q for kn, ft in legs for q in (kn, ft)], np.float32)
+    x0, y0 = allp.min(0) - 60 * s
+    x1, y1 = allp.max(0) + 60 * s
+    k = 2.0
+    W, H = int((x1 - x0) * k) + 2, int((y1 - y0) * k) + 2
+    m = np.zeros((H, W), np.uint8)
+    tr = lambda q: (int((q[0] - x0) * k), int((q[1] - y0) * k))
+    lap = cv2.convexHull(np.asarray([tr(q) for q in pts], np.int32))
+    cv2.fillConvexPoly(m, lap, 255)
+    for kn, ft in legs:
+        end = (lerp(kn[0], ft[0], 0.82), lerp(kn[1], ft[1], 0.82))
+        cv2.line(m, tr(kn), tr(end), 255, int(2 * 18 * s * k), cv2.LINE_AA)
+        cv2.circle(m, tr(end), int(17 * s * k), 255, -1, cv2.LINE_AA)
+    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(24 * s * k) | 1,) * 2))
+    cs, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    c = max(cs, key=cv2.contourArea).reshape(-1, 2).astype(np.float32)
+    c = cv2.approxPolyDP(c, 1.5 * s * k, True).reshape(-1, 2)
+    return [(float(q[0]) / k + x0, float(q[1]) / k + y0) for q in c]
+
 def toon(P: Pen, x: float, y: float, look: Look = CAST["bima"], pose="stand", mood: str = "neutral", s: float = 1.0,
          facing: int = 1, anchor: str = "feet", oid: Optional[str] = None, look_at: Tuple[float, float] = (0.0, 0.0),
          blink_t: Optional[float] = None, talk: float = 0.0, held=None, behind=None, hands=None, t: float = 0.0,
@@ -268,7 +293,13 @@ def toon(P: Pen, x: float, y: float, look: Look = CAST["bima"], pose="stand", mo
 
     def leg(hp, kn, ft, back: bool):
         c = shade(leg_col, 0.8) if back else leg_col
-        shoe(P, ft, kn, look, s, f, back, ol)
+        th, sh_d = unit((kn[0] - hp[0], kn[1] - hp[1])), unit((ft[0] - kn[0], ft[1] - kn[1]))
+        if th[0] * sh_d[0] + th[1] * sh_d[1] < -0.5:                        # folded (bersila): bare tucked foot
+            sk = shade(look.skin, 0.86) if back else look.skin
+            tip = (ft[0] + sh_d[0] * 22 * s, ft[1] + sh_d[1] * 22 * s + 4 * s)
+            P.poly(hull2(ft, 10 * s, tip, 8 * s), fill=sk, ink=INK, w=ol * 0.8)
+        else:
+            shoe(P, ft, kn, look, s, f, back, ol)
         r0, r1, r2 = (14, 12.5, 11) if look.dress else (13.5, 11.2, 9.6)
         chain(P, [(hp, r0 * s * lw, kn, r1 * s * lw), (kn, r1 * s * lw, ft, r2 * s * lw)], c, ol, shade(c, 0.82))
         a = (lerp(kn[0], ft[0], 0.84), lerp(kn[1], ft[1], 0.84))
@@ -332,8 +363,14 @@ def toon(P: Pen, x: float, y: float, look: Look = CAST["bima"], pose="stand", mo
             for q in (kn, (lerp(kn[0], ft[0], 0.8), lerp(kn[1], ft[1], 0.8))):
                 for a in range(0, 360, 45):
                     cloud.append((q[0] + 19 * s * math.cos(math.radians(a)), q[1] + 19 * s * math.sin(math.radians(a))))
-        hull = cv2.convexHull(np.asarray(cloud, np.float32)).reshape(-1, 2)
-        skirt = crs([tuple(q) for q in hull], 3)
+        seated = max(l_kn[1], r_kn[1]) - hip[1] < 0.62 * L_TH * s
+        if not seated:
+            hull = cv2.convexHull(np.asarray(cloud, np.float32)).reshape(-1, 2)
+            skirt = crs([tuple(q) for q in hull], 3)
+        else:                                                                # seated: drape = union of lap + each shin
+            skirt = _seated_skirt([TP(0.8, -34 * bw), TP(0.8, 34 * bw), TP(1.0, -37 * bw), TP(1.0, 37 * bw)],
+                                  [(l_kn, l_ft), (r_kn, r_ft)], s)
+            hull = np.asarray(skirt, np.float32)
         P.poly(skirt, fill=sk, ink=INK, w=ol)
         mot = look.extra.get("motif", (236, 196, 110))
         bx0, by0 = hull.min(0)

@@ -29,6 +29,7 @@ STOVE_Y = FLOOR - 488          # wok bottom sitting on the kompor in kitchen_cor
 
 # ============================================================================================== V15.1 acting layer
 PHASE = {"bima": 0.0, "dodi": 2.1, "sari": 4.3, "ibu": 1.2, "pak_kos": 3.3, "ojol": 5.1}
+SILA_BITE = {**POSES["sila_eat"], **{k: POSES["eat"][k] for k in ("ls", "le", "rs", "re", "head")}}      # hand-to-mouth, still bersila
 GESTURE_OK = {"stand", "point", "touch", "shrug", "worried", "arms_cross", "think", "hold_up", "reach", "point_up", "flex", "shock"}
 _ACT = ("ls", "le", "rs", "re")
 
@@ -80,6 +81,9 @@ def cu(P: Pen, c: Ctx, who: str, hx: float, hy: float, s: float, pose="stand", m
 # ============================================================================================== scene helpers
 def kitchen(P: Pen, c: Ctx, content="santan", flame=0.45, smoke_k=0.0, mess=0.0, dawn=False, clock=None, smoke_col=(150, 150, 156)):
     S.kitchen_corner(P, c.t, stove_on=False, pot=False, steam_k=0)
+    V.rak_gantung(P, 90, 470, FLOOR - 880, c.t)
+    V.rice_cooker(P, 990, FLOOR - 460, 0.9)
+    V.sabun_cuci(P, 40, FLOOR - 460, 0.9)
     if clock:
         V.clock_face(P, 880, 330, 70, clock[0], clock[1], t=c.t)
     if flame > 0:
@@ -89,9 +93,9 @@ def kitchen(P: Pen, c: Ctx, content="santan", flame=0.45, smoke_k=0.0, mess=0.0,
         S.steam(P, 540, STOVE_Y - 120, 1.0, c.t, 0.7, oid=None)
     if mess > 0:
         P.ellipse((260, FLOOR - 470), 110 * mess, 18 * mess, fill=(250, 246, 230), ink=INK, w=3)          # spilled santan
-        V.cabai(P, 820, FLOOR - 490, 0.45, n=6, oid="cabai_tumpah", rot=30)
+        V.cabai(P, 740, FLOOR - 490, 0.45, n=6, oid="cabai_tumpah", rot=30)
         V.kelapa(P, 150, FLOOR - 520, 0.55, half=True, oid="batok_kelapa")
-        V.garam(P, 900, FLOOR - 450, 0.6, rot=80)
+        V.garam(P, 850, FLOOR - 450, 0.6, rot=80)
         if mess > 0.6:
             P.ellipse((620, FLOOR - 445), 60, 10, fill=(214, 90, 40), alpha=0.9)
             V.cabai(P, 360, FLOOR - 470, 0.35, n=4, oid=None, rot=-20)
@@ -142,7 +146,7 @@ def a01(P, c):        # Sabtu pagi, HP gue bunyi.
     ring = 1.0
     cu(P, c, "bima", 470, 860, 3.6, "phone_look", "shock" if c.lt > 0.35 else "sleep", 1, look=(0.7, 0.2),
        held=phone_in_hand("Ibu", ring, c.t, 0.62))
-    S.onomatopoeia(P, 690, 660, "DRRT! DRRT!", 74, pop(c.lt, 0.05), col=(120, 220, 255), t=c.t, oid="getar_hp")
+    S.onomatopoeia(P, 560, 660, "DRRT! DRRT!", 70, pop(c.lt, 0.05), col=(120, 220, 255), t=c.t, oid="getar_hp")
 
 
 def a02(P, c):        # Dari Ibu.
@@ -233,6 +237,7 @@ def a07(P, c):        # Siangnya gue ke pasar, bawa catatan dari video resep.
     x = lerp(-150, 520, k)
     char(P, c, "bima", x, 1780, walkp(c.t, 3.0) if k < 1 else "phone_look", "happy", 2.3, 1, look=(0.6, 0.6),
          held=phone_in_hand("", 0, c.t, 0.55, -6, "video"))
+    V.timbangan(P, 960, 700, 0.75, 0.4 + 0.05 * math.sin(c.t * 3))
     if k > 0.6:
         V.catatan(P, 860, 1060, 0.75 * pop(c.lt, 0.7 * c.dur), rot=8)
 
@@ -244,10 +249,19 @@ ING = [("daging", "DAGING 1 KG", V.daging, (300, 700, 1.2)), ("kelapa", "KELAPA"
 
 def a08(P, c):        # Daging sekilo, kelapa, cabai, lengkuas, serai, daun jeruk.
     V.pasar(P, c.t)
-    P.rect(-600, 520, 1700, 1500, fill=(126, 84, 52))                       # close on the stall table
+    P.rect(-600, 520, 1700, 1500, fill=(126, 84, 52), ink=INK, w=6)         # close on the stall table
     for k in range(9):
-        P.line((-100, 560 + k * 110), (1200, 560 + k * 110), (106, 70, 44), 5)
+        yy = 560 + k * 110
+        P.line((-100, yy), (1200, yy), (96, 62, 38), 6)
+        P.line((-100, yy + 8), (1200, yy + 8), (150, 104, 66), 2)
+        kx = (k * 263) % 1000 + 40
+        P.ellipse((kx, yy + 55), 26, 9, ink=(100, 66, 40), w=3)                 # wood knots
+        P.ellipse((kx, yy + 55), 12, 4, fill=(100, 66, 40))
+    P.rect(-600, 1480, 1700, 1530, fill=(96, 62, 38), ink=INK, w=6)            # table edge
     P.reg("meja_lapak", (0, 520, 1080, 1500))
+    for i, (_, lab, fn, (x, y, s)) in enumerate(ING):
+        V.tampah(P, x, y + 30, 0.95)
+    P.reg("tampah", (120, 640, 960, 1360))
     for i, (_, lab, fn, (x, y, s)) in enumerate(ING):
         kk = pop(c.lt, (0.04 + 0.15 * i) * c.dur, 0.25)
         if kk <= 0:
@@ -531,10 +545,11 @@ def b04(P, c):        # "Bima pengen Ibu liat, Bima udah bisa ngurus diri sendir
 def b05(P, c):        # "Ternyata... masak aja nggak bisa."
     kitchen(P, c, "gosong", flame=0.0, smoke_k=0.2, mess=1.0)
     darken(P, 0.35)
-    j = cu(P, c, "bima", 540, 900, 3.6, "hold_up", "cry", 1, look=(0, 0.8))
+    j = cu(P, c, "bima", 540, 820, 3.6, "hold_box", "cry", 1, look=(0, 0.8))
     V.smudge(P, j, 3.6)
     mx = (j["l_hand"][0] + j["r_hand"][0]) / 2
-    V.wajan(P, mx, max(j["l_hand"][1], j["r_hand"][1]) + 120, 1.1, "gosong", c.t, bubble=0, oid="wajan_gosong")
+    V.wajan(P, mx, max(j["l_hand"][1], j["r_hand"][1]) + 70, 1.1, "gosong", c.t, bubble=0, oid="wajan_gosong")
+    V.smoke(P, mx, max(j["l_hand"][1], j["r_hand"][1]) - 60, 0.6, c.t, 0.5, oid=None)
 
 
 def n03(P, c):        # Ibu diem. Lama.
@@ -650,10 +665,10 @@ def _floor_meal(P, c, eaten=0.0):
 
 def n09(P, c):        # Sorenya, kita makan bareng di lantai kamar kos.
     _floor_meal(P, c)
-    char(P, c, "ibu", 540, 1300, "sit_floor", "happy", 1.6, 1, look=(0, 0.3))
-    char(P, c, "bima", 220, 1700, "sit_eat", "happy", 1.9, 1, look=(1, -0.2))
-    char(P, c, "dodi", 880, 1700, "sit_eat", "laugh", 1.9, -1, look=(-1, -0.2))
-    char(P, c, "sari", 760, 1330, "sit_floor", "happy", 1.5, -1, look=(-1, 0.2))
+    char(P, c, "ibu", 540, 1300, "sila", "happy", 1.6, 1, look=(0, 0.3))
+    char(P, c, "bima", 220, 1700, "sila_eat", "happy", 1.9, 1, look=(1, -0.2))
+    char(P, c, "dodi", 880, 1700, "sila_eat", "laugh", 1.9, -1, look=(-1, -0.2))
+    char(P, c, "sari", 760, 1330, "sila", "happy", 1.5, -1, look=(-1, 0.2))
     V.time_card(P, "SORE HARI", pop(c.lt, 0.1, 0.3), y=330, col=(255, 170, 90))
 
 
@@ -661,7 +676,7 @@ def n10(P, c):        # Pakai tangan.
     P.rect(-600, -400, 1700, 2200, fill=(222, 184, 110))
     P.glow((540, 700), 600, (255, 220, 150), 0.3)
     k = 0.5 + 0.5 * math.sin(c.t * 4)
-    cu(P, c, "bima", 540, 700, 3.4, pose_mix("sit_eat", "eat", k), "happy" if k < 0.5 else "laugh", 1, look=(0, 0.6))
+    cu(P, c, "bima", 540, 700, 3.4, pose_mix("sila_eat", SILA_BITE, k), "happy" if k < 0.5 else "laugh", 1, look=(0, 0.6))
     V.piring_rendang(P, 540, 1420, 2.3, 0.3 * c.u)
     S.onomatopoeia(P, 740, 360, "NYAM!", 90, pop(c.lt, 0.15), col=(255, 210, 80), t=c.t)
     P.reg("makan_pakai_tangan", (200, 500, 880, 1500))
@@ -669,8 +684,8 @@ def n10(P, c):        # Pakai tangan.
 
 def i06(P, c):        # "Mandiri itu bukan berarti semuanya harus bisa sendiri."
     _floor_meal(P, c, 0.4)
-    cu(P, c, "ibu", 620, 820, 3.2, "sit_floor", "happy", -1, look=(-0.6, 0.2))
-    cu(P, c, "bima", 200, 1100, 2.4, "sit_eat", "neutral", 1, look=(1, -0.6))
+    cu(P, c, "ibu", 620, 820, 3.2, "sila", "happy", -1, look=(-0.6, 0.2))
+    cu(P, c, "bima", 200, 1100, 2.4, "sila_eat", "neutral", 1, look=(1, -0.6))
     P.glow((620, 820), 500, (255, 200, 120), 0.2)
 
 
@@ -678,7 +693,7 @@ def i07(P, c):        # "Mandiri itu tahu kapan minta tolong."
     _floor_meal(P, c, 0.5)
     j = cu(P, c, "ibu", 640, 860, 3.0, "tap_shoulder", "happy", -1, look=(-0.6, 0.3))
     del j
-    cu(P, c, "bima", 300, 980, 3.0, "sit_floor", "cry" if c.u > 0.6 else "sad", 1, look=(1, -0.4))
+    cu(P, c, "bima", 300, 980, 3.0, "sila", "cry" if c.u > 0.6 else "sad", 1, look=(1, -0.4))
     P.glow((480, 860), 600, (255, 200, 120), 0.3)
     S.heart(P, 470, 480, 40 * pop(c.lt, 0.6 * c.dur))
 
@@ -693,15 +708,15 @@ def n11(P, c):        # Rendangnya agak keasinan.
 
 def n12(P, c):        # Gara-gara gue sama Dodi.
     _floor_meal(P, c, 0.5)
-    cu(P, c, "bima", 330, 900, 2.8, "sit_eat", "embarrassed", 1, look=(1, 0))
-    cu(P, c, "dodi", 760, 900, 2.8, "sit_eat", "embarrassed", -1, look=(-1, 0))
+    cu(P, c, "bima", 330, 900, 2.8, "sila_eat", "embarrassed", 1, look=(1, 0))
+    cu(P, c, "dodi", 760, 900, 2.8, "sila_eat", "embarrassed", -1, look=(-1, 0))
     for x in (480, 610):
         P.ellipse((x, 560), 12, 20, fill=(120, 200, 255), ink=INK, w=2)
 
 
 def n13(P, c):        # Tapi itu rendang paling enak yang pernah gue makan.
     _floor_meal(P, c, 0.6)
-    cu(P, c, "bima", 540, 860, 3.8, "sit_eat", "laugh", 1, look=(0, -0.3))
+    cu(P, c, "bima", 540, 860, 3.8, "sila_eat", "laugh", 1, look=(0, -0.3))
     sparkle(P, 260, 560, 100, pop(c.lt, 0.2))
     sparkle(P, 840, 520, 80, pop(c.lt, 0.4))
     S.heart(P, 820, 420, 46 * pop(c.lt, 0.5 * c.dur))
@@ -710,7 +725,7 @@ def n13(P, c):        # Tapi itu rendang paling enak yang pernah gue makan.
 
 def d03(P, c):        # "Bu... minggu depan mampir lagi, ya?"
     _floor_meal(P, c, 0.8)
-    cu(P, c, "dodi", 540, 880, 3.8, "sit_eat", "laugh", 1, look=(-0.3, -0.2))
+    cu(P, c, "dodi", 540, 880, 3.8, "sila_eat", "laugh", 1, look=(-0.3, -0.2))
     for k in range(4):
         P.circle((640 + k * 20, 1000 + 10 * math.sin(c.t * 6 + k)), 8, fill=(252, 252, 246), ink=INK, w=2)
     P.reg("nasi_di_mulut", (620, 980, 720, 1020))
@@ -719,7 +734,7 @@ def d03(P, c):        # "Bu... minggu depan mampir lagi, ya?"
 def n14(P, c):        # Ibu cuma geleng-geleng.
     _floor_meal(P, c, 0.8)
     sh = math.sin(c.t * 7)
-    cu(P, c, "ibu", 540 + 10 * sh, 860, 3.8, "sit_floor", "laugh", -1, look=(sh, 0.1))
+    cu(P, c, "ibu", 540 + 10 * sh, 860, 3.8, "sila", "laugh", -1, look=(sh, 0.1))
 
 
 def n15(P, c):        # Tapi sebelum pulang, Ibu ninggalin satu kotak rendang di kulkas.
