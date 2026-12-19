@@ -68,7 +68,42 @@ def warm_ting(r):       # soft bell for the heart-warming note
     return _n(x * np.minimum(1, t / 0.005), 0.4)
 
 
-V15 = {"sizzle": sizzle, "blender": blender, "creak": creak, "cough": cough, "gulp": gulp, "warm_ting": warm_ting}
+def thunder(r):         # distant crack + long low roll
+    t = _t(2.4)
+    x = r.standard_normal(len(t))
+    roll = _lp(_lp(x, 0.02), 0.03) * np.exp(-t * 1.2) * (1 + 0.6 * np.sin(TAU * 3.1 * t) ** 2)
+    crack = (x - _lp(x, 0.3)) * np.exp(-t * 18)
+    return _n(roll * 3.0 + 0.5 * crack, 0.6)
+
+
+def rain(r):            # 1.8 s burst of heavy rain on asphalt
+    t = _t(1.8)
+    x = r.standard_normal(len(t))
+    hiss = (x - _lp(x, 0.15)) * 0.5
+    drops = np.zeros(len(t))
+    for _ in range(260):
+        i = r.integers(0, len(t) - 300)
+        drops[i:i + 300] += r.standard_normal(300) * np.exp(-np.arange(300) / 40) * r.uniform(0.2, 1.0)
+    return _n((hiss + drops) * np.minimum(1, t / 0.25) * np.minimum(1, (t[-1] - t) / 0.4), 0.4)
+
+
+def splash(r):          # tyre through a puddle
+    t = _t(0.7)
+    x = r.standard_normal(len(t))
+    x = (x - _lp(x, 0.08)) * _env(t, 0.01, 0.22)
+    return _n(x, 0.5)
+
+
+def scooter(r):         # matic scooter pulling away
+    t = _t(1.5)
+    f = 55 + 60 * np.minimum(1, t / 0.8)
+    ph = TAU * np.cumsum(f) / SR
+    x = np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.3 * np.sign(np.sin(3 * ph)) + 0.15 * r.standard_normal(len(t))
+    x = _lp(x, 0.2) * np.minimum(1, t / 0.1) * np.minimum(1, (t[-1] - t) / 0.4)
+    return _n(x, 0.4)
+
+
+V15 = {"thunder": thunder, "rain": rain, "splash": splash, "scooter": scooter, "sizzle": sizzle, "blender": blender, "creak": creak, "cough": cough, "gulp": gulp, "warm_ting": warm_ting}
 
 
 def make(key: str, seed: int = 0) -> np.ndarray:

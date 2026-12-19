@@ -241,6 +241,19 @@ class Pen:
         bw = f.getlength(s)
         return x - bw / 2, y - size * 0.6, x + bw / 2, y + size * 0.6
 
+    def flush_texts(self) -> None:
+        """Burn the queued labels into the image NOW (so later foreground drawing can cover them)."""
+        if not self.texts or self.img is None:
+            return
+        pending, self.texts = self.texts, []
+        img = self.img
+        self.texts = pending
+        self.finish()
+        if self.img is not img:
+            img[...] = self.img
+            self.img = img
+        self.texts = []
+
     def finish(self) -> np.ndarray:
         if not self.texts or self.img is None:
             return self.img

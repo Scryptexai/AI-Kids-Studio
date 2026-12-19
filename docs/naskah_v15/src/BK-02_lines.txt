@@ -1,0 +1,47 @@
+nar_a|Bintang satu.
+nar_a|Padahal gue nganterin dia nembus hujan. Empat puluh menit.
+nar_a|Sejak uang bulanan tinggal setengah, gue nyambi ngojek pulang kuliah.
+nar_a|Aturannya satu: rating harus bintang lima.
+nar_a|Turun dikit, orderan sepi.
+nar_a|Sore itu, order masuk.
+nar_a|Pak Hendra. Kemeja rapi, jam mahal, muka kusut.
+hendra|Mas, cepetan! Saya telat meeting!
+hendra|Kok lewat sini? Mas nggak tahu jalan, ya?
+nar_a|Terus... hujan turun. Deras.
+bima_dlg|Pak, neduh dulu, ya? Saya ambilin jas hujan.
+hendra|Nggak usah! Jalan aja! Saya udah telat!
+nar_a|Jadi gue jalan. Kuyup. Kaca helm berembun.
+nar_a|Pelan-pelan, jalanan licin.
+nar_a|Empat puluh menit kemudian, kita sampai.
+hendra|Lama banget! Sepatu saya basah semua!
+nar_a|Dia bayar pas, terus pergi tanpa nengok.
+nar_a|Bintang satu. Komentarnya: lambat, nggak profesional.
+nar_a|Rasanya pengen berhenti aja.
+nar_a|Terus gue liat jok belakang.
+nar_a|Ada dompet. Tebel.
+nar_a|Gue buka buat cari nama. KTP, kartu, uang banyak...
+nar_a|dan foto anak kecil pakai toga TK.
+dodi|Bro, dia ngasih lo bintang satu, kan? Ambil aja. Itung-itung ganti rugi.
+nar_b|Jujur... sedetik gue mikir gitu.
+nar_b|Cukup buat bayar kos dua bulan.
+bima_dlg|Nggak, Dod. Itu bukan punya gue.
+nar_b|Nunggu di lobi. Basah. Satu jam.
+nar_b|Pak Hendra turun. Pucat. Raba-raba kantong.
+bima_dlg|Pak... dompetnya ketinggalan di motor saya.
+nar_b|Dia ngeliat dompet. Terus ngeliat gue, masih kuyup.
+hendra|Kamu... nggak ambil apa-apa?
+bima_dlg|Bapak cek aja. Saya cuma buka buat cari nama.
+nar_b|Yang pertama dia cek bukan uangnya. Tapi foto anak itu.
+hendra|Ini anak saya. Sekarang dia tinggal jauh, ikut ibunya.
+hendra|Foto ini... nggak ada gantinya.
+hendra|Mas, maaf. Tadi saya kasar. Hari ini saya lagi kacau.
+nar_b|Dia nyodorin uang. Gue tolak.
+bima_dlg|Nggak usah, Pak. Saya cuma balikin yang bukan punya saya.
+nar_b|Malamnya, ada notifikasi baru.
+nar_b|Bintang satunya diganti. Jadi bintang lima.
+nar_b|Komentarnya: jujur, sabar, makasih Mas Bima.
+nar_b|Sejak itu, tiap Senin pagi, ada satu order yang selalu masuk.
+nar_b|Penumpangnya sama. Nunggu di gerbang... bawa dua gelas kopi.
+hendra|Pagi, Mas Bima. Lewat jalan yang kemarin aja. Saya percaya kamu.
+nar_b|Rating bisa naik turun.
+nar_b|Tapi jujur itu nggak pernah bikin rugi.

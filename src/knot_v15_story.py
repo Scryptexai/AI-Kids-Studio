@@ -833,3 +833,7 @@ EPISODES: Dict[str, dict] = {
         ],
     ),
 }
+
+
+# episode modules register themselves into EPISODES
+from src import knot_v15_bk02  # noqa: E402,F401

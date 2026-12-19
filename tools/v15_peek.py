@@ -7,7 +7,8 @@ from PIL import Image
 
 from src.knot_v15_director import StoryFrame, nominal
 
-ep = "BK-01"
+import os
+ep = os.environ.get("EP", "BK-01")
 tp = pathlib.Path("output/v15_timings") / f"{ep}_timings.json"
 tim = json.loads(tp.read_text())["shots"] if tp.exists() else nominal(ep)
 sf = StoryFrame(ep)
