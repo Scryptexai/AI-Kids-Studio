@@ -37,7 +37,14 @@
       "objects": 92,
       "qa": "PASS",
       "public": false,
-      "queued": false
+      "queued": false,
+      "thumbnail_ai": {
+        "file_id": "1J1YvaXt6ePVUMTD3AZTcMA-zfX34QXH5",
+        "local": "upload/thumbs/BK-01_thumbnail_ai.jpg",
+        "base_illustration": "upload/thumbs/BK-01_thumb_ai_base.png",
+        "overlay_tool": "tools/thumb_ai_overlay.py",
+        "note": "AI illustration (cast ref: tools/cast_ref.py) + title overlay. The director --render overwrites upload/thumbs/BK-01_thumbnail.jpg with a frame grab; re-copy BK-01_thumbnail_ai.jpg after any re-render."
+      }
     }
   ]
 }
