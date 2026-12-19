@@ -1,0 +1,19 @@
+{
+  "series": "Bima Anak Kos (V15, cerita utuh 2-3 menit)",
+  "status": "preview_for_review_not_scheduled",
+  "drive_folder_id": "1a9DbwhN0s2kTJQZo9VZl6xgLpTszOQPA",
+  "episodes": {
+    "BK-01": {
+      "title": "Rendang Pertama Bima",
+      "master_file_id": "16j4sWj-anxwwUtqX5tNQwks2Vn4ZFsO7",
+      "thumbnail_file_id": "1Sy6WyWgcDigNZ8NxWzXl3wt-18OBIVMH",
+      "duration_s": 175.87,
+      "lufs": -14.0,
+      "shots": 58,
+      "unique_objects": 86,
+      "voices": {"bima_narrator": "voice-02", "dodi": "voice-03", "sari": "voice-04", "ibu": "voice-05"},
+      "qa": "PASS"
+    }
+  },
+  "discarded_v14_pilot_folder": "1-tF3T3jrNNGXl7EVgbJ4f2sJMno4Dr4D"
+}
