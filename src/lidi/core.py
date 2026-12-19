@@ -164,6 +164,25 @@ class Pen:
             cv2.polylines(tgt, [si], True, ink, tw, cv2.LINE_AA, SHIFT)
         self._commit(tgt, roi, alpha)
 
+    def poly_in(self, pts, clip, fill, alpha: float = 1.0) -> None:
+        """Fill `pts` only where it overlaps the polygon `clip` (cel shading / patterns inside a body part)."""
+        if self.img is None or alpha <= 0:
+            return
+        s, c = self.T(pts), self.T(clip)
+        x0 = int(max(0, math.floor(max(s[:, 0].min(), c[:, 0].min())) - 1))
+        y0 = int(max(0, math.floor(max(s[:, 1].min(), c[:, 1].min())) - 1))
+        x1 = int(min(W, math.ceil(min(s[:, 0].max(), c[:, 0].max())) + 1))
+        y1 = int(min(H, math.ceil(min(s[:, 1].max(), c[:, 1].max())) + 1))
+        if x1 <= x0 or y1 <= y0:
+            return
+        m1 = np.zeros((y1 - y0, x1 - x0), np.uint8)
+        m2 = np.zeros_like(m1)
+        cv2.fillPoly(m1, [np.round((s - (x0, y0)) * MUL).astype(np.int32)], 255, cv2.LINE_AA, SHIFT)
+        cv2.fillPoly(m2, [np.round((c - (x0, y0)) * MUL).astype(np.int32)], 255, cv2.LINE_AA, SHIFT)
+        m = (m1.astype(np.float32) * m2.astype(np.float32) * (alpha / 65025.0))[..., None]
+        roi = self.img[y0:y1, x0:x1]
+        roi[:] = (roi.astype(np.float32) * (1 - m) + np.array(fill[:3], np.float32) * m).astype(np.uint8)
+
     def stroke(self, pts, col, w: float, closed: bool = False, alpha: float = 1.0, caps: bool = True) -> None:
         if self.img is None:
             return

@@ -14,16 +14,67 @@ from __future__ import annotations
 import math
 from typing import Dict
 
-from src.knot_v14_story import Ctx, YEL, bubble, char, cu, darken, pop, sparkle, spot, walkp
+from src.knot_v14_story import Ctx, YEL, alive, bubble, darken, pop, sparkle, spot, walkp
 from src.lidi import sets as S
 from src.lidi import sets_v15 as V
 from src.lidi.core import INK, Pen, ease, ease_out, lerp, seg
 from src.lidi.figure import pose_mix
-from src.lidi.toon import POSES
+from src.lidi.toon import CAST, POSES, head_hip
+from src.lidi.toon2 import hands_for, toon as toon2
 
 WHITE = (255, 255, 255)
 FLOOR = S.FLOOR
 STOVE_Y = FLOOR - 488          # wok bottom sitting on the kompor in kitchen_corner
+
+
+# ============================================================================================== V15.1 acting layer
+PHASE = {"bima": 0.0, "dodi": 2.1, "sari": 4.3, "ibu": 1.2, "pak_kos": 3.3, "ojol": 5.1}
+GESTURE_OK = {"stand", "point", "touch", "shrug", "worried", "arms_cross", "think", "hold_up", "reach", "point_up", "flex", "shock"}
+_ACT = ("ls", "le", "rs", "re")
+
+
+def _back(u: float) -> float:
+    """ease-out-back 0..1 (overshoots ~8 %, then settles)."""
+    u = max(0.0, min(1.0, u))
+    c1 = 1.70158
+    return 1 + (c1 + 1) * (u - 1) ** 3 + c1 * (u - 1) ** 2
+
+
+def char(P: Pen, c: Ctx, who: str, x: float, y: float, pose, mood: str, s: float = 2.0, facing: int = 1, anchor="feet",
+         look=(0.0, 0.0), held=None, life: float = 1.0, look_override=None, oid=None, behind=None, hands=None, shadow=True) -> dict:
+    """toon2 + acting: settle-in at every cut, breathing, talk nods + hand beats, eye saccades, natural blinks."""
+    lk = CAST[who] if look_override is None else look_override
+    ph = PHASE.get(who, 0.7)
+    base = dict(POSES[pose]) if isinstance(pose, str) else dict(pose)
+    hands = hands or hands_for(pose)
+    k = _back(c.lt / 0.42)
+    if k < 1.0:                                       # settle: arms + head swing in from a relaxed pose (legs untouched)
+        rest = POSES["stand"]
+        for key in _ACT:
+            base[key] = lerp(lerp(base[key], rest[key], 0.55), base[key], k)
+        base["head"] = lerp(base["head"] - 6, base["head"], k)
+    p = alive(base, c.t, life, ph=ph) if life > 0 else base
+    tk = c.talk(who)
+    if tk > 0:
+        p["head"] += 4.5 * tk * math.sin(c.t * 7.0 + ph)
+        p["lean"] += 1.5 * tk
+        if isinstance(pose, str) and pose in GESTURE_OK:
+            p["rs"] += 14 * tk * (0.6 + 0.4 * math.sin(c.t * 3.1 + ph))
+            p["re"] += 18 * tk
+    step = math.floor(c.t * 0.9 + ph)                  # eye saccades: tiny jumps every ~1.1 s
+    jx = 0.12 * math.sin(step * 12.9898) * life
+    jy = 0.08 * math.sin(step * 78.233) * life
+    if shadow and anchor == "feet":
+        P.ellipse((x, y + 4 * s), 52 * s * lk.body_w, 9 * s, fill=(0, 0, 0), alpha=0.16)
+    return toon2(P, x, y, lk, p, mood, s, facing, anchor, oid or who, look_at=(look[0] + jx, look[1] + jy),
+                 blink_t=c.t + ph * 1.37, talk=tk, held=held, behind=behind, hands=hands, t=c.t + ph,
+                 breath=0.014 * math.sin(c.t * 2.3 + ph) * life)
+
+
+def cu(P: Pen, c: Ctx, who: str, hx: float, hy: float, s: float, pose="stand", mood="neutral", facing=1, look=(0, 0), **kw) -> dict:
+    """Close-up: place the HEAD at (hx, hy)."""
+    x, y = head_hip(hx, hy, s)
+    return char(P, c, who, x, y, pose, mood, s, facing, "hip", look, **kw)
 
 
 # ============================================================================================== scene helpers
@@ -62,6 +113,13 @@ def phone_in_hand(text="Ibu", ring=0.0, t=0.0, s=0.5, rot=-10, screen="call"):
     return f
 
 
+def phone_ear(t=0.0, s=0.5, rot=-14):
+    """Phone pressed to the ear (side-on, no screen text bleeding over the hair)."""
+    def f(P2, h):
+        S.phone_big(P2, h[0] + 4, h[1] - 6, s, rot=rot, screen="home", text="", t=t, sub="")
+    return f
+
+
 def held_obj(fn):
     def f(P2, h):
         fn(P2, h[0], h[1])
@@ -96,14 +154,14 @@ def a02(P, c):        # Dari Ibu.
 
 def i01(P, c):        # "Nak, besok Ibu mampir ke kos, ya."
     ibu_home_bg(P, c)
-    cu(P, c, "ibu", 540, 900, 3.6, "phone_ear", "happy", -1, look=(-0.3, 0.2), behind=phone_in_hand("Bima", 0, c.t, 0.55, 10))
+    cu(P, c, "ibu", 540, 900, 3.6, "phone_ear", "happy", -1, look=(-0.3, 0.2), behind=phone_ear(c.t, 0.55))
     P.rect(40, 1460, 520, 1540, fill=(0, 0, 0), r=30, alpha=0.4)
     P.text(280, 1500, "Ibu di kampung", 40, WHITE)
 
 
 def i02(P, c):        # "Ibu mau liat, kamu di sana makan apa."
     ibu_home_bg(P, c)
-    cu(P, c, "ibu", 420, 960, 3.2, "phone_ear", "talk", 1, look=(0.6, -0.4), behind=phone_in_hand("Bima", 0, c.t, 0.5, -10))
+    cu(P, c, "ibu", 420, 960, 3.2, "phone_ear", "talk", 1, look=(0.6, -0.4), behind=phone_ear(c.t, 0.5))
     k = pop(c.lt, 0.4, 0.35)
     if k > 0:
         S.thought_bubble(P, 800, 520, 380, 300, (600, 760), k)
@@ -113,7 +171,7 @@ def i02(P, c):        # "Ibu mau liat, kamu di sana makan apa."
 
 def a03(P, c):        # Makan apa?
     room(P, c)
-    cu(P, c, "bima", 540, 880, 4.6, "phone_ear", "shock", 1, look=(0, -0.2), behind=phone_in_hand("Ibu", 0, c.t, 0.6))
+    cu(P, c, "bima", 540, 880, 4.6, "phone_ear", "shock", 1, look=(0, -0.2), behind=phone_ear(c.t, 0.6))
     for k in range(3):
         P.ellipse((380 + k * 40, 560 + 30 * ((c.lt * 2 + k * 0.3) % 1)), 10, 16, fill=(120, 200, 255), ink=INK, w=2)
     P.reg("keringat", (360, 540, 480, 620))
@@ -142,7 +200,7 @@ def b01(P, c):        # "Tenang, Bu! Besok Bima masakin rendang!"
     room(P, c)
     p = dict(POSES["phone_ear"])
     p["re"] = lerp(p["re"], -150, ease(seg(c.u, 0.3, 0.5)))
-    cu(P, c, "bima", 540, 860, 3.5, "phone_ear", "laugh", 1, look=(0.4, -0.3), behind=phone_in_hand("Ibu", 0, c.t, 0.55))
+    cu(P, c, "bima", 540, 860, 3.5, "phone_ear", "laugh", 1, look=(0.4, -0.3), behind=phone_ear(c.t, 0.55))
     sparkle(P, 300, 520, 90, pop(c.lt, 0.4))
     sparkle(P, 820, 600, 70, pop(c.lt, 0.55))
     S.onomatopoeia(P, 760, 380, "SIAP!", 110, pop(c.lt, 0.5), col=(255, 200, 60), t=c.t)
@@ -354,7 +412,7 @@ def s02(P, c):        # "Ya ampun, rendang tuh nggak boleh pakai api gede! Sini,
 
 def a18(P, c):        # Sari ngaduk.
     kitchen(P, c, "merah", flame=0.35, smoke_k=0.3)
-    j = char(P, c, "sari", 560, 1780, dict(POSES["stir"], re=POSES["stir"]["re"] + 16 * math.sin(c.t * 6)), "think", 2.3, 1, look=(0.3, 0.6))
+    j = char(P, c, "sari", 560, 1780, dict(POSES["stir"], re=POSES["stir"]["re"] + 16 * math.sin(c.t * 6)), "think", 2.3, 1, look=(0.3, 0.6), hands=("relax", "fist"))
     V.sutil(P, j["r_hand"], (540 + 30 * math.sin(c.t * 6), STOVE_Y - 90))
 
 
@@ -515,7 +573,7 @@ def i05(P, c):        # "Apinya kecil. Diaduk pelan. Sabar."
         V.big_flame(P, 540, 1620, 0.25, c.t, 1.4)
     elif u < 0.72:
         kitchen(P, c, "santan", flame=0.22)
-        j = char(P, c, "ibu", 760, 1780, dict(POSES["stir"], re=POSES["stir"]["re"] + 8 * math.sin(c.t * 2)), "happy", 2.3, -1, look=(-1, 0.6))
+        j = char(P, c, "ibu", 760, 1780, dict(POSES["stir"], re=POSES["stir"]["re"] + 8 * math.sin(c.t * 2)), "happy", 2.3, -1, look=(-1, 0.6), hands=("relax", "fist"))
         V.sutil(P, j["r_hand"], (540 + 20 * math.sin(c.t * 2), STOVE_Y - 90))
     else:
         kitchen(P, c, "santan", flame=0.22)
@@ -573,7 +631,7 @@ def n08(P, c):        # Empat jam, gantian.
     kitchen(P, c, "rendang_muda" if k < 0.6 else "rendang", flame=0.22)
     V.clock_face(P, 540, 560, 200, 8 + 4 * k, (240 * k) % 60, t=c.t, oid="jam_berputar")
     who = ["sari", "dodi", "bima", "ibu"][min(3, int(k * 4))]
-    j = char(P, c, who, 300, 1780, dict(POSES["stir"], re=POSES["stir"]["re"] + 10 * math.sin(c.t * 3)), "happy", 2.2, 1, look=(1, 0.6))
+    j = char(P, c, who, 300, 1780, dict(POSES["stir"], re=POSES["stir"]["re"] + 10 * math.sin(c.t * 3)), "happy", 2.2, 1, look=(1, 0.6), hands=("relax", "fist"))
     V.sutil(P, j["r_hand"], (540 + 20 * math.sin(c.t * 3), STOVE_Y - 90))
     V.time_card(P, "4 JAM KEMUDIAN", pop(c.lt, 0.5 * c.dur, 0.3), y=300)
 
